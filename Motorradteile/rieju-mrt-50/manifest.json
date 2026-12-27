@@ -1,0 +1,2837 @@
+{
+  "schema": "rieju-mrt50-research/1.0",
+  "stand": "2026-12-27",
+  "projekt": "JO-FE Motorradwerk - Recherchearchiv Rieju MRT 50 SM",
+  "beschreibung": "Referenzarchiv fuer spaetere hochdetaillierte 3D-Modelle der fuenf 50-cm3-Modelle. Kein Code und keine Website-Datei geaendert.",
+  "hinweis_quellen": "Primaerquellen sind die offiziellen Rieju-Seiten (EN/DE/FR, abgerufen am 27.12.2026) und das offizielle Handbuch. Drittangaben sind nur zur Dokumentation von Widerspruechen aufgenommen.",
+  "bildarchiv": {
+    "ordner": "Motorradteile/rieju-mrt-50/",
+    "max_kantenlaenge_px": 3200,
+    "format": "JPEG, RGB, Quality 90 (grosse Presse-/Galeriebilder); kleine Originale (Hero, Feature, Zubehoer) unveraendert kopiert",
+    "originalaufloesung": "Quelldateien der Presse-/Galeriebilder: 5906-9094 px bzw. 4000-6240 px. Original-URLs und Dateinamen stehen pro Bild in manifest.json -> bilder.",
+    "kontaktboegen": [
+      "00-uebersicht/vergleich-5-modelle.jpg",
+      "00-uebersicht/kontaktbogen-01-pro.jpg",
+      "00-uebersicht/kontaktbogen-02-trophy-mirage.jpg",
+      "00-uebersicht/kontaktbogen-03-trophy.jpg",
+      "00-uebersicht/kontaktbogen-04-matt-grey.jpg",
+      "00-uebersicht/kontaktbogen-05-low.jpg",
+      "00-uebersicht/kontaktbogen-06-zubehoer.jpg"
+    ]
+  },
+  "spaeter_fuer_3d_klaeren": [
+    "Collage Bild 3 (Trophy): pink/weiss ist keine offizielle Werksfarbe 2026 (offiziell Weiss/Rot und Schwarz/Gelb).",
+    "Collage Bild 4 (Matt Grey): weiss/rot mit roten Felgen passt nicht zu Matt Grey (offiziell mattgrau mit Orange oder Pink, schwarze Speichenfelgen).",
+    "Collage Bild 1 (Pro): schwarz mit goldener Gabel; 2026er Serien-Pro ist Schwarz mit grau/blauen Dekoren oder Rot. Maske/Farbe vor 3D bestaetigen.",
+    "Collage Bild 5 (LOW): weiss/rot mit Gussraedern passt zur Basis MRT 50 SM; LOW ist die um 6 cm abgesenkte Basis, keine eigene Lackierung.",
+    "Leistung/Drehmoment: Rieju veroeffentlicht keine Werte; Drittangaben widersprechen sich (siehe Dossier Abschnitt 6).",
+    "Lackcodes: Rieju nennt keine RAL-/Pantone-/Lacknummern; Hexwerte nur aus Website-Farbwaehlern und Pressefotos."
+  ],
+  "modelle": [
+    {
+      "id": "mrt-50-sm-pro",
+      "name": "Rieju MRT 50 SM Pro",
+      "ordner": "01-mrt-50-sm-pro",
+      "katalog": "2026 (Facelift)",
+      "positionierung": "Topmodell der Supermoto-Reihe: neue, schmale LED-Frontmaske, goldene 40-mm-USD-Gabel, Gussraeder, Alu-Schwinge, Edelstahlauspuff mit Alu-Silencer, 100 kg. Fuer sportliche Fahrer, die maximale Ausstattung suchen.",
+      "seiten": {
+        "en": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro",
+        "de": "https://rieju.com/de/supermotard/11/568/mrt-50-sm-pro",
+        "fr": "https://rieju.com/fr/supermotard/11/206/mrt-50-sm-pro"
+      },
+      "preis": {
+        "de_uvp_eur": 4190,
+        "de_liefernebenkosten_eur": 220,
+        "fr_uvp_eur": 3999,
+        "stand": "2026-12-27",
+        "hinweis": "UVP Listenpreis Deutschland zzgl. 220 EUR Liefernebenkosten; Frankreich TTC. Maerkte/Wechselkurse weichen ab."
+      },
+      "farben": [
+        {
+          "name": "Schwarz",
+          "website_hex": [
+            "#000000"
+          ],
+          "karosserie": "Glaenzend schwarz mit grau/blauen Dekoren (MRT PRO, RIEJU)",
+          "gabel": "Goldene Standrohre, dunkle/schwarze Tauchrohre; Gabelbruecken dunkel",
+          "raeder": "Schwarze Gussraeder, 8 geteilte Speichen (Y-Design); rote Felgenrand-Streifen",
+          "weitere_details": "Schwarze Polisport-Handschuetzer, silberne Alu-Schwinge mit schwarzem Dekor, silberner Alu-Silencer mit schwarzem Enddeckel, orange/goldene Feder am Gas-Monostoßdaempfer"
+        },
+        {
+          "name": "Rot",
+          "website_hex": [
+            "#ed1d1d"
+          ],
+          "karosserie": "Rot mit schwarz/weissen und grauen Dekoren",
+          "gabel": "Goldene Standrohre, silberne Tauchrohre; Gabelbruecken silber",
+          "raeder": "Schwarze Gussraeder, 8 geteilte Speichen (Y-Design); rote Felgenrand-Streifen",
+          "weitere_details": "Schwarze Polisport-Handschuetzer, silberne Alu-Schwinge mit schwarz/grauem Dekor, silberner Alu-Silencer, gold/orange Feder"
+        }
+      ],
+      "technische_daten": {
+        "motor": "Minarelli NG, 1 Zylinder, 2-Takt, fluessigkeitsgekuehlt",
+        "hubraum_cm3": 49.7,
+        "bohrung_mm": 40.3,
+        "hub_mm": 39,
+        "getriebe": "6-Gang manuell, Fussschaltung",
+        "kuehlung": "Fluessigkeit",
+        "vergaser": "Dell'Orto PHBN 16",
+        "start": "Kickstarter",
+        "schmierung": "Getrenntschmierung",
+        "leistung": "von Rieju nicht veroeffentlicht",
+        "vmax_kmh": 45,
+        "rahmen": "Hochfester Stahl-Doppelschleifen-Perimeterrahmen, abnehmbarer Heckrahmen",
+        "gabel": "40-mm-USD-Gabel",
+        "federbein": "Gas-Monostoßdaempfer mit externem Behaelter, PRS-Umlenkung",
+        "schwinge": "Aluminium-Zweiarmschwinge",
+        "bremsen_vorne": "Radial montierter Zweikolben-Sattel, Wave-Scheibe 300 mm",
+        "bremsen_hinten": "Wave-Scheibe 200 mm",
+        "raeder": "Gussraeder, 17 Zoll, schwarz",
+        "reifen_vorne": "100/80-17",
+        "reifen_hinten": "130/70-17",
+        "kettenrad": "Gold/Orange (Fotomotiv)",
+        "masse": {
+          "laenge_mm": 2070,
+          "breite_mm": 800,
+          "hoehe_mm": 1165,
+          "radstand_mm": 1405,
+          "sitzhoehe_mm": 870,
+          "trockengewicht_kg": 100,
+          "tank_l": 6.0,
+          "oel_l": 1.1
+        },
+        "radberechnung": {
+          "vorne_aussendurchmesser_mm": 591.8,
+          "vorne_radius_mm": 295.9,
+          "hinten_aussendurchmesser_mm": 613.8,
+          "hinten_radius_mm": 306.9,
+          "formel": "17 Zoll Felge = 431,8 mm; + 2 x Reifenhoehe (80 mm vorn, 91 mm hinten)"
+        }
+      },
+      "ausstattung": [
+        "LED-Blinker",
+        "Digitales Dashboards",
+        "Schwarze Polisport-Handschuetzer Serie",
+        "Alu-Lenker und Alu-Gabelbruecken",
+        "Alu-Schwinge",
+        "Edelstahl-Expansionsauspuff mit Alu-Silencer",
+        "Wave-Scheiben 300/200 mm",
+        "Abschliessbarer Tankdeckel",
+        "Motorschutz optional"
+      ],
+      "merkmale_fuer_3d": [
+        "Neue kompakte 2026er-Frontmaske mit integriertem LED-Scheinwerfer (senkrechter Look) und LED-Blinkern; nicht mit der 2024er-Maske verwechseln.",
+        "Goldene 40-mm-USD-Gabel; schwarzes Bike mit dunklen Tauchrohren, rotes Bike mit silbernen Tauchrohren.",
+        "Schwarze Gussraeder mit 8 geteilten Speichen (Y-Design; keine Drahtspeichen); 300-mm-Wave-Scheibe vorn, 200 mm hinten, Radial-Zweikolben-Sattel.",
+        "Silberne Alu-Schwinge mit Dekor; Gas-Monostoßdaempfer mit externem Ausgleichsbehaelter und PRS-Umlenkhebel; sichtbare Feder orange/gold.",
+        "Edelstahl-Birne mit schwarzem Hitzeschild, silberner Alu-Silencer mit schwarzem Enddeckel.",
+        "Geometrie: Radstand 1405 mm, Hoehe 1165 mm, 100 kg, Tank 6 L; 25 mm laengerer Radstand und 20 mm hoeher als Trophy/Mirage/Basis. Sitzhoehe bleibt 870 mm."
+      ],
+      "konflikte": [
+        {
+          "thema": "Masse/Gewicht",
+          "offiziell": "Rieju EN/DE/FR Pro-Seite: 100 kg trocken, Tank 6 L, Radstand 1405 mm, Hoehe 1165 mm",
+          "abweichend": "1000PS/vswizard/MotoConti u. a.: 85 kg, 6,32 L, 1380 mm, 1145 mm",
+          "bewertung": "Fuer den 2026er Serien-Pro gelten die offiziellen Werte 100 kg / 6 L / 1405 / 1165. Die 85-kg-Werte entsprechen der separaten, weiter angebotenen Pro Black Series (alte Karosserie, Modell-ID 143) bzw. der Basis und wurden von Drittportalen uebernommen."
+        },
+        {
+          "thema": "Leistung/Drehmoment",
+          "offiziell": "keine Angabe",
+          "abweichend": "1,95 kW bei 6500/min, 3,3 Nm bei 4750/min; 2,85 PS bei 6250/min; 2,9 kW; 3,7 kW / 5,5 PS, 4,5 Nm (verschiedene Haendler/Portale)",
+          "bewertung": "Nicht als Fakt verwenden. Einzige sichere Rahmenwerte: L1e/AM, 45 km/h, max. 4 kW zulaessig."
+        },
+        {
+          "thema": "Textfehler auf Rieju-EN-Seite",
+          "offiziell": "Abschnitt High-performance suspensions beschreibt Bremsen statt Gabel",
+          "abweichend": "Intro und Datenblatt nennen 40-mm-USD-Gabel",
+          "bewertung": "Redaktionsfehler; Gabel = 40 mm USD."
+        },
+        {
+          "thema": "Feature-Bildzuordnung",
+          "offiziell": "Alternativtexte passen teils nicht zum Motiv",
+          "abweichend": "Bild 05 zeigt Handschutz/Front, Bild 07 Cockpit/Gabelkopf",
+          "bewertung": "Bildinhalt und Beschriftung im Archiv wurden nach Sichtpruefung korrigiert."
+        },
+        {
+          "thema": "2024er-Studiofotos",
+          "offiziell": "2026er Pro hat neue LED-Maske, Farben Schwarz/Rot",
+          "abweichend": "Pressefotos 2024 zeigen alte Maske und Schwarz/Gruen bzw. Rot/Weiss",
+          "bewertung": "Nur als Detail-/Proportionsreferenz nutzen; Frontmaske und Lackierung nicht vom 2024er uebernehmen."
+        }
+      ],
+      "unsicherheiten": [
+        "Lackcodes fehlen (nur Website-Hex und Foto-Farbwerte).",
+        "Geländehöhe/Bodenfreiheit, Nachlauf und Gabelfederweg sind nicht offiziell angegeben.",
+        "Reifenmarke auf Fotos wechselnd; keine Werksangabe.",
+        "Die 2026er-Pro-Vorderrad-/Bremssattelform ist nur ueber Feature-Bilder belegt; 2024er-Detailfotos sind sehr aehnlich, aber nicht identisch."
+      ],
+      "bilder": {
+        "hero": [
+          "01-mrt-50-sm-pro/images/2026-pro-hero-black.jpg",
+          "01-mrt-50-sm-pro/images/2026-pro-hero-red.jpg"
+        ],
+        "press_2024": [
+          "01-mrt-50-sm-pro/images/2024-pro-studio-blackgreen-01-front34.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-studio-blackgreen-04-rear34.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-studio-blackgreen-05-front.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-studio-redwhite-02-front34.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-studio-redwhite-03-rear34.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-studio-redwhite-06-front.jpg"
+        ],
+        "press_detail_2024": [
+          "01-mrt-50-sm-pro/images/2024-pro-detail-01-swingarm.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-detail-02-exhaust.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-detail-03-front-brake.jpg",
+          "01-mrt-50-sm-pro/images/2024-pro-detail-04-side-with-fork.jpg"
+        ],
+        "detail": [
+          "01-mrt-50-sm-pro/images/2026-pro-detail-01-new-led-front-mask.jpg",
+          "01-mrt-50-sm-pro/images/2026-pro-detail-02-gold-fork-handguard.jpg",
+          "01-mrt-50-sm-pro/images/2026-pro-detail-03-wave-brake-cast-wheel.jpg",
+          "01-mrt-50-sm-pro/images/2026-pro-detail-04-aluminium-swingarm.jpg",
+          "01-mrt-50-sm-pro/images/2026-pro-detail-05-handguards-front.jpg",
+          "01-mrt-50-sm-pro/images/2026-pro-detail-06-exhaust-silencer.jpg",
+          "01-mrt-50-sm-pro/images/2026-pro-detail-07-cockpit-triple-clamp.jpg"
+        ]
+      },
+      "nicht_teil_der_5": "Rieju fuehrt 2026 zusaetzlich die MRT 50 SM Pro Black Series (alte Pro-Karosserie, 85 kg, 6,32 L, 1380 mm, goldene R16V-Gabel, irisierend schwarz/blau) - nicht mit dem Serien-Pro 2026 verwechseln."
+    },
+    {
+      "id": "mrt-50-sm-trophy-mirage",
+      "name": "Rieju MRT 50 SM Trophy Mirage",
+      "ordner": "02-mrt-50-sm-trophy-mirage",
+      "katalog": "2026 (Sonderedition)",
+      "positionierung": "Design-Sonderedition auf Basis der Trophy: neue scharfe LED-Frontmaske, neue Sitzbank mit integriertem Muster, irisierende Dekore, 41-mm-R16V-USD-Gabel, Speichenraeder, Wave-Bremsen. Zwei Farbwelten: Schwarz/Irisierend und Weiss/Rot.",
+      "seiten": {
+        "en": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage",
+        "de": "https://rieju.com/de/supermotard/131/568/mrt-50-trophy-mirage",
+        "fr": "https://rieju.com/fr/supermotard/131/206/mrt-50-trophy-mirage"
+      },
+      "preis": {
+        "de_uvp_eur": 4490,
+        "de_liefernebenkosten_eur": 220,
+        "fr_uvp_eur": 4199,
+        "stand": "2026-12-27",
+        "hinweis": "UVP Listenpreis Deutschland zzgl. 220 EUR Liefernebenkosten; Frankreich TTC. Maerkte/Wechselkurse weichen ab."
+      },
+      "farben": [
+        {
+          "name": "Schwarz / Irisierend",
+          "website_hex": [
+            "#000000"
+          ],
+          "karosserie": "Glaenzend schwarz mit holografisch irisierenden Dekoren (Violett, Blau, Tuerkis, Gruen) und Schriftzug RIEJU TROPHY",
+          "gabel": "Schwarz mit irisierenden Dekoren, silberne Gabelfaeuste",
+          "raeder": "Schwarze Felgen, schwarze Speichen, silberne Nippel; irisierende Felgenbeschriftung",
+          "weitere_details": "Schwarze Polisport-Handschuetzer, schwarze Schwinge mit irisierendem MRT-Dekor, schwarzer Alu-Silencer, gelbe Feder am Monostoßdaempfer, schwarzer Motor"
+        },
+        {
+          "name": "Weiss / Rot",
+          "website_hex": [
+            "#ffffff",
+            "#ff0000"
+          ],
+          "karosserie": "Weiss mit irisierenden Blau-/Gruen-/Violett-Flaechen und roten Akzenten (auf Haendlerseiten teils Azul genannt)",
+          "gabel": "Schwarz mit irisierenden Dekoren, silberne Gabelfaeuste",
+          "raeder": "Rote Felgen und rote Naben, silberne Speichen; helle Felgenbeschriftung",
+          "weitere_details": "Weisse Polisport-Handschuetzer, schwarze Schwinge mit irisierendem Dekor, roter Endschalldaempfer mit schwarzem Deckel/Hitzeschild, roter Zylinderkopf, weisse/silberne Feder, schwarzer Motor mit schwarzem Kupplungsdeckel"
+        }
+      ],
+      "technische_daten": {
+        "motor": "Minarelli NG, 1 Zylinder, 2-Takt, fluessigkeitsgekuehlt, Spezialzylinder",
+        "hubraum_cm3": 49.7,
+        "bohrung_mm": 40.3,
+        "hub_mm": 39,
+        "getriebe": "6-Gang manuell",
+        "kuehlung": "Fluessigkeit",
+        "vergaser": "Dell'Orto PHBN 16",
+        "start": "Kickstarter",
+        "schmierung": "Getrenntschmierung",
+        "leistung": "von Rieju nicht veroeffentlicht",
+        "vmax_kmh": 45,
+        "rahmen": "Hochfester Stahl-Doppelschleifen-Perimeterrahmen, abnehmbarer Heckrahmen",
+        "gabel": "Olle R16V USD-Gabel, 41 mm (EN-Datenblatt nennt 40 mm)",
+        "federbein": "Gas-Monostoßdaempfer",
+        "schwinge": "Zweiarmschwinge, schwarz (Material nicht im Datenblatt genannt)",
+        "bremsen_vorne": "Zweikolben-Sattel, Galfer-Wave-Scheibe 300 mm",
+        "bremsen_hinten": "Galfer-Wave-Scheibe 200 mm",
+        "raeder": "Drahtspeichenraeder, 17 Zoll, Alufelgen",
+        "reifen_vorne": "100/80-17",
+        "reifen_hinten": "130/70-17",
+        "sitzbank": "Neu, mit integriertem Grafikmuster",
+        "masse": {
+          "laenge_mm": 2070,
+          "breite_mm": 800,
+          "hoehe_mm": 1145,
+          "radstand_mm": 1380,
+          "sitzhoehe_mm": 870,
+          "trockengewicht_kg": 85,
+          "tank_l": 6.32,
+          "oel_l": 1.1
+        },
+        "radberechnung": {
+          "vorne_aussendurchmesser_mm": 591.8,
+          "vorne_radius_mm": 295.9,
+          "hinten_aussendurchmesser_mm": 613.8,
+          "hinten_radius_mm": 306.9
+        }
+      },
+      "ausstattung": [
+        "LED-Scheinwerfer und LED-Blinker der neuen Generation",
+        "Neue Frontmaske",
+        "Neue Sitzbank mit Grafikmuster",
+        "Irisierender Lackeffekt",
+        "Olle-R16V-USD-Gabel",
+        "Galfer-Wave-Scheiben 300/200 mm",
+        "Alu-Supermoto-Lenker",
+        "Alu-Silencer",
+        "Digitales Dashboard mit Temperatur-, Oelstand- und Drehzahlanzeige",
+        "Abschliessbarer Tankdeckel",
+        "Handschutz auf Pressebildern montiert (DE-Tabelle: optional)",
+        "Motorschutz optional"
+      ],
+      "merkmale_fuer_3d": [
+        "Neue 2026er-Frontmaske mit scharfen Kanten, LED-Projektor und LED-Tagfahrlicht; klare LED-Blinker.",
+        "Irisierender Effekt: Dekore wechseln je nach Blickwinkel zwischen Violett, Blau, Tuerkis und Gruen. In 3D ueber duenne Klarlackschicht mit Blickwinkel-Farbverlauf (Thin-Film/Iridescence) oder Verlaufs-Textur nachbilden; kein Metalllack.",
+        "R16V-USD-Gabel 41 mm, schwarz mit irisierenden Dekalen, silberne Gabelfaeuste und Gabelbruecken.",
+        "Drahtspeichenraeder: Schwarz/Irisierend mit schwarzen Felgen, Weiss/Rot mit roten Felgen und roten Naben.",
+        "Neue Sitzbank: schwarz mit aufgedrucktem/gestepptem Muster, das optisch in die Seitenverkleidung uebergeht.",
+        "Auspuff: Birne (Material nicht spezifiziert) mit schwarzem Hitzeschild; Silencer schwarz (Schwarz/Irisierend) oder rot (Weiss/Rot), jeweils mit schwarzem Enddeckel.",
+        "Schwinge schwarz mit irisierendem MRT-Dekor; Feder des Gas-Monostoßdaempfers gelb (Schwarz) bzw. weiss/silbern (Weiss/Rot) gemaess Pressefotos.",
+        "Geometrie wie Trophy/Basis: 1380 mm Radstand, 1145 mm Hoehe, 85 kg, 6,32 L; Radberechnung vorn Radius 295,9 mm, hinten 306,9 mm."
+      ],
+      "konflikte": [
+        {
+          "thema": "Gabeldurchmesser",
+          "offiziell": "Marketing, DE- und FR-Seite: 41 mm R16V; EN-Datenblatt: 40 mm",
+          "abweichend": "-",
+          "bewertung": "41 mm verwenden (drei Quellen einschliesslich der deutschen Tabelle und der Feature-Texte). 40 mm im EN-Datenblatt ist ein Datenfehler."
+        },
+        {
+          "thema": "Handschutz",
+          "offiziell": "DE-Tabelle: optional; EN-Tabelle: Yes; alle Presse-/Galeriebilder: montiert",
+          "abweichend": "-",
+          "bewertung": "Presse-Look mit Polisport-Handschutz modellieren (weiss bei Weiss/Rot, schwarz bei Schwarz/Irisierend); Serienumfang laut DE optional."
+        },
+        {
+          "thema": "Blinker",
+          "offiziell": "DE-Tabelle: Ja; Feature/EN: LED",
+          "abweichend": "-",
+          "bewertung": "LED-Blinker (klare Linse) gemaess Feature-Text und Fotos."
+        },
+        {
+          "thema": "Farbbezeichnung Weiss/Rot",
+          "offiziell": "Rieju-Farbwaehler: Schwarz und Weiss/Rot",
+          "abweichend": "Haendler z. B. Motissimo: Negro und Azul",
+          "bewertung": "Beide Namen meinen dieselbe Lackierung mit starkem Blau-/Tuerkis-Schillern; im Archiv Weiss/Rot (Azul) genannt."
+        },
+        {
+          "thema": "Bremszange vorn",
+          "offiziell": "Zweikolben-Sattel; keine Radial-Angabe",
+          "abweichend": "-",
+          "bewertung": "Nicht als Radial-Sattel wie beim Pro beschriften."
+        }
+      ],
+      "unsicherheiten": [
+        "Lackcodes und exakte Irideszenz-Parameter fehlen.",
+        "Schwingenmaterial (Alu oder Stahl) wird im aktuellen Datenblatt nicht genannt.",
+        "Federbein-Thema PRS/Umlenkung wird auf der Mirage-Seite nicht ausdruecklich genannt; Fotos zeigen die Trophy-Plattform.",
+        "Bremsscheiben-Innensterne wirken auf Fotos teils rot (Weiss/Rot) und silbern (Schwarz); nicht offiziell spezifiziert."
+      ],
+      "bilder": {
+        "hero": [
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-hero-black.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-hero-white-red.jpg"
+        ],
+        "press_studio": [
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-studio-black-iridescent.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-studio-white-red.jpg"
+        ],
+        "detail": [
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-01-iridescent-graphics.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-02-new-led-front-mask.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-03-seat-with-graphics.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-04-led-headlight-indicator.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-05-r16v-fork-wave-brake.jpg"
+        ],
+        "gallery": [
+          "02-mrt-50-sm-trophy-mirage/images/gallery-01-dsc02314-steering-head.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-02-dsc02289-front-cockpit.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-03-dsc02293-front-mask-led.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-04-dsc02128-side-street.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-05-dsc00255-front-34-left-dirt.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-06-dsc02238-rear-left-34.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-07-dsc00337-3-riding.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-08-dsc00258-front-34-close.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-09-dsc00261-side-right.jpg",
+          "02-mrt-50-sm-trophy-mirage/images/gallery-10-dsc00284-tank-graphics.jpg"
+        ]
+      }
+    },
+    {
+      "id": "mrt-50-sm-trophy",
+      "name": "Rieju MRT 50 SM Trophy",
+      "ordner": "03-mrt-50-sm-trophy",
+      "katalog": "Design 2022, 2026 weiter im Katalog",
+      "positionierung": "Sportliche Trophy mit 41-mm-R16V-USD-Gabel, Drahtspeichenraedern, Galfer-Wave-Bremsen und Spezialzylinder. Aeltere, aber markante 2022er-Karosserie mit klassischer Frontmaske; kein 2026er-Facelift.",
+      "seiten": {
+        "en": "https://rieju.com/en/supermotard/14/244/mrt-50-sm-trophy",
+        "de": "https://rieju.com/de/supermotard/14/568/mrt-50-sm-trophy",
+        "fr": "https://rieju.com/fr/supermotard/14/206/mrt-50-sm-trophy"
+      },
+      "preis": {
+        "de_uvp_eur": 4490,
+        "de_liefernebenkosten_eur": 220,
+        "fr_uvp_eur": 4099,
+        "stand": "2026-12-27",
+        "hinweis": "UVP Listenpreis Deutschland zzgl. 220 EUR Liefernebenkosten; Frankreich TTC. Maerkte/Wechselkurse weichen ab."
+      },
+      "farben": [
+        {
+          "name": "Weiss / Rot",
+          "website_hex": [
+            "#ffffff"
+          ],
+          "karosserie": "Weiss mit roten, schwarzen und blauen Dekoren; grosser RIEJU-Schriftzug, MRT TROPHY",
+          "gabel": "Rot eloxierte R16V-USD-Gabel (Stand- und Tauchrohre rot, weisse R16V-Dekore), silberne Gabelfaeuste",
+          "raeder": "Rote Speichenfelgen mit blau/weissen RACING-Felgendekoren, rote Naben, silberne Speichen",
+          "weitere_details": "Roter Zylinderkopf und roter Kupplungsdeckel (RIEJU RACING); roter Endschalldaempfer mit schwarzem Deckel und Hitzeschild; schwarze Schwinge mit weiss/roten MRT-TROPHY-/RACING-EDITION-Dekoren; weisses Polisport-Lenkerpolster; keine Handschuetzer montiert"
+        },
+        {
+          "name": "Schwarz / Gelb (Black)",
+          "website_hex": [
+            "#333333",
+            "#d8ff7f"
+          ],
+          "karosserie": "Schwarz mit gelbgruenen (Acid-Yellow) Dekoren und Linien",
+          "gabel": "Schwarz mit gelben R16V-Dekoren, silberne Gabelfaeuste",
+          "raeder": "Schwarze Speichenfelgen mit gelben RACING-Felgendekoren, silberne Speichen",
+          "weitere_details": "Gelber Zylinderkopf und gelber Kupplungsdeckel; dunkler/grauer Endschalldaempfer mit schwarzem Hitzeschild; schwarze Schwinge mit gelben RACING-/MRT-Dekoren; goldene Kette, goldene Radnabe/Kettenrad; keine Handschuetzer montiert"
+        }
+      ],
+      "technische_daten": {
+        "motor": "Minarelli NG, 1 Zylinder, 2-Takt, fluessigkeitsgekuehlt, Spezialzylinder",
+        "hubraum_cm3": 49.7,
+        "bohrung_mm": 40.3,
+        "hub_mm": 39,
+        "getriebe": "6-Gang manuell, Fussschaltung",
+        "kuehlung": "Fluessigkeit",
+        "vergaser": "Dell'Orto PHBN 16",
+        "start": "Kickstarter",
+        "schmierung": "Getrenntschmierung",
+        "leistung": "von Rieju nicht veroeffentlicht",
+        "vmax_kmh": 45,
+        "rahmen": "Hochfester Stahl-Doppelschleifen-Perimeterrahmen, abnehmbarer Heckrahmen",
+        "gabel": "Olle R16V USD-Gabel, 41 mm (EN-Datenblatt nennt 40 mm); Weiss/Rot rot eloxiert, Schwarz/Gelb schwarz",
+        "federbein": "Gas-Monostoßdaempfer",
+        "schwinge": "Zweiarmschwinge, schwarz; Material nicht im Datenblatt genannt",
+        "bremsen_vorne": "Zweikolben-Sattel, Galfer-Wave-Scheibe 300 mm",
+        "bremsen_hinten": "Galfer-Wave-Scheibe 200 mm",
+        "raeder": "Drahtspeichenraeder, 17 Zoll, Alufelgen",
+        "reifen_vorne": "100/80-17",
+        "reifen_hinten": "130/70-17",
+        "lenker": "Tommaselli Supermoto-Lenker, Doppeldurchmesser, Alu",
+        "masse": {
+          "laenge_mm": 2070,
+          "breite_mm": 800,
+          "hoehe_mm": 1145,
+          "radstand_mm": 1380,
+          "sitzhoehe_mm": 870,
+          "trockengewicht_kg": 85,
+          "tank_l": 6.32,
+          "oel_l": 1.1
+        },
+        "radberechnung": {
+          "vorne_aussendurchmesser_mm": 591.8,
+          "vorne_radius_mm": 295.9,
+          "hinten_aussendurchmesser_mm": 613.8,
+          "hinten_radius_mm": 306.9
+        }
+      },
+      "ausstattung": [
+        "R16V-USD-Gabel 41 mm",
+        "Galfer-Wave-Scheiben 300/200 mm",
+        "Drahtspeichenraeder mit Alufelgen",
+        "Gas-Monostoßdaempfer",
+        "Digitales Instrumentenpanel mit Temperatur-, Oelstand-, Leerlauf- und Drehzahlanzeige",
+        "Blinker am Stiel",
+        "Alu-Silencer",
+        "Tommaselli-Doppeldurchmesser-Lenker",
+        "Abschliessbarer Tankdeckel",
+        "Handschutz optional (Pressebilder ohne)",
+        "Motorschutz optional",
+        "Optional: VOCA-Racing-Hebelcover, Onegripper-Sitzbezuege"
+      ],
+      "merkmale_fuer_3d": [
+        "Klassische 2022er-Frontmaske mit rundlichem/vertikalem Scheinwerfer und Blinkern am Stiel; nicht die neue scharfe 2026er-Maske von Pro/Mirage.",
+        "41-mm-R16V-USD-Gabel: Weiss/Rot komplett rot eloxiert mit weissen R16V-Dekoren; Schwarz/Gelb schwarz mit gelben Dekoren.",
+        "Drahtspeichenraeder: Weiss/Rot rote Felgen/Naben mit blau/weissen RACING-Dekoren; Schwarz/Gelb schwarze Felgen mit gelben Dekoren.",
+        "Farbige Motorakzente: Weiss/Rot roter Zylinderkopf und roter Kupplungsdeckel (RIEJU RACING); Schwarz/Gelb gelber Zylinderkopf und gelber Kupplungsdeckel.",
+        "Auspuff: Birne (Material nicht spezifiziert) mit schwarzem Hitzeschild; Silencer weiss/rot mit rotem Korpus und schwarzem Deckel, schwarz/gelb dunkelgrau/schwarz.",
+        "Schwarze Schwinge mit auffaelligen MRT-TROPHY-/RACING-EDITION-Dekoren; Kettenrad und Kette goldfarben.",
+        "Weisses Polisport-Lenkerpolster, keine Handschuetzer auf Pressebildern; schmale schwarze Spiegel; Frontfender passend zur Lackierung (weiss bzw. schwarz).",
+        "Geometrie: 1380 mm Radstand, 1145 mm Hoehe, 85 kg, 6,32 L; identische Hauptmasse wie Mirage und Basis."
+      ],
+      "konflikte": [
+        {
+          "thema": "Gabeldurchmesser",
+          "offiziell": "Marketing/DE/FR: 41 mm R16V; EN-Datenblatt: 40 mm",
+          "abweichend": "-",
+          "bewertung": "41 mm verwenden."
+        },
+        {
+          "thema": "Gabel- und Felgenfarbe",
+          "offiziell": "Alle Texte sprechen von rot eloxierter Gabel und roten Felgen",
+          "abweichend": "Schwarz/Gelb-Hero zeigt schwarze Gabel mit gelben Dekoren, schwarze Felgen mit gelben Dekoren und gelbe Motordeckel",
+          "bewertung": "Farbe pro Variante aus den Fotos uebernehmen; die rote Eloxierung gilt der Weiss/Rot-Variante (2022er-Pressetext)."
+        },
+        {
+          "thema": "Handschutz",
+          "offiziell": "DE-Tabelle: optional; EN-Tabelle: Yes",
+          "abweichend": "Presse- und Galeriebilder: keine Handschuetzer",
+          "bewertung": "Presse-Look ohne Handschuetzer; optional montierbar."
+        },
+        {
+          "thema": "Designstand",
+          "offiziell": "2026 im Katalog, aber unveraenderte 2022er-Form",
+          "abweichend": "Kein 2026er-Facelift wie Pro/Mirage",
+          "bewertung": "2022er-Presse-/Galeriebilder sind fuer die Trophy aktuell und gueltig."
+        },
+        {
+          "thema": "Collage-Farbe",
+          "offiziell": "Werksfarben Weiss/Rot und Schwarz/Gelb",
+          "abweichend": "Nutzer-Collage zeigt Pink/Weiss",
+          "bewertung": "Pink ist keine offizielle Trophy-Farbe 2026; vor 3D klaeren, ob Fantasie-Lackierung oder anderes Modell gemeint ist."
+        }
+      ],
+      "unsicherheiten": [
+        "Fuer Schwarz/Gelb existiert nur der 1200-px-Hero (kein hochaufloesendes Studio-/Galeriebild); Details dieser Variante stammen aus dem Hero.",
+        "Schwingenmaterial und Federbein-Hersteller sind nicht im aktuellen Datenblatt genannt.",
+        "Federbein-Thema PRS/Umlenkung ist bei der Trophy nicht ausdruecklich dokumentiert; Fotos zeigen die uebliche Umlenkung.",
+        "Kupplungsdeckelfarbe ist nur ueber Galerie 2022 (Weiss/Rot) belegt; Schwarz/Gelb zeigt gelbe Motordeckel im Hero."
+      ],
+      "bilder": {
+        "hero": [
+          "03-mrt-50-sm-trophy/images/trophy-hero-black-yellow.jpg",
+          "03-mrt-50-sm-trophy/images/trophy-hero-white-red.jpg"
+        ],
+        "press_2022": [
+          "03-mrt-50-sm-trophy/images/2022-press-trophy-red-white-front34.jpg"
+        ],
+        "gallery": [
+          "03-mrt-50-sm-trophy/images/gallery-01-05-riding-lean.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-02-06-beach-rear-left.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-03-08-riding-right-side.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-04-13-swingarm-racing-edition.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-05-14-clutch-cover-rieju-racing.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-06-15-frame-tank-rieju-racing.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-07-16-tank-shroud-close.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-08-17-front-fork-wheel-r16v.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-09-18reel-wheelie.jpg",
+          "03-mrt-50-sm-trophy/images/gallery-10-action-9-tracks.jpg"
+        ]
+      }
+    },
+    {
+      "id": "mrt-50-sm-matt-grey",
+      "name": "Rieju MRT 50 SM Matt Grey",
+      "ordner": "04-mrt-50-sm-matt-grey",
+      "katalog": "MY2026 (vorgestellt 26.06.2025)",
+      "positionierung": "Designvariante der Basis mit mattem Grau und knalligen Orange- oder Pink-Dekoren, dazu Alu-Speichenraeder und LED-Blinker. Technisch Basis (37-mm-Teleskopgabel, 260/200-mm-Scheiben), aber hochwertigerer Look; auch als LOW-Variante bestellbar.",
+      "seiten": {
+        "en": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey",
+        "de": "https://rieju.com/de/supermotard/127/568/mrt-50-sm-mattgrey",
+        "fr": "https://rieju.com/fr/supermotard/127/206/mrt-50-sm-mattgrey"
+      },
+      "preis": {
+        "de_uvp_eur": 3990,
+        "de_liefernebenkosten_eur": 220,
+        "fr_uvp_eur": 3699,
+        "stand": "2026-12-27",
+        "hinweis": "UVP Listenpreis Deutschland zzgl. 220 EUR Liefernebenkosten; Frankreich TTC. Maerkte/Wechselkurse weichen ab."
+      },
+      "farben": [
+        {
+          "name": "Mattgrau / Orange",
+          "website_hex": [
+            "#959ca1",
+            "#ff5e00"
+          ],
+          "karosserie": "Mattgraue Karosserie mit orangen Grafiken und Linien; Frontmaske grau mit orangem Akzent",
+          "gabel": "Silberne konventionelle 37-mm-Teleskopgabel (Stand- und Tauchrohre silbern)",
+          "raeder": "Schwarze Speichenfelgen mit orangen Felgendekoren, schwarze Speichen, silberne Nippel, schwarze Naben",
+          "weitere_details": "LED-Blinker mit klarer/weisser Linse und schwarzem Gehaeuse, schwarzer Stahlsilencer mit schwarzem Hitzeschild, schwarze Zweiarmschwinge, weisse/halogenartige Scheinwerferoptik, keine Handschuetzer"
+        },
+        {
+          "name": "Mattgrau / Pink",
+          "website_hex": [
+            "#959ca1",
+            "#ff33e7"
+          ],
+          "karosserie": "Mattgraue Karosserie mit pinken Grafiken und Linien",
+          "gabel": "Silberne konventionelle 37-mm-Teleskopgabel",
+          "raeder": "Schwarze Speichenfelgen mit pinken Felgendekoren, schwarze Speichen, silberne Nippel, schwarze Naben",
+          "weitere_details": "LED-Blinker mit klarer/weisser Linse und schwarzem Gehaeuse, schwarzer Stahlsilencer mit Hitzeschild, schwarze Zweiarmschwinge, keine Handschuetzer"
+        }
+      ],
+      "technische_daten": {
+        "motor": "Minarelli NG, 1 Zylinder, 2-Takt, fluessigkeitsgekuehlt, Euro 5+",
+        "hubraum_cm3": 49.7,
+        "bohrung_mm": 40.3,
+        "hub_mm": 39,
+        "getriebe": "6-Gang manuell",
+        "kuehlung": "Fluessigkeit",
+        "vergaser": "Dell'Orto PHBN 16",
+        "start": "Kickstarter (Pressetext nennt faelschlich E-Starter)",
+        "schmierung": "Getrenntschmierung",
+        "leistung": "von Rieju nicht veroeffentlicht",
+        "vmax_kmh": 45,
+        "rahmen": "Hochfester Stahl-Doppelschleifen-Perimeterrahmen, abnehmbarer Heckrahmen",
+        "gabel": "37-mm-Teleskopgabel (konventionell)",
+        "federbein": "Monostoßdaempfer",
+        "schwinge": "Zweiarmschwinge, schwarz (Material nicht offiziell genannt)",
+        "bremsen_vorne": "Scheibe 260 mm (Axial-/Schwimmsattel, silber)",
+        "bremsen_hinten": "Scheibe 200 mm",
+        "raeder": "Drahtspeichenraeder, 17 Zoll, schwarze Alufelgen, schwarze Speichen",
+        "reifen_vorne": "100/80-17",
+        "reifen_hinten": "130/70-17",
+        "lenker": "Supermoto-Lenker, schwarz",
+        "masse": {
+          "laenge_mm": 2070,
+          "breite_mm": 800,
+          "hoehe_mm": 1145,
+          "radstand_mm": 1380,
+          "sitzhoehe_mm": 870,
+          "sitzhoehe_low_mm": 810,
+          "trockengewicht_kg": 85,
+          "tank_l": 6.32,
+          "oel_l": 1.1
+        },
+        "radberechnung": {
+          "vorne_aussendurchmesser_mm": 591.8,
+          "vorne_radius_mm": 295.9,
+          "hinten_aussendurchmesser_mm": 613.8,
+          "hinten_radius_mm": 306.9
+        }
+      },
+      "ausstattung": [
+        "ALU-Speichenraeder mit schwarzen Felgen und schwarzen Speichen",
+        "LED-Blinker (klare/weisse Linse, schwarzes Gehaeuse)",
+        "Schwarzer Stahlsilencer mit Hitzeschutz",
+        "Abschliessbarer Tankdeckel",
+        "Digitales Instrumentenpanel mit Temperatur-, Oelstand-, Leerlauf- und Drehzahlanzeige",
+        "Blinker Serie, Handschutz optional, Motorschutz optional",
+        "LOW-Variante mit -6 cm Sitzhoehe bestellbar"
+      ],
+      "merkmale_fuer_3d": [
+        "Mattgraue Karosserie mit kraeftigen Orange- oder Pink-Dekoren; nicht einfarbig grau. Schwarzer Sitz, schwarzer Heckrahmen sichtbar.",
+        "Alte/klassische Frontmaske (2024er-Stil) in Mattgrau mit rundlichem Scheinwerfer; schwarze runde Spiegel, LED-Blinker mit klarer/weisser Linse und schwarzem Gehaeuse, keine Handschuetzer.",
+        "Silberne 37-mm-Teleskopgabel mit schwarzen Staubkappen; silberne Gabelfaeuste; schwarzer Lenker mit silberner Klemmung.",
+        "Drahtspeichenraeder mit schwarzen Felgen und schwarzen Speichen; Orange- bzw. Pink-Felgendekore. Vorn 260-mm-Scheibe (runde Scheibe, silberner Sattel), hinten 200 mm.",
+        "Schwarze Zweiarmschwinge mit Kettenfuehrung (Material nicht offiziell genannt); schwarzer Stahlsilencer mit schwarzem Hitzeschild; Birne (Material nicht spezifiziert).",
+        "Unterbodensicht: schwarzer Motor, schwarzer Kupplungsdeckel mit RIEJU-Schriftzug, silberne Fussrasten; Kennzeichenhalter schwarz mit Reflektor.",
+        "Geometrie wie Basis: 1380 mm Radstand, 1145 mm Hoehe, 85 kg, 6,32 L. Fuers LOW-Thema gilt: 870 mm Standard, ca. 810 mm abgesenkt."
+      ],
+      "konflikte": [
+        {
+          "thema": "Starter",
+          "offiziell": "Datenblatt EN/DE/FR: Kick Start; Pressemitteilung 26.06.2025: electric start",
+          "abweichend": "Fotos: Kickstarter-Hebel rechts, am rechten Lenkerschalter kein Startknopf sichtbar (nur roter Killschalter)",
+          "bewertung": "Kickstart ist korrekt; electric start in der Pressemitteilung ist ein Redaktionsfehler."
+        },
+        {
+          "thema": "Auspuff",
+          "offiziell": "DE: Kruemmer mit Stahlschalldaempfer; EN-Tabelle: Racing Type Muffler (p.w.)",
+          "abweichend": "Fotos: schwarzer Stahl-Silencer mit Hitzeschild",
+          "bewertung": "Schwarzer Stahlschalldaempfer."
+        },
+        {
+          "thema": "Raeder",
+          "offiziell": "17 Zoll Speichenraeder mit Alufelgen, schwarze Speichen",
+          "abweichend": "-",
+          "bewertung": "Schwarze Felgen (lackiert/schwarz eloxiert) mit schwarzen Speichen; im Gegensatz zur Basis mit Gussraedern."
+        },
+        {
+          "thema": "Collage-Farbe",
+          "offiziell": "Mattgrau mit Orange oder Pink",
+          "abweichend": "Nutzer-Collage zeigt weiss/rot mit roten Felgen",
+          "bewertung": "Passt nicht zu Matt Grey; sieht eher nach Mirage/Trophy Weiss/Rot aus. Vor 3D klaeren."
+        },
+        {
+          "thema": "LOW auch fuer Matt Grey",
+          "offiziell": "Matt-Grey-Seite und Pressetext nennen LOW-Variante (-6 cm)",
+          "abweichend": "-",
+          "bewertung": "LOW ist bestellbar; dann mit Speichenraedern/LED, nicht mit Basis-Gussraedern."
+        }
+      ],
+      "unsicherheiten": [
+        "Lackcode Mattgrau fehlt; Website-Swatch #959ca1 ist nur Naeherung, Fotos wirken je nach Licht heller/dunkler.",
+        "Federbein-Thema/Federfarbe nicht offiziell genannt.",
+        "Reifenmarke wechselt auf Fotos (teils Maxxis); keine Werksangabe."
+      ],
+      "bilder": {
+        "hero": [
+          "04-mrt-50-sm-matt-grey/images/2026-matt-grey-hero-orange.jpg",
+          "04-mrt-50-sm-matt-grey/images/2026-matt-grey-hero-pink.jpg"
+        ],
+        "press_studio": [
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-01-front-34.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-02-rear-34.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-03-front-34-alt.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-04-rear-34-alt.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-05-rear.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-06-top.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-07-front.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-08-rear.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-09-front-34.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-10-rear-34.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-11-front-34-alt.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-12-rear-34-alt.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-13-front.jpg",
+          "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-14-top.jpg"
+        ],
+        "detail": [
+          "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-01-spoked-wheel-led-indicator.jpg",
+          "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-02-exhaust-heat-shield.jpg",
+          "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-03-seat-tank-subframe.jpg",
+          "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-04-low-version-outline.jpg"
+        ],
+        "gallery": [
+          "04-mrt-50-sm-matt-grey/images/gallery-01-dscf2817-pink-coast-static.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-02-dscf2818-orange-coast-static.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-03-dscf2849-pair-couple.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-04-dscf2873-pair-riders-static.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-05-dscf2887-pair-riders-side.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-06-dscf2917-pink-riding.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-07-dscf3011-orange-riding.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-08-dscf3019-orange-riding-2.jpg",
+          "04-mrt-50-sm-matt-grey/images/gallery-09-dscf3073-pink-riding-front.jpg"
+        ]
+      }
+    },
+    {
+      "id": "mrt-50-sm-low",
+      "name": "Rieju MRT 50 SM LOW",
+      "ordner": "05-mrt-50-sm-low",
+      "katalog": "Werksvariante der Basis (Katalog 2026)",
+      "positionierung": "Abgesenkte Version der Basis-MRT-50-SM: vordere und hintere Federung gekuerzt, Sitzhoehe ca. 810 mm statt 870 mm (-6 cm). Keine eigene Modellreihe und keine eigene Lackierung; Basis-Technik mit 37-mm-Teleskopgabel, Gussraedern und 260/200-mm-Scheiben.",
+      "seiten": {
+        "en": "https://rieju.com/en/supermotard/10/244/mrt-50-sm",
+        "de": "https://rieju.com/de/supermotard/10/568/mrt-50-sm",
+        "fr": "https://rieju.com/fr/supermotard/10/206/mrt-50-sm"
+      },
+      "preis": {
+        "de_uvp_eur": 3790,
+        "de_liefernebenkosten_eur": 220,
+        "fr_uvp_eur": 3349,
+        "stand": "2026-12-27",
+        "hinweis": "UVP Listenpreis Deutschland zzgl. 220 EUR Liefernebenkosten; Frankreich TTC. Maerkte/Wechselkurse weichen ab."
+      },
+      "farben": [
+        {
+          "name": "Weiss / Rot (Basis)",
+          "website_hex": [
+            "#ffffff"
+          ],
+          "karosserie": "Weiss mit roten, schwarzen und grauen Dekoren; grosser RIEJU-Schriftzug",
+          "gabel": "Silberne konventionelle 37-mm-Teleskopgabel (bei LOW gekuerzt)",
+          "raeder": "Schwarze Gussraeder mit 8 geteilten Speichen (Y-Design) und roten Felgenrand-Streifen",
+          "weitere_details": "Schwarzer Stahlsilencer mit Hitzeschild, schwarze Zweiarmschwinge mit weissem MRT-Dekor, bernsteinfarbene Blinker am Stiel, schwarze Spiegel, weisser Frontfender, alter Maskenstil"
+        },
+        {
+          "name": "Schwarz / Gelb (Basis)",
+          "website_hex": [
+            "#000000",
+            "#eaff00"
+          ],
+          "karosserie": "Schwarz mit gelben (Acid) Dekoren und Linien",
+          "gabel": "Silberne konventionelle 37-mm-Teleskopgabel (bei LOW gekuerzt)",
+          "raeder": "Schwarze Gussraeder mit 8 geteilten Speichen (Y-Design, ohne auffaellige Felgenstreifen)",
+          "weitere_details": "Schwarzer Stahlsilencer mit Hitzeschild, schwarze Zweiarmschwinge, bernsteinfarbene Blinker, schwarze Spiegel, schwarzer Frontfender, alter Maskenstil mit gelbem Akzent"
+        }
+      ],
+      "technische_daten": {
+        "motor": "Minarelli NG, 1 Zylinder, 2-Takt, fluessigkeitsgekuehlt, Euro 5+",
+        "hubraum_cm3": 49.7,
+        "bohrung_mm": 40.3,
+        "hub_mm": 39,
+        "getriebe": "6-Gang manuell",
+        "kuehlung": "Fluessigkeit",
+        "vergaser": "Dell'Orto PHBN 16",
+        "start": "Kickstarter",
+        "schmierung": "Getrenntschmierung",
+        "leistung": "von Rieju nicht veroeffentlicht",
+        "vmax_kmh": 45,
+        "rahmen": "Hochfester Stahl-Doppelschleifen-Perimeterrahmen, abnehmbarer Heckrahmen",
+        "gabel": "37-mm-Teleskopgabel, gekuerzt (LOW)",
+        "federbein": "Monostoßdaempfer, gekuerzt (LOW)",
+        "schwinge": "Zweiarmschwinge, schwarz (Material nicht offiziell genannt)",
+        "bremsen_vorne": "Scheibe 260 mm (silberner Sattel)",
+        "bremsen_hinten": "Scheibe 200 mm",
+        "raeder": "Gussraeder, 17 Zoll, schwarz, 8 geteilte Speichen (Y-Design)",
+        "reifen_vorne": "100/80-17",
+        "reifen_hinten": "130/70-17",
+        "lenker": "Supermoto-Lenker, schwarz",
+        "masse": {
+          "laenge_mm": 2070,
+          "breite_mm": 800,
+          "hoehe_mm": 1145,
+          "hoehe_low_mm": null,
+          "radstand_mm": 1380,
+          "sitzhoehe_mm": 870,
+          "sitzhoehe_low_mm": 810,
+          "trockengewicht_kg": 85,
+          "tank_l": 6.32,
+          "oel_l": 1.1
+        },
+        "radberechnung": {
+          "vorne_aussendurchmesser_mm": 591.8,
+          "vorne_radius_mm": 295.9,
+          "hinten_aussendurchmesser_mm": 613.8,
+          "hinten_radius_mm": 306.9
+        },
+        "masse_hinweis": "Laenge/Breite/Hoehe/Radstand sind die Werte der Standard-Basis. Fuer LOW ist nur die Sitzhoehe ca. 810 mm (-6 cm) offiziell; Gesamthoehe der LOW-Version nicht veroeffentlicht."
+      },
+      "ausstattung": [
+        "LOW-Variante: vordere und hintere Federung gekuerzt, Sitzhoehe -6 cm",
+        "37-mm-Teleskopgabel",
+        "Scheibenbremsen 260/200 mm",
+        "Gussraeder 17 Zoll",
+        "Digitales Dashboards mit Temperatur-, Oelstand- und Drehzahlanzeige",
+        "Blinker Serie (bernsteinfarbene Leuchtmittel), Handschutz optional, Motorschutz optional",
+        "Stahlschalldaempfer"
+      ],
+      "merkmale_fuer_3d": [
+        "Basis-Karosserie im 2024er/26er-Stil: klassische Frontmaske mit rundlichem Scheinwerfer, bernsteinfarbene Blinker am Stiel, schwarze runde Spiegel, keine Handschuetzer.",
+        "Im Gegensatz zu Matt Grey: Gussraeder schwarz mit 8 geteilten Speichen (Y-Design; Weiss/Rot mit roten Felgenrand-Streifen) statt Drahtspeichenraedern.",
+        "Silberne 37-mm-Teleskopgabel mit silbernen Tauchrohren; bei LOW sind Gabel und Federbein gekuerzt, die Karosserie sitzt relativ zu den Raedern tiefer.",
+        "Nicht die ganze Maschine uniform skalieren: Raeder, Bremsen und Radstand bleiben gleich; nur Fahrwerk/Fahrzeughoehe aendern sich. Federn/Federbeinlaenge und Seitenstaender geometrisch anpassen.",
+        "Schwarze Zweiarmschwinge mit weissem MRT-Dekor, schwarzer Stahlsilencer mit Hitzeschild, schwarzer Motor mit schwarzem Kupplungsdeckel.",
+        "Frontfender weiss (Weiss/Rot) bzw. schwarz (Schwarz/Gelb) und tief ueber dem Vorderrad; nicht der hohe Enduro-Fender.",
+        "Fuer LOW gibt es keine eigenen offiziellen Fotos mit tatsaechlich abgesenkter Geometrie; die Standard-Studiofotos der Basis (870 mm) dienen als Formreferenz, die Hoehe muss separat angepasst werden."
+      ],
+      "konflikte": [
+        {
+          "thema": "Sitzhoehe LOW",
+          "offiziell": "Rieju: -6 cm ggue. 870 mm, also ca. 810 mm",
+          "abweichend": "Haendler meist 810 mm (motodream), Richter ca. 80 cm; Motochecker nennt 850 mm",
+          "bewertung": "Ca. 810 mm verwenden. Motochecker-Werte (850 mm, 91 kg, Radstand 1395 mm) sind mit allen anderen Quellen unvereinbar und unbrauchbar."
+        },
+        {
+          "thema": "Eigenstaendiges Modell/Preis",
+          "offiziell": "Keine eigene LOW-Seite, kein eigener offizieller Preis; Variante auf Basis- und Matt-Grey-Seite",
+          "abweichend": "Haendler nennen Beispielpreise (z. B. Motorrad Richter 3.990 EUR)",
+          "bewertung": "LOW als Bestellvariante ohne offiziellen Aufpreis behandeln; Preisbeispiele nur als Momentaufnahme."
+        },
+        {
+          "thema": "Gesamthoehe LOW",
+          "offiziell": "nicht veroeffentlicht",
+          "abweichend": "-",
+          "bewertung": "Nicht 1145 - 60 = 1085 mm als Fakt setzen. Fuer 3D aus Sitzhoehe 810 mm und tatsaechlicher Gabel-/Federbeinkuerzung ableiten."
+        },
+        {
+          "thema": "Farben Basis",
+          "offiziell": "Rieju-Farbwaehler: Schwarz/Gelb und Weiss; Pressefotos 2024: Schwarz/Gelb und Weiss/Rot",
+          "abweichend": "Haendler listen weitere Farben (schwarz-gruen, Racing Days rot-gelb, grau matt/orange/pink) mit Aufpreis",
+          "bewertung": "Fuer die 5 Modelle die offiziellen Basis-Heros Schwarz/Gelb und Weiss/Rot nutzen; Sonderfarben sind Haendler-/Editionssache."
+        },
+        {
+          "thema": "Matt Grey LOW vs. Basis LOW",
+          "offiziell": "LOW ist fuer Basis und Matt Grey bestellbar",
+          "abweichend": "Die Bezeichnung MRT 50 SM LOW meint meist die Basis-LOW",
+          "bewertung": "Im Archiv ist LOW = Basis-LOW (Gussraeder, 37 mm, 260/200). Wenn Matt-Grey-LOW gemeint ist, gelten Speichenraeder, LED-Blinker und Mattgrau-Lackierung."
+        }
+      ],
+      "unsicherheiten": [
+        "Keine offiziellen Fotos der tatsaechlich abgesenkten LOW-Geometrie; Studiofotos zeigen die Basis in Standardhoehe.",
+        "Gesamthoehe, Bodenfreiheit, Federwege und Seitenstaenderlaenge fuer LOW nicht offiziell.",
+        "Ueber die tatsaechliche Kuerzung von Gabel und Federbein (mm) macht Rieju keine Angabe, nur Sitzhoehe -6 cm.",
+        "Einige Feature-Bilder der Basis-Seite zeigen die Enduro-Ausfuehrung (hoher Fender, Stollenreifen); diese wurden nicht als SM-Referenz ins Archiv uebernommen."
+      ],
+      "bilder": {
+        "hero": [
+          "05-mrt-50-sm-low/images/low-base-hero-black-yellow.jpg",
+          "05-mrt-50-sm-low/images/low-base-hero-white-red.jpg"
+        ],
+        "press_2024": [
+          "05-mrt-50-sm-low/images/2024-base-studio-black-yellow-01-front34.jpg",
+          "05-mrt-50-sm-low/images/2024-base-studio-black-yellow-03-rear34.jpg",
+          "05-mrt-50-sm-low/images/2024-base-studio-black-yellow-06-front.jpg",
+          "05-mrt-50-sm-low/images/2024-base-studio-white-red-02-front34.jpg",
+          "05-mrt-50-sm-low/images/2024-base-studio-white-red-04-rear34.jpg",
+          "05-mrt-50-sm-low/images/2024-base-studio-white-red-05-front.jpg"
+        ],
+        "detail": [
+          "05-mrt-50-sm-low/images/base-feature-low-version-outline.jpg"
+        ]
+      }
+    }
+  ],
+  "bilder": [
+    {
+      "model": "pro",
+      "dst": "2024-pro-detail-01-swingarm.jpg",
+      "title": "Studiopresse 2024 – Detail Alu-Schwinge",
+      "note": "Alu-Schwinge silber, Dekor „MRT / RIEJU“, Kettenführung, Hinterrad mit Wave-Scheibe, goldenes Kettenrad.",
+      "source": "https://rieju.com/en/press/media?i=68c5ca05-0012-4bac-a835-30efe110ef7e – Datei: MRT_50_SM_2024_BasculanteSM.jpg",
+      "category": "press_detail_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-detail-01-swingarm.jpg",
+      "original_datei": "MRT_50_SM_2024_BasculanteSM.jpg.jpg",
+      "original_px": [
+        1600,
+        850
+      ],
+      "archiv_px": [
+        1600,
+        850
+      ],
+      "bytes": 323685
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-detail-02-exhaust.jpg",
+      "title": "Studiopresse 2024 – Detail Auspuff",
+      "note": "Edelstahlauspuff mit schwarzem Hitzeschild und Alu-Endschalldämpfer.",
+      "source": "https://rieju.com/en/press/media?i=68c5ca05-0012-4bac-a835-30efe110ef7e – Datei: MRT_50_SM_2024_EscapeSM.jpg",
+      "category": "press_detail_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-detail-02-exhaust.jpg",
+      "original_datei": "MRT_50_SM_2024_EscapeSM.jpg.jpg",
+      "original_px": [
+        1600,
+        850
+      ],
+      "archiv_px": [
+        1600,
+        850
+      ],
+      "bytes": 567359
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-detail-03-front-brake.jpg",
+      "title": "Studiopresse 2024 – Detail Vorderbremse",
+      "note": "Galfer-Wave-Scheibe 300 mm, Radial-Zweikolben-Sattel, Gussrad mit rotem Felgenrand.",
+      "source": "https://rieju.com/en/press/media?i=68c5ca05-0012-4bac-a835-30efe110ef7e – Datei: MRT_50_SM_2024_FrenosSM.jpg",
+      "category": "press_detail_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-detail-03-front-brake.jpg",
+      "original_datei": "MRT_50_SM_2024_FrenosSM.jpg.jpg",
+      "original_px": [
+        1600,
+        850
+      ],
+      "archiv_px": [
+        1600,
+        850
+      ],
+      "bytes": 552442
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-detail-04-side-with-fork.jpg",
+      "title": "Studiopresse 2024 – Seitenansicht mit Gabel",
+      "note": "Seitenansicht rot/weiß mit goldener USD-Gabel, Gussrädern und Alu-Schwinge; zeigt die 2024er-Proportionen.",
+      "source": "https://rieju.com/en/press/media?i=68c5ca05-0012-4bac-a835-30efe110ef7e – Datei: MRT_50_SM_2024_HorquillasSM.jpg",
+      "category": "press_detail_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-detail-04-side-with-fork.jpg",
+      "original_datei": "MRT_50_SM_2024_HorquillasSM.jpg.jpg",
+      "original_px": [
+        2000,
+        1063
+      ],
+      "archiv_px": [
+        2000,
+        1063
+      ],
+      "bytes": 376423
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-studio-blackgreen-01-front34.jpg",
+      "title": "Studiopresse 2024 – Schwarz/Grün, Front 3/4",
+      "note": "Vorfacelift-Maske (2024), schwarz/grün, goldene Gabel, Gussräder, Alu-Schwinge. Nur als Detail-/Geometrie-Referenz für den 2024er-Pro, nicht als 2026er-Lackierung.",
+      "source": "https://rieju.com/en/press/media?i=a68a1e28-8642-4754-989c-ff27db9f18dc – Datei: MRT_50_SM_2024_056.jpg",
+      "category": "press_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-studio-blackgreen-01-front34.jpg",
+      "original_datei": "MRT_50_SM_2024_056.jpg.jpg",
+      "original_px": [
+        8386,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2254
+      ],
+      "bytes": 706223
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-studio-blackgreen-04-rear34.jpg",
+      "title": "Studiopresse 2024 – Schwarz/Grün, Heck 3/4",
+      "note": "Heckansicht mit Alu-Schwinge und silbernem Schalldämpfer.",
+      "source": "https://rieju.com/en/press/media?i=a68a1e28-8642-4754-989c-ff27db9f18dc – Datei: MRT_50_SM_2024_416.jpg",
+      "category": "press_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-studio-blackgreen-04-rear34.jpg",
+      "original_datei": "MRT_50_SM_2024_416.jpg.jpg",
+      "original_px": [
+        8740,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2162
+      ],
+      "bytes": 649770
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-studio-blackgreen-05-front.jpg",
+      "title": "Studiopresse 2024 – Schwarz/Grün, Front",
+      "note": "Frontalansicht mit alter Maske und Halogen-/LED-Einheit des 2024er-Pro.",
+      "source": "https://rieju.com/en/press/media?i=a68a1e28-8642-4754-989c-ff27db9f18dc – Datei: MRT_50_SM_2024_465.jpg",
+      "category": "press_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-studio-blackgreen-05-front.jpg",
+      "original_datei": "MRT_50_SM_2024_465.jpg.jpg",
+      "original_px": [
+        5906,
+        8268
+      ],
+      "archiv_px": [
+        2286,
+        3200
+      ],
+      "bytes": 387915
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-studio-redwhite-02-front34.jpg",
+      "title": "Studiopresse 2024 – Rot/Weiß, Front 3/4",
+      "note": "Vorfacelift-Maske (2024), rot/weiß, goldene Gabel, Gussräder. Nicht die 2026er-Frontmaske.",
+      "source": "https://rieju.com/en/press/media?i=a68a1e28-8642-4754-989c-ff27db9f18dc – Datei: MRT_50_SM_2024_116.jpg",
+      "category": "press_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-studio-redwhite-02-front34.jpg",
+      "original_datei": "MRT_50_SM_2024_116.jpg.jpg",
+      "original_px": [
+        8386,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2254
+      ],
+      "bytes": 697191
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-studio-redwhite-03-rear34.jpg",
+      "title": "Studiopresse 2024 – Rot/Weiß, Heck 3/4",
+      "note": "Heckansicht mit Kettenseite, Alu-Schwinge, Auspuffschelle.",
+      "source": "https://rieju.com/en/press/media?i=a68a1e28-8642-4754-989c-ff27db9f18dc – Datei: MRT_50_SM_2024_376.jpg",
+      "category": "press_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-studio-redwhite-03-rear34.jpg",
+      "original_datei": "MRT_50_SM_2024_376.jpg.jpg",
+      "original_px": [
+        8740,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2162
+      ],
+      "bytes": 648156
+    },
+    {
+      "model": "pro",
+      "dst": "2024-pro-studio-redwhite-06-front.jpg",
+      "title": "Studiopresse 2024 – Rot/Weiß, Front",
+      "note": "Frontalansicht 2024, rot/weiß, goldene Gabel, schmale Spiegel.",
+      "source": "https://rieju.com/en/press/media?i=a68a1e28-8642-4754-989c-ff27db9f18dc – Datei: MRT_50_SM_2024_515.jpg",
+      "category": "press_2024",
+      "pfad": "01-mrt-50-sm-pro/images/2024-pro-studio-redwhite-06-front.jpg",
+      "original_datei": "MRT_50_SM_2024_515.jpg.jpg",
+      "original_px": [
+        5906,
+        8268
+      ],
+      "archiv_px": [
+        2286,
+        3200
+      ],
+      "bytes": 395193
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-detail-01-new-led-front-mask.jpg",
+      "title": "Detail 01 – neue LED-Frontmaske",
+      "note": "Neue, schmalere Frontmaske mit LED-Scheinwerfer und LED-Blinkern (2026er-Facelift).",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Feature: A new look, more Racing)",
+      "category": "detail",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-detail-01-new-led-front-mask.jpg",
+      "original_datei": "01_a-new-look-more-racing.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 248630
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-detail-02-gold-fork-handguard.jpg",
+      "title": "Detail 02 – goldene USD-Gabel & Handschutz",
+      "note": "Gold eloxierte 40-mm-USD-Gabel, Polisport-Handschutz, Frontmaske; Bild zeigt nicht die Bremsanlage.",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Feature: High-performance suspensions)",
+      "category": "detail",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-detail-02-gold-fork-handguard.jpg",
+      "original_datei": "02_high-performance-suspensions.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 245522
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-detail-03-wave-brake-cast-wheel.jpg",
+      "title": "Detail 03 – Wave-Bremsscheibe & Gussrad",
+      "note": "300-mm-Wave-Scheibe vorn, Radial-Zweikolben-Sattel, goldene Gabel, schwarzes Gussrad mit 8 geteilten Speichen (Y-Design).",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Feature: Maximum control in every braking)",
+      "category": "detail",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-detail-03-wave-brake-cast-wheel.jpg",
+      "original_datei": "03_maximum-control-in-every-braking.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 326571
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-detail-04-aluminium-swingarm.jpg",
+      "title": "Detail 04 – Aluminium-Schwinge",
+      "note": "Silberne Alu-Schwinge mit MRT-Dekor, Kettenführung, Wave-Scheibe hinten, goldene Radnabe/Kettenrad.",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Feature: Lightness and precision on every terrain)",
+      "category": "detail",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-detail-04-aluminium-swingarm.jpg",
+      "original_datei": "04_lightness-and-precision-on-every-terrain.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 352456
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-detail-05-handguards-front.jpg",
+      "title": "Detail 05 – Handschutz & Frontbereich",
+      "note": "Polisport-Handschutz, goldene Gabel, neue Maske; Dateiname der Quelle nennt Alu-Lenker/Gabelbrücken.",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Feature: Aluminum handlebars and triple clamps)",
+      "category": "detail",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-detail-05-handguards-front.jpg",
+      "original_datei": "05_aluminum-handlebars-and-triple-clamps.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 254931
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-detail-06-exhaust-silencer.jpg",
+      "title": "Detail 06 – Edelstahl-Auspuff & Alu-Silencer",
+      "note": "Edelstahl-Birne/Resonanzkörper, Alu-Endschalldämpfer mit schwarzem Hitzeschild, rote Seitenverkleidung „MRT PRO“.",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Feature: Stainless steel exhaust)",
+      "category": "detail",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-detail-06-exhaust-silencer.jpg",
+      "original_datei": "06_stainless-steel-exhaust.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 342540
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-detail-07-cockpit-triple-clamp.jpg",
+      "title": "Detail 07 – Cockpit-/Gabelkopfbereich",
+      "note": "Bereich Sitz/Tank/Gabelbrücke mit rotem Rahmenhalter; Quelle nennt Polisport-Handschützer.",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Feature: Polisport handguards)",
+      "category": "detail",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-detail-07-cockpit-triple-clamp.jpg",
+      "original_datei": "07_polisport-handguards.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 281927
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-hero-black.jpg",
+      "title": "Pro 2026 – Hero Schwarz",
+      "note": "Schwarz mit grau/blauen Dekoren, goldene USD-Gabel mit dunklen Tauchrohren, schwarze Gussräder, silberne Alu-Schwinge; Farbwähler der Modellseite.",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-hero-black.jpg",
+      "original_datei": "pro-black.jpg",
+      "original_px": [
+        1200,
+        770
+      ],
+      "archiv_px": [
+        1200,
+        770
+      ],
+      "bytes": 137006
+    },
+    {
+      "model": "pro",
+      "dst": "2026-pro-hero-red.jpg",
+      "title": "Pro 2026 – Hero Rot",
+      "note": "Rote Karosserieteile mit schwarz/grauen Dekoren, goldene USD-Gabel mit silbernen Tauchrohren, schwarze Gussräder; Farbwähler der Modellseite.",
+      "source": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "01-mrt-50-sm-pro/images/2026-pro-hero-red.jpg",
+      "original_datei": "pro-red.jpg",
+      "original_px": [
+        1200,
+        770
+      ],
+      "archiv_px": [
+        1200,
+        770
+      ],
+      "bytes": 149891
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-detail-01-iridescent-graphics.jpg",
+      "title": "Detail 01 – irisierende Tank-/Seitendekore",
+      "note": "Nahaufnahme des Farbwechsels (Violett/Blau/Türkis/Grün) auf Tankverkleidung; Schriftzug „RIEJU TROPHY“, „18“-Logo.",
+      "source": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage (Feature: Exclusive iridescent-effect graphics)",
+      "category": "detail",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-01-iridescent-graphics.jpg",
+      "original_datei": "01_exclusive-iridescent-effect-graphics.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 364214
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-detail-02-new-led-front-mask.jpg",
+      "title": "Detail 02 – neue Frontmaske",
+      "note": "Neue aggressive Maske mit LED-Scheinwerfer (Projektorlinse) und LED-Blinkern; Farbverlauf Violett/Blau/Türkis.",
+      "source": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage (Feature: New, more aggressive front headlight mask design)",
+      "category": "detail",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-02-new-led-front-mask.jpg",
+      "original_datei": "02_new-more-aggressive-front-headlight-mask.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 323591
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-detail-03-seat-with-graphics.jpg",
+      "title": "Detail 03 – Sitzbank mit Grafikmuster",
+      "note": "Schwarze Sitzbank mit eingearbeitetem/aufgedrucktem Grafikmuster; Seitendekor mit irisierendem Effekt.",
+      "source": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage (Feature: New seat integrated with the graphics)",
+      "category": "detail",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-03-seat-with-graphics.jpg",
+      "original_datei": "03_new-seat-integrated-with-the-graphics.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 282049
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-detail-04-led-headlight-indicator.jpg",
+      "title": "Detail 04 – LED-Scheinwerfer & LED-Blinker",
+      "note": "Seitliche Nahaufnahme von Maske, LED-Blinker und Gabel (schwarz mit irisierenden Dekoren).",
+      "source": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage (Feature: New-generation LED headlight and indicators)",
+      "category": "detail",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-04-led-headlight-indicator.jpg",
+      "original_datei": "04_new-generation-led-headlight-and-indicat.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 316720
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-detail-05-r16v-fork-wave-brake.jpg",
+      "title": "Detail 05 – R16V-Gabel & Wave-Bremse",
+      "note": "Weiß/rote Mirage: schwarze R16V-USD-Gabel, rote Felge, Wave-Scheibe, Frontfender weiß; Foto zeigt den Vorderbau.",
+      "source": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage (Feature: Ollé R16V sports suspension and Wave brakes)",
+      "category": "detail",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-detail-05-r16v-fork-wave-brake.jpg",
+      "original_datei": "05_oll-r16v-sports-suspension-and-wave-brak.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 236669
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-hero-black.jpg",
+      "title": "Mirage 2026 – Hero Schwarz/Irisierend",
+      "note": "Farbwähler-Ansicht schwarz/irisierend.",
+      "source": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-hero-black.jpg",
+      "original_datei": "mirage-black.jpg",
+      "original_px": [
+        1200,
+        770
+      ],
+      "archiv_px": [
+        1200,
+        770
+      ],
+      "bytes": 152794
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-hero-white-red.jpg",
+      "title": "Mirage 2026 – Hero Weiß/Rot",
+      "note": "Farbwähler-Ansicht weiß/rot (auf Händlerseiten teils „Blau“ genannt wegen der irisierenden Blautöne).",
+      "source": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-hero-white-red.jpg",
+      "original_datei": "mirage-white.jpg",
+      "original_px": [
+        1200,
+        770
+      ],
+      "archiv_px": [
+        1200,
+        770
+      ],
+      "bytes": 147625
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-studio-black-iridescent.jpg",
+      "title": "Mirage 2026 – Studio Schwarz/Irisierend",
+      "note": "Schwarze Karosserie mit irisierenden Blau-/Violett-/Türkis-Dekoren, schwarze Speichenfelgen, schwarze Gabel, schwarzer Auspuff.",
+      "source": "https://rieju.com/en/press/media?i=df018206-1aec-4d34-8af4-67363f6b508a – Datei: TROPHY-2025-0737-69b3e64ee61a6.jpg",
+      "category": "press_studio",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-studio-black-iridescent.jpg",
+      "original_datei": "TROPHY-2025-0737-69b3e64ee61a6.jpg.jpg",
+      "original_px": [
+        8976,
+        6260
+      ],
+      "archiv_px": [
+        3200,
+        2232
+      ],
+      "bytes": 780126
+    },
+    {
+      "model": "mirage",
+      "dst": "2026-mirage-studio-white-red.jpg",
+      "title": "Mirage 2026 – Studio Weiß/Rot",
+      "note": "Weiße Karosserie mit irisierenden Dekoren, rote Felgen, schwarze R16V-Gabel, roter Endschalldämpfer, roter Zylinderkopf.",
+      "source": "https://rieju.com/en/press/media?i=df018206-1aec-4d34-8af4-67363f6b508a – Datei: TROPHY-2025-0689-69b3e64eebc1f.jpg",
+      "category": "press_studio",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/2026-mirage-studio-white-red.jpg",
+      "original_datei": "TROPHY-2025-0689-69b3e64eebc1f.jpg.jpg",
+      "original_px": [
+        8976,
+        6260
+      ],
+      "archiv_px": [
+        3200,
+        2232
+      ],
+      "bytes": 779972
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-01-dsc02314-steering-head.jpg",
+      "title": "Galerie 01 – Steuerkopf/Gabelbrücke",
+      "note": "Schwarze Mirage, Nahaufnahme Steuerkopf, Gabel, Tank „RIEJU TROPHY“.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc02314-6992faf8bd32b.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-01-dsc02314-steering-head.jpg",
+      "original_datei": "DSC02314.jpg",
+      "original_px": [
+        6000,
+        4000
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 727643
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-02-dsc02289-front-cockpit.jpg",
+      "title": "Galerie 02 – Front/Cockpit",
+      "note": "Frontalansicht mit Polisport-Handschützern, Spiegeln, neuer Maske.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc02289-6992faf8dac65.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-02-dsc02289-front-cockpit.jpg",
+      "original_datei": "DSC02289.jpg",
+      "original_px": [
+        6000,
+        4000
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 689146
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-03-dsc02293-front-mask-led.jpg",
+      "title": "Galerie 03 – Frontmaske & LED-Blinker",
+      "note": "Nahaufnahme Maske, LED-Blinker, Polisport-Handschutz.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc02293-6992faf905047.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-03-dsc02293-front-mask-led.jpg",
+      "original_datei": "DSC02293.jpg",
+      "original_px": [
+        6000,
+        4000
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 810260
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-04-dsc02128-side-street.jpg",
+      "title": "Galerie 04 – Seitenansicht Straße",
+      "note": "Komplette schwarze Mirage vor Garagentor; gute Referenz für Silhouette und Speichenräder.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc02128-6992faf923b83.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-04-dsc02128-side-street.jpg",
+      "original_datei": "DSC02128.jpg",
+      "original_px": [
+        6000,
+        4000
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 990334
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-05-dsc00255-front-34-left-dirt.jpg",
+      "title": "Galerie 05 – Front 3/4 links auf Schotter",
+      "note": "Schwarze Mirage, statisch auf Schotter/Sand, Front 3/4 mit Blick auf die linke Fahrzeugseite.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc00255-6992faf943095.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-05-dsc00255-front-34-left-dirt.jpg",
+      "original_datei": "DSC00255.jpg",
+      "original_px": [
+        4128,
+        6192
+      ],
+      "archiv_px": [
+        2133,
+        3200
+      ],
+      "bytes": 1234845
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-06-dsc02238-rear-left-34.jpg",
+      "title": "Galerie 06 – Heck 3/4 links (zweite Ansicht)",
+      "note": "Schwarze Mirage, Heck/Linkseite vor Steinwand.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc02238-6992faf960c86.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-06-dsc02238-rear-left-34.jpg",
+      "original_datei": "DSC02238.jpg",
+      "original_px": [
+        6000,
+        4000
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 913179
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-07-dsc00337-3-riding.jpg",
+      "title": "Galerie 07 – Fahraufnahme",
+      "note": "Schwarze Mirage in Schräglage, Fahrer mit Helm.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc00337-3-6992faf97cecf.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-07-dsc00337-3-riding.jpg",
+      "original_datei": "DSC00337-3.jpg",
+      "original_px": [
+        6192,
+        4128
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1028754
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-08-dsc00258-front-34-close.jpg",
+      "title": "Galerie 08 – Front 3/4 Nahaufnahme",
+      "note": "Schwarze Mirage, Vorderrad/Gabel/Maske mit irisierenden Dekoren.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc00258-6992faf99b26b.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-08-dsc00258-front-34-close.jpg",
+      "original_datei": "DSC00258.jpg",
+      "original_px": [
+        4128,
+        6192
+      ],
+      "archiv_px": [
+        2133,
+        3200
+      ],
+      "bytes": 884351
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-09-dsc00261-side-right.jpg",
+      "title": "Galerie 09 – Seitenansicht rechts",
+      "note": "Komplette schwarze Mirage auf der Straße, Auspuffseite.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc00261-6992faf9b8ccb.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-09-dsc00261-side-right.jpg",
+      "original_datei": "DSC00261.jpg",
+      "original_px": [
+        4128,
+        6192
+      ],
+      "archiv_px": [
+        2133,
+        3200
+      ],
+      "bytes": 1224062
+    },
+    {
+      "model": "mirage",
+      "dst": "gallery-10-dsc00284-tank-graphics.jpg",
+      "title": "Galerie 10 – Tank/Seitendekor mit Fahrer",
+      "note": "Nahaufnahme Tankverkleidung „RIEJU TROPHY“ mit irisierendem Farbspiel.",
+      "source": "https://rieju.com/uploads/_models/131/gallery/dsc00284-6992faf9d8fd3.jpg",
+      "category": "gallery",
+      "pfad": "02-mrt-50-sm-trophy-mirage/images/gallery-10-dsc00284-tank-graphics.jpg",
+      "original_datei": "DSC00284.jpg",
+      "original_px": [
+        6192,
+        4128
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1241408
+    },
+    {
+      "model": "trophy",
+      "dst": "2022-press-trophy-red-white-front34.jpg",
+      "title": "Presse 2022 – Trophy Rot/Weiß, Front 3/4",
+      "note": "Offizielles Pressebild zur Vorstellung der Trophy 2022 (1200 px); zeigt das bis 2026 unveränderte Design.",
+      "source": "https://rieju.com/br/news/nueva-mrt-50-sm-trophy-2022/1638/89 – Datei trophy2022-02.jpg",
+      "category": "press_2022",
+      "pfad": "03-mrt-50-sm-trophy/images/2022-press-trophy-red-white-front34.jpg",
+      "original_datei": "trophy2022-02.jpg",
+      "original_px": [
+        1200,
+        630
+      ],
+      "archiv_px": [
+        1200,
+        630
+      ],
+      "bytes": 363630
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-01-05-riding-lean.jpg",
+      "title": "Galerie 01 – Fahraufnahme Schräglage",
+      "note": "Weiß/rote Trophy, Fahrer in Schräglage (2022er-Presse).",
+      "source": "https://rieju.com/uploads/_models/14/gallery/5-6239ec6d724bd.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-01-05-riding-lean.jpg",
+      "original_datei": "05.jpg",
+      "original_px": [
+        4160,
+        5200
+      ],
+      "archiv_px": [
+        2560,
+        3200
+      ],
+      "bytes": 922302
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-02-06-beach-rear-left.jpg",
+      "title": "Galerie 02 – Strand, Heck 3/4 links",
+      "note": "Weiß/rote Trophy, rote Felgen, stehend am Strand.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/6-6239ec6b31b4e.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-02-06-beach-rear-left.jpg",
+      "original_datei": "06.jpg",
+      "original_px": [
+        5702,
+        3801
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1447585
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-03-08-riding-right-side.jpg",
+      "title": "Galerie 03 – Fahraufnahme rechte Seite",
+      "note": "Weiß/rote Trophy in Fahrt, Auspuffseite.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/8-retocada-2-6239ec5a25424.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-03-08-riding-right-side.jpg",
+      "original_datei": "08-retocada-2.jpg",
+      "original_px": [
+        5387,
+        3591
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 812613
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-04-13-swingarm-racing-edition.jpg",
+      "title": "Galerie 04 – Schwinge „RACING EDITION“",
+      "note": "Nahaufnahme Schwinge/Hinterrad mit Schriftzug „RACING EDITION“, roter Bremssattelhalter, Kette.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/13-6239ec6aa22e7.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-04-13-swingarm-racing-edition.jpg",
+      "original_datei": "13.jpg",
+      "original_px": [
+        4160,
+        6240
+      ],
+      "archiv_px": [
+        2133,
+        3200
+      ],
+      "bytes": 1116086
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-05-14-clutch-cover-rieju-racing.jpg",
+      "title": "Galerie 05 – roter Kupplungsdeckel",
+      "note": "Roter Motordeckel mit „RIEJU RACING“-Logo; wichtige Textur-/Farbreferenz.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/14-6239ec5f7f0a0.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-05-14-clutch-cover-rieju-racing.jpg",
+      "original_datei": "14.jpg",
+      "original_px": [
+        4160,
+        6240
+      ],
+      "archiv_px": [
+        2133,
+        3200
+      ],
+      "bytes": 844822
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-06-15-frame-tank-rieju-racing.jpg",
+      "title": "Galerie 06 – Rahmen, Fußrastenaufnahme & Motorseite",
+      "note": "Nahaufnahme linke Rahmenseite mit silberner Fußrastenaufnahme, schwarzem Motor/Kupplungsdeckel und „RIEJU RACING“-Schriftzug.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/15-6239ec4b84c3d.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-06-15-frame-tank-rieju-racing.jpg",
+      "original_datei": "15.jpg",
+      "original_px": [
+        4160,
+        6240
+      ],
+      "archiv_px": [
+        2133,
+        3200
+      ],
+      "bytes": 491205
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-07-16-tank-shroud-close.jpg",
+      "title": "Galerie 07 – Tankverkleidung weiß/rot",
+      "note": "Nahaufnahme Tankverkleidung mit „RIEJU“-Schriftzug und Carbon-Optik-Fläche.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/16-6239ec329867e.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-07-16-tank-shroud-close.jpg",
+      "original_datei": "16.jpg",
+      "original_px": [
+        4160,
+        6240
+      ],
+      "archiv_px": [
+        2133,
+        3200
+      ],
+      "bytes": 610911
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-08-17-front-fork-wheel-r16v.jpg",
+      "title": "Galerie 08 – Vorderrad & rote R16V-Gabel",
+      "note": "Rote Gabel mit „R16V“-Dekor, rote Felge, Wave-Scheibe, Speichen; Felgenband „RACING“.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/17-6239ec3b2d737.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-08-17-front-fork-wheel-r16v.jpg",
+      "original_datei": "17.jpg",
+      "original_px": [
+        6240,
+        4160
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1162571
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-09-18reel-wheelie.jpg",
+      "title": "Galerie 09 – Wheelie",
+      "note": "Weiß/rote Trophy im Wheelie, Fahrer stehend.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/18reel-6239ec1722cbb.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-09-18reel-wheelie.jpg",
+      "original_datei": "18reel.jpg",
+      "original_px": [
+        3510,
+        6240
+      ],
+      "archiv_px": [
+        1800,
+        3200
+      ],
+      "bytes": 746132
+    },
+    {
+      "model": "trophy",
+      "dst": "gallery-10-action-9-tracks.jpg",
+      "title": "Galerie 10 – Standaufnahme Gleis",
+      "note": "Weiß/rote Trophy mit Fahrer auf Bahngleisen.",
+      "source": "https://rieju.com/uploads/_models/14/gallery/action-9-trophy-2022-6239ebfeac0e9.jpg",
+      "category": "gallery",
+      "pfad": "03-mrt-50-sm-trophy/images/gallery-10-action-9-tracks.jpg",
+      "original_datei": "action-9-trophy-2022.jpg",
+      "original_px": [
+        3888,
+        2592
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1917105
+    },
+    {
+      "model": "trophy",
+      "dst": "trophy-hero-black-yellow.jpg",
+      "title": "Trophy – Hero Schwarz/Gelb",
+      "note": "Schwarz/gelbgrün („Black“), schwarze Gabel mit gelben Dekoren, schwarze Speichenfelgen mit gelbem Felgenrand, gelber Zylinderkopf.",
+      "source": "https://rieju.com/en/supermotard/14/244/mrt-50-sm-trophy (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "03-mrt-50-sm-trophy/images/trophy-hero-black-yellow.jpg",
+      "original_datei": "trophy-black.jpg",
+      "original_px": [
+        1200,
+        771
+      ],
+      "archiv_px": [
+        1200,
+        771
+      ],
+      "bytes": 142425
+    },
+    {
+      "model": "trophy",
+      "dst": "trophy-hero-white-red.jpg",
+      "title": "Trophy – Hero Weiß/Rot",
+      "note": "Weiß/rot, rote Gabel und rote Speichenfelgen, silberner Endschalldämpfer, alte Frontmaske (2022er-Design).",
+      "source": "https://rieju.com/en/supermotard/14/244/mrt-50-sm-trophy (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "03-mrt-50-sm-trophy/images/trophy-hero-white-red.jpg",
+      "original_datei": "trophy-white.jpg",
+      "original_px": [
+        1200,
+        771
+      ],
+      "archiv_px": [
+        1200,
+        771
+      ],
+      "bytes": 154540
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-orange-01-front-34.jpg",
+      "title": "Studio Orange 01 – Front 3/4",
+      "note": "Mattgrau/orange, Speichenräder schwarz, LED-Blinker, silberne 37-mm-Teleskopgabel.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-4479-R-69b3e6371cf93.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-01-front-34.jpg",
+      "original_datei": "MRT-4479-R-69b3e6371cf93.jpg.jpg",
+      "original_px": [
+        8858,
+        6142
+      ],
+      "archiv_px": [
+        3200,
+        2219
+      ],
+      "bytes": 661231
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-orange-02-rear-34.jpg",
+      "title": "Studio Orange 02 – Heck 3/4",
+      "note": "Auspuffseite mit schwarzem Stahlsilencer, Hitzeschild, Kennzeichenträger.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-4992-R-69b3e6372b82b.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-02-rear-34.jpg",
+      "original_datei": "MRT-4992-R-69b3e6372b82b.jpg.jpg",
+      "original_px": [
+        9094,
+        6378
+      ],
+      "archiv_px": [
+        3200,
+        2244
+      ],
+      "bytes": 642351
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-orange-03-front-34-alt.jpg",
+      "title": "Studio Orange 03 – Front 3/4 (andere Seite)",
+      "note": "Zweite Front-3/4-Ansicht mit Blick auf Gabel und Vorderrad.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-5161-R-69b3e63736a65.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-03-front-34-alt.jpg",
+      "original_datei": "MRT-5161-R-69b3e63736a65.jpg.jpg",
+      "original_px": [
+        9094,
+        6378
+      ],
+      "archiv_px": [
+        3200,
+        2244
+      ],
+      "bytes": 608374
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-orange-04-rear-34-alt.jpg",
+      "title": "Studio Orange 04 – Heck 3/4 (andere Seite)",
+      "note": "Kettenseite, Zweiarmschwinge, Heck.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-5535-69b3e63748159.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-04-rear-34-alt.jpg",
+      "original_datei": "MRT-5535-69b3e63748159.jpg.jpg",
+      "original_px": [
+        8858,
+        6142
+      ],
+      "archiv_px": [
+        3200,
+        2219
+      ],
+      "bytes": 615614
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-orange-05-rear.jpg",
+      "title": "Studio Orange 05 – Heck frontal",
+      "note": "Hochformat: Heck, Rücklicht, Kennzeichenhalter, Hinterrad.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-6139-69b3e6372f9ce.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-05-rear.jpg",
+      "original_datei": "MRT-6139-69b3e6372f9ce.jpg.jpg",
+      "original_px": [
+        5906,
+        8740
+      ],
+      "archiv_px": [
+        2162,
+        3200
+      ],
+      "bytes": 345029
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-orange-06-top.jpg",
+      "title": "Studio Orange 06 – Draufsicht",
+      "note": "Top view: Lenker, Tank, Sitzbank, Fußrasten, Heck; gut für Breiten/Positionen.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-6572-69b3e6374614c.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-06-top.jpg",
+      "original_datei": "MRT-6572-69b3e6374614c.jpg.jpg",
+      "original_px": [
+        9094,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2078
+      ],
+      "bytes": 266559
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-orange-07-front.jpg",
+      "title": "Studio Orange 07 – Front frontal",
+      "note": "Hochformat: Frontmaske, Gabel, Vorderrad, Blinker, Spiegel.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-6880-69b3e6373ac1c.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-orange-07-front.jpg",
+      "original_datei": "MRT-6880-69b3e6373ac1c.jpg.jpg",
+      "original_px": [
+        5906,
+        8740
+      ],
+      "archiv_px": [
+        2162,
+        3200
+      ],
+      "bytes": 311752
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-pink-08-rear.jpg",
+      "title": "Studio Pink 08 – Heck frontal",
+      "note": "Hochformat: Heck in Mattgrau/Pink.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-8225-69b3e6373fd17.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-08-rear.jpg",
+      "original_datei": "MRT-8225-69b3e6373fd17.jpg.jpg",
+      "original_px": [
+        5906,
+        8268
+      ],
+      "archiv_px": [
+        2286,
+        3200
+      ],
+      "bytes": 355376
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-pink-09-front-34.jpg",
+      "title": "Studio Pink 09 – Front 3/4",
+      "note": "Mattgrau/pink, Speichenräder, LED-Blinker.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-8965-R-69b3e637420d0.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-09-front-34.jpg",
+      "original_datei": "MRT-8965-R-69b3e637420d0.jpg.jpg",
+      "original_px": [
+        8858,
+        6142
+      ],
+      "archiv_px": [
+        3200,
+        2219
+      ],
+      "bytes": 665277
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-pink-10-rear-34.jpg",
+      "title": "Studio Pink 10 – Heck 3/4",
+      "note": "Auspuffseite in Mattgrau/Pink.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-9048-69b3e6373205c.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-10-rear-34.jpg",
+      "original_datei": "MRT-9048-69b3e6373205c.jpg.jpg",
+      "original_px": [
+        9094,
+        6378
+      ],
+      "archiv_px": [
+        3200,
+        2244
+      ],
+      "bytes": 657919
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-pink-11-front-34-alt.jpg",
+      "title": "Studio Pink 11 – Front 3/4 (andere Seite)",
+      "note": "Zweite Front-3/4-Ansicht.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-9083-69b3e637269a1.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-11-front-34-alt.jpg",
+      "original_datei": "MRT-9083-69b3e637269a1.jpg.jpg",
+      "original_px": [
+        9094,
+        6378
+      ],
+      "archiv_px": [
+        3200,
+        2244
+      ],
+      "bytes": 629191
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-pink-12-rear-34-alt.jpg",
+      "title": "Studio Pink 12 – Heck 3/4 (andere Seite)",
+      "note": "Kettenseite, Zweiarmschwinge, Heck.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-9148-69b3e637214fc.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-12-rear-34-alt.jpg",
+      "original_datei": "MRT-9148-69b3e637214fc.jpg.jpg",
+      "original_px": [
+        8858,
+        6142
+      ],
+      "archiv_px": [
+        3200,
+        2219
+      ],
+      "bytes": 636219
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-pink-13-front.jpg",
+      "title": "Studio Pink 13 – Front frontal",
+      "note": "Hochformat: Frontansicht.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-9176-69b3e6373d16d.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-13-front.jpg",
+      "original_datei": "MRT-9176-69b3e6373d16d.jpg.jpg",
+      "original_px": [
+        5906,
+        8268
+      ],
+      "archiv_px": [
+        2286,
+        3200
+      ],
+      "bytes": 356045
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2025-matt-grey-studio-pink-14-top.jpg",
+      "title": "Studio Pink 14 – Draufsicht",
+      "note": "Top view in Mattgrau/Pink.",
+      "source": "https://rieju.com/en/press/media?i=e96d5f22-a893-4742-9f26-682feccbe13f – Datei: MRT-9280-69b3e6374bcd6.jpg",
+      "category": "press_studio",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2025-matt-grey-studio-pink-14-top.jpg",
+      "original_datei": "MRT-9280-69b3e6374bcd6.jpg.jpg",
+      "original_px": [
+        8386,
+        5669
+      ],
+      "archiv_px": [
+        3200,
+        2163
+      ],
+      "bytes": 293058
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2026-matt-grey-detail-01-spoked-wheel-led-indicator.jpg",
+      "title": "Detail 01 – Speichenrad & LED-Blinker",
+      "note": "Schwarze Drahtspeichenfelge mit orangem Felgenband, Straßenreifen, LED-Blinker, silberne Gabel.",
+      "source": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey (Feature: Aluminium Spoked Wheels & LED Indicators)",
+      "category": "detail",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-01-spoked-wheel-led-indicator.jpg",
+      "original_datei": "01_aluminium-spoked-wheels-led-indicators.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 308470
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2026-matt-grey-detail-02-exhaust-heat-shield.jpg",
+      "title": "Detail 02 – Auspuff-Hitzeschutz",
+      "note": "Schwarzer Stahlschalldämpfer mit schwarzem Hitzeschutz, mattgraue Heckverkleidung mit orangem Dekor.",
+      "source": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey (Feature: Protections)",
+      "category": "detail",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-02-exhaust-heat-shield.jpg",
+      "original_datei": "02_protections.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 254873
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2026-matt-grey-detail-03-seat-tank-subframe.jpg",
+      "title": "Detail 03 – Sitz/Tank/Rahmen",
+      "note": "Nahaufnahme Sitzbank, Tankbereich, Heckrahmen; Quelle nennt „abschließbarer Tankdeckel“.",
+      "source": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey (Feature: Fuel cap with key)",
+      "category": "detail",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-03-seat-tank-subframe.jpg",
+      "original_datei": "03_fuel-cap-with-key.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 268498
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2026-matt-grey-detail-04-low-version-outline.jpg",
+      "title": "Detail 04 – Grafik „LOW version“",
+      "note": "Werbegrafik mit gestrichelter niedrigerer Sitz-/Körperlinie; keine maßhaltige Zeichnung, nur Prinzipskizze.",
+      "source": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey (Feature: LOW version available)",
+      "category": "detail",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2026-matt-grey-detail-04-low-version-outline.jpg",
+      "original_datei": "04_low-version-available.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 269171
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2026-matt-grey-hero-orange.jpg",
+      "title": "Matt Grey – Hero Grau/Orange",
+      "note": "Farbwähler-Ansicht grau matt/orange.",
+      "source": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2026-matt-grey-hero-orange.jpg",
+      "original_datei": "grey-orange.jpg",
+      "original_px": [
+        1200,
+        771
+      ],
+      "archiv_px": [
+        1200,
+        771
+      ],
+      "bytes": 135065
+    },
+    {
+      "model": "mattgrey",
+      "dst": "2026-matt-grey-hero-pink.jpg",
+      "title": "Matt Grey – Hero Grau/Pink",
+      "note": "Farbwähler-Ansicht grau matt/pink.",
+      "source": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey (Hero/Farbwähler)",
+      "category": "hero",
+      "pfad": "04-mrt-50-sm-matt-grey/images/2026-matt-grey-hero-pink.jpg",
+      "original_datei": "grey-pink.jpg",
+      "original_px": [
+        1200,
+        771
+      ],
+      "archiv_px": [
+        1200,
+        771
+      ],
+      "bytes": 136272
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-01-dscf2817-pink-coast-static.jpg",
+      "title": "Galerie 01 – Pink, Küste, Front 3/4",
+      "note": "Mattgrau/pink, statisch an der Küste, Front 3/4 mit Blick auf die linke Fahrzeugseite.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf2817-68552e0930adb.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-01-dscf2817-pink-coast-static.jpg",
+      "original_datei": "DSCF2817.jpg",
+      "original_px": [
+        5639,
+        3759
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1390398
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-02-dscf2818-orange-coast-static.jpg",
+      "title": "Galerie 02 – Orange, Küste, Front 3/4",
+      "note": "Mattgrau/orange, statisch an der Küste, Front 3/4 mit Blick auf die linke Fahrzeugseite.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf2818-68552e095155d.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-02-dscf2818-orange-coast-static.jpg",
+      "original_datei": "DSCF2818.jpg",
+      "original_px": [
+        5788,
+        3859
+      ],
+      "archiv_px": [
+        3200,
+        2134
+      ],
+      "bytes": 1413735
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-03-dscf2849-pair-couple.jpg",
+      "title": "Galerie 03 – beide Farben, Paar am Wasser",
+      "note": "Orange und Pink nebeneinander, Paar auf Bank; zeigt beide Lackierungen zusammen.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf2849-68552e098f85e.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-03-dscf2849-pair-couple.jpg",
+      "original_datei": "DSCF2849.jpg",
+      "original_px": [
+        6240,
+        4160
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1078880
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-04-dscf2873-pair-riders-static.jpg",
+      "title": "Galerie 04 – beide Farben mit Fahrern",
+      "note": "Zwei Fahrer auf orange und pink, statisch an der Küste.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf2873-68552e091258d.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-04-dscf2873-pair-riders-static.jpg",
+      "original_datei": "DSCF2873.jpg",
+      "original_px": [
+        6107,
+        4071
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1296883
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-05-dscf2887-pair-riders-side.jpg",
+      "title": "Galerie 05 – beide Farben, Seitenansicht",
+      "note": "Seitenansicht beider Bikes mit Fahrern.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf2887-68552e08e72d2.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-05-dscf2887-pair-riders-side.jpg",
+      "original_datei": "DSCF2887.jpg",
+      "original_px": [
+        6032,
+        4021
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1144393
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-06-dscf2917-pink-riding.jpg",
+      "title": "Galerie 06 – Pink in Fahrt",
+      "note": "Mattgrau/pink, Fahraufnahme Seite (Bewegungsunschärfe).",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf2917-68552e08c2d91.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-06-dscf2917-pink-riding.jpg",
+      "original_datei": "DSCF2917.jpg",
+      "original_px": [
+        6240,
+        4160
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 828482
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-07-dscf3011-orange-riding.jpg",
+      "title": "Galerie 07 – Orange in Fahrt",
+      "note": "Mattgrau/orange, Fahraufnahme.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf3011-68552e0971042.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-07-dscf3011-orange-riding.jpg",
+      "original_datei": "DSCF3011.jpg",
+      "original_px": [
+        6240,
+        4160
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1139288
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-08-dscf3019-orange-riding-2.jpg",
+      "title": "Galerie 08 – Orange in Fahrt (zweite)",
+      "note": "Mattgrau/orange, Fahraufnahme.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf3019-68552e08a2a6d.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-08-dscf3019-orange-riding-2.jpg",
+      "original_datei": "DSCF3019.jpg",
+      "original_px": [
+        6240,
+        4160
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 871406
+    },
+    {
+      "model": "mattgrey",
+      "dst": "gallery-09-dscf3073-pink-riding-front.jpg",
+      "title": "Galerie 09 – Pink vorn in Fahrt",
+      "note": "Mattgrau/pink vorn, zweites Bike dahinter.",
+      "source": "https://rieju.com/uploads/_models/127/gallery/dscf3073-68552e09af902.jpg",
+      "category": "gallery",
+      "pfad": "04-mrt-50-sm-matt-grey/images/gallery-09-dscf3073-pink-riding-front.jpg",
+      "original_datei": "DSCF3073.jpg",
+      "original_px": [
+        6240,
+        4160
+      ],
+      "archiv_px": [
+        3200,
+        2133
+      ],
+      "bytes": 1153793
+    },
+    {
+      "model": "low",
+      "dst": "2024-base-studio-black-yellow-01-front34.jpg",
+      "title": "Studiopresse 2024 – Basis Schwarz/Gelb, Front 3/4",
+      "note": "Basis-SM 2024 in Standardhöhe: Gussräder, 37-mm-Teleskopgabel silber, Halogen-Blinker (bernstein), schwarze Zweiarmschwinge, schwarzer Stahlsilencer.",
+      "source": "https://rieju.com/en/press/media?i=44e73530-ade8-48ee-b98f-cb11f2e04417 – Datei: MRT_50_SM_2024_018.jpg",
+      "category": "press_2024",
+      "pfad": "05-mrt-50-sm-low/images/2024-base-studio-black-yellow-01-front34.jpg",
+      "original_datei": "MRT_50_SM_2024_018.jpg.jpg",
+      "original_px": [
+        8386,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2254
+      ],
+      "bytes": 688968
+    },
+    {
+      "model": "low",
+      "dst": "2024-base-studio-black-yellow-03-rear34.jpg",
+      "title": "Studiopresse 2024 – Basis Schwarz/Gelb, Heck 3/4",
+      "note": "Heckansicht Kettenseite, Zweiarmschwinge, Auspuff.",
+      "source": "https://rieju.com/en/press/media?i=44e73530-ade8-48ee-b98f-cb11f2e04417 – Datei: MRT_50_SM_2024_301.jpg",
+      "category": "press_2024",
+      "pfad": "05-mrt-50-sm-low/images/2024-base-studio-black-yellow-03-rear34.jpg",
+      "original_datei": "MRT_50_SM_2024_301.jpg.jpg",
+      "original_px": [
+        8740,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2162
+      ],
+      "bytes": 631040
+    },
+    {
+      "model": "low",
+      "dst": "2024-base-studio-black-yellow-06-front.jpg",
+      "title": "Studiopresse 2024 – Basis Schwarz/Gelb, Front",
+      "note": "Frontalansicht schwarz/gelb.",
+      "source": "https://rieju.com/en/press/media?i=44e73530-ade8-48ee-b98f-cb11f2e04417 – Datei: MRT_50_SM_2024_604.jpg",
+      "category": "press_2024",
+      "pfad": "05-mrt-50-sm-low/images/2024-base-studio-black-yellow-06-front.jpg",
+      "original_datei": "MRT_50_SM_2024_604.jpg.jpg",
+      "original_px": [
+        5906,
+        8268
+      ],
+      "archiv_px": [
+        2286,
+        3200
+      ],
+      "bytes": 364074
+    },
+    {
+      "model": "low",
+      "dst": "2024-base-studio-white-red-02-front34.jpg",
+      "title": "Studiopresse 2024 – Basis Weiß/Rot, Front 3/4",
+      "note": "Basis-SM 2024 in Standardhöhe, weiß/rot, Gussräder, silberne Gabel, bernsteinfarbene Blinker.",
+      "source": "https://rieju.com/en/press/media?i=44e73530-ade8-48ee-b98f-cb11f2e04417 – Datei: MRT_50_SM_2024_159.jpg",
+      "category": "press_2024",
+      "pfad": "05-mrt-50-sm-low/images/2024-base-studio-white-red-02-front34.jpg",
+      "original_datei": "MRT_50_SM_2024_159.jpg.jpg",
+      "original_px": [
+        8386,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2254
+      ],
+      "bytes": 657143
+    },
+    {
+      "model": "low",
+      "dst": "2024-base-studio-white-red-04-rear34.jpg",
+      "title": "Studiopresse 2024 – Basis Weiß/Rot, Heck 3/4",
+      "note": "Heckansicht Ketten-/Auspuffseite, Zweiarmschwinge.",
+      "source": "https://rieju.com/en/press/media?i=44e73530-ade8-48ee-b98f-cb11f2e04417 – Datei: MRT_50_SM_2024_340.jpg",
+      "category": "press_2024",
+      "pfad": "05-mrt-50-sm-low/images/2024-base-studio-white-red-04-rear34.jpg",
+      "original_datei": "MRT_50_SM_2024_340.jpg.jpg",
+      "original_px": [
+        8740,
+        5906
+      ],
+      "archiv_px": [
+        3200,
+        2162
+      ],
+      "bytes": 635393
+    },
+    {
+      "model": "low",
+      "dst": "2024-base-studio-white-red-05-front.jpg",
+      "title": "Studiopresse 2024 – Basis Weiß/Rot, Front",
+      "note": "Frontalansicht: schmale Gabel, Rundscheinwerfer in Maskenverkleidung, Spiegel, Blinker.",
+      "source": "https://rieju.com/en/press/media?i=44e73530-ade8-48ee-b98f-cb11f2e04417 – Datei: MRT_50_SM_2024_558.jpg",
+      "category": "press_2024",
+      "pfad": "05-mrt-50-sm-low/images/2024-base-studio-white-red-05-front.jpg",
+      "original_datei": "MRT_50_SM_2024_558.jpg.jpg",
+      "original_px": [
+        5906,
+        8268
+      ],
+      "archiv_px": [
+        2286,
+        3200
+      ],
+      "bytes": 359726
+    },
+    {
+      "model": "low",
+      "dst": "base-feature-low-version-outline.jpg",
+      "title": "Basis – Feature „LOW version available“",
+      "note": "Offizielles Feature-Bild der Basis-Seite: weiße/rote SM mit gestrichelter Linie für die abgesenkte Version. Keine Bemaßung; nur als Prinzipdarstellung nutzen.",
+      "source": "https://rieju.com/en/supermotard/10/244/mrt-50-sm (Feature: LOW version available)",
+      "category": "detail",
+      "pfad": "05-mrt-50-sm-low/images/base-feature-low-version-outline.jpg",
+      "original_datei": "04_low-version-available.jpg",
+      "original_px": [
+        1000,
+        535
+      ],
+      "archiv_px": [
+        1000,
+        535
+      ],
+      "bytes": 298409
+    },
+    {
+      "model": "low",
+      "dst": "low-base-hero-black-yellow.jpg",
+      "title": "Basis/LOW – Hero Schwarz/Gelb",
+      "note": "Basis-MRT-50-SM in Schwarz/Gelb; LOW-Variante teilt die Lackierung.",
+      "source": "https://rieju.com/en/supermotard/10/244/mrt-50-sm (Hero/Farbwähler Basis MRT 50 SM)",
+      "category": "hero",
+      "pfad": "05-mrt-50-sm-low/images/low-base-hero-black-yellow.jpg",
+      "original_datei": "low-black.jpg",
+      "original_px": [
+        1200,
+        771
+      ],
+      "archiv_px": [
+        1200,
+        771
+      ],
+      "bytes": 139621
+    },
+    {
+      "model": "low",
+      "dst": "low-base-hero-white-red.jpg",
+      "title": "Basis/LOW – Hero Weiß/Rot",
+      "note": "Basis-MRT-50-SM in Weiß/Rot; LOW übernimmt Karosserie und Farben der Basis, nur Fahrwerk/Sitzhöhe geändert. Offizielles LOW-Einzelbild gibt es nicht.",
+      "source": "https://rieju.com/en/supermotard/10/244/mrt-50-sm (Hero/Farbwähler Basis MRT 50 SM)",
+      "category": "hero",
+      "pfad": "05-mrt-50-sm-low/images/low-base-hero-white-red.jpg",
+      "original_datei": "low-white.jpg",
+      "original_px": [
+        1200,
+        771
+      ],
+      "archiv_px": [
+        1200,
+        771
+      ],
+      "bytes": 135245
+    },
+    {
+      "model": "shared",
+      "dst": "zubehoer-blinker-links.jpg",
+      "title": "Zubehör – Blinker links",
+      "note": "Original-Zubehörblinker (nur 400×300 px Thumbnail von der Rieju-Seite).",
+      "source": "https://rieju.com/en/supermotard/10/244/mrt-50-sm (Zubehörliste)",
+      "category": "accessory",
+      "pfad": "_shared/accessories/zubehoer-blinker-links.jpg",
+      "original_datei": "left-indicator.jpg",
+      "original_px": [
+        400,
+        300
+      ],
+      "archiv_px": [
+        400,
+        300
+      ],
+      "bytes": 10783
+    },
+    {
+      "model": "shared",
+      "dst": "zubehoer-blinker-rechts.jpg",
+      "title": "Zubehör – Blinker rechts",
+      "note": "Original-Zubehörblinker (nur 400×300 px Thumbnail).",
+      "source": "https://rieju.com/en/supermotard/10/244/mrt-50-sm (Zubehörliste)",
+      "category": "accessory",
+      "pfad": "_shared/accessories/zubehoer-blinker-rechts.jpg",
+      "original_datei": "right-indicator.jpg",
+      "original_px": [
+        400,
+        300
+      ],
+      "archiv_px": [
+        400,
+        300
+      ],
+      "bytes": 10772
+    },
+    {
+      "model": "shared",
+      "dst": "zubehoer-carbon-spiegel-rechts.jpg",
+      "title": "Zubehör – Carbon-Spiegel rechts",
+      "note": "Rechter Carbon-Spiegel (nur 400×300 px Thumbnail).",
+      "source": "https://rieju.com/en/supermotard/10/244/mrt-50-sm (Zubehörliste)",
+      "category": "accessory",
+      "pfad": "_shared/accessories/zubehoer-carbon-spiegel-rechts.jpg",
+      "original_datei": "carbon-mirror-right.jpg",
+      "original_px": [
+        400,
+        300
+      ],
+      "archiv_px": [
+        400,
+        300
+      ],
+      "bytes": 6443
+    },
+    {
+      "model": "shared",
+      "dst": "zubehoer-tankdeckel-mit-schluessel.jpg",
+      "title": "Zubehör – Tankdeckel mit Schlüssel",
+      "note": "Abschließbarer Tankdeckel (nur 400×300 px Thumbnail).",
+      "source": "https://rieju.com/en/supermotard/10/244/mrt-50-sm (Zubehörliste)",
+      "category": "accessory",
+      "pfad": "_shared/accessories/zubehoer-tankdeckel-mit-schluessel.jpg",
+      "original_datei": "fuel-tank-cap.jpg",
+      "original_px": [
+        400,
+        300
+      ],
+      "archiv_px": [
+        400,
+        300
+      ],
+      "bytes": 8380
+    }
+  ],
+  "quellen": [
+    {
+      "id": "Q1",
+      "typ": "Herstellerseite EN",
+      "titel": "MRT 50 SM Pro - Supermotard - Rieju",
+      "url": "https://rieju.com/en/supermotard/11/244/mrt-50-sm-pro",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q2",
+      "typ": "Herstellerseite EN",
+      "titel": "MRT 50 SM Trophy Mirage - Supermotard - Rieju",
+      "url": "https://rieju.com/en/supermotard/131/244/mrt-50-trophy-mirage",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q3",
+      "typ": "Herstellerseite EN",
+      "titel": "MRT 50 SM Trophy - Supermotard - Rieju",
+      "url": "https://rieju.com/en/supermotard/14/244/mrt-50-sm-trophy",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q4",
+      "typ": "Herstellerseite EN",
+      "titel": "MRT 50 SM Matt Grey - Supermotard - Rieju",
+      "url": "https://rieju.com/en/supermotard/127/244/mrt-50-sm-mattgrey",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q5",
+      "typ": "Herstellerseite EN",
+      "titel": "MRT 50 SM (Basis, LOW-Variante) - Supermotard - Rieju",
+      "url": "https://rieju.com/en/supermotard/10/244/mrt-50-sm",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q6",
+      "typ": "Herstellerseite DE (Preis)",
+      "titel": "MRT 50 SM Pro",
+      "url": "https://rieju.com/de/supermotard/11/568/mrt-50-sm-pro",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q7",
+      "typ": "Herstellerseite DE (Preis)",
+      "titel": "MRT 50 SM Trophy Mirage",
+      "url": "https://rieju.com/de/supermotard/131/568/mrt-50-trophy-mirage",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q8",
+      "typ": "Herstellerseite DE (Preis)",
+      "titel": "MRT 50 SM Trophy",
+      "url": "https://rieju.com/de/supermotard/14/568/mrt-50-sm-trophy",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q9",
+      "typ": "Herstellerseite DE (Preis)",
+      "titel": "MRT 50 SM Matt Grey",
+      "url": "https://rieju.com/de/supermotard/127/568/mrt-50-sm-mattgrey",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q10",
+      "typ": "Herstellerseite DE (Preis)",
+      "titel": "MRT 50 SM (Basis)",
+      "url": "https://rieju.com/de/supermotard/10/568/mrt-50-sm",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q11",
+      "typ": "Herstellerseite FR (Preis)",
+      "titel": "MRT 50 SM Pro",
+      "url": "https://rieju.com/fr/supermotard/11/206/mrt-50-sm-pro",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q12",
+      "typ": "Herstellerseite FR (Preis)",
+      "titel": "MRT 50 SM Trophy Mirage",
+      "url": "https://rieju.com/fr/supermotard/131/206/mrt-50-trophy-mirage",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q13",
+      "typ": "Herstellerseite FR (Preis)",
+      "titel": "MRT 50 SM Trophy",
+      "url": "https://rieju.com/fr/supermotard/14/206/mrt-50-sm-trophy",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q14",
+      "typ": "Herstellerseite FR (Preis)",
+      "titel": "MRT 50 SM Matt Grey",
+      "url": "https://rieju.com/fr/supermotard/127/206/mrt-50-sm-mattgrey",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q15",
+      "typ": "Herstellerseite FR (Preis)",
+      "titel": "MRT 50 SM (Basis)",
+      "url": "https://rieju.com/fr/supermotard/10/206/mrt-50-sm",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q16",
+      "typ": "Offizielles Benutzerhandbuch",
+      "titel": "MRT 50 / MRT 50 PRO, Datei MU_MRT_50_EURO_5_FRA_V2.pdf (franzoesisch, 48 S.)",
+      "url": "lokal: _quellen/handbuch_MRT_50_EURO_5_FRA_V2.pdf",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q17",
+      "typ": "Pressemitteilung",
+      "titel": "NEW MRT 50 SM TROPHY 2022 (Rieju, 2022)",
+      "url": "https://rieju.com/br/news/nueva-mrt-50-sm-trophy-2022/1638/89",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q18",
+      "typ": "Pressemitteilung",
+      "titel": "RIEJU launches the new MRT 50 SM Matt Grey (26.06.2025)",
+      "url": "https://rieju.com/en/news/rieju-launches-the-new-mrt-50-sm-matt-grey-style-energy-and-attitude-for-your-first-50/257/300",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q19",
+      "typ": "Presse-Mediathek (Studio/Detail)",
+      "titel": "Mirage Studio, Matt Grey Studio, SM Pro Studio/Detail 2024, SM Basis Studio 2024",
+      "url": "https://rieju.com/en/press/media",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q20",
+      "typ": "Herstellerseite DE/EN (Kontext, nicht Teil der 5 Modelle)",
+      "titel": "MRT 50 SM Pro Black Series (alte Pro-Karosserie, 85 kg / 6,32 L / 1.380 mm)",
+      "url": "https://rieju.com/de/supermotard/143/568/mrt-50-pro-black-series",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q21",
+      "typ": "Drittquelle (Datenkonflikt)",
+      "titel": "1000PS: Rieju MRT 50 SM PRO 2026 - technische Daten (2,85 PS, 85 kg, 6,32 L)",
+      "url": "https://www.1000ps.com/de-de/modell/10686/rieju-mrt-50-sm-pro/2026",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q22",
+      "typ": "Drittquelle (Datenkonflikt)",
+      "titel": "la50cc.fr: MRT 50cc - gamme, fiabilite, prix (bestaetigt Rieju-Pro-Daten 100 kg / 6 L)",
+      "url": "https://la50cc.fr/mrt-50cc",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q23",
+      "typ": "Drittquelle (Datenkonflikt)",
+      "titel": "passionparts.ch: MRT 50 SM Pro Black Series MY26 (1,95 kW, 3,3 Nm)",
+      "url": "https://www.passionparts.ch/produkt/rieju-mrt-50-sm-pro-black-series-supermoto-my26-rot-weiss-schwarz",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q24",
+      "typ": "Drittquelle (Datenkonflikt)",
+      "titel": "motodream.ch: Rieju MRT 50 SM Pro (3,7 kW / 5,5 PS, 4,5 Nm)",
+      "url": "https://www.motodream.ch/product/22201026/rieju-mrt-50-pro",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q25",
+      "typ": "Haendler (LOW/Preis)",
+      "titel": "Motorrad Richter: RIEJU MRT50 SM LOW (ca. 80 cm, 3.990 EUR)",
+      "url": "https://www.motorradrichter.de/product-page/rieju-mrt50-sm-low",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q26",
+      "typ": "Haendler (LOW/Farben)",
+      "titel": "motodream.ch: MRT 50 SM (Sitzhoehe Standard 870 mm, Low 810 mm)",
+      "url": "https://www.motodream.ch/product/22201771/rieju-mrt-50-sm",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q27",
+      "typ": "Haendler (LOW/Farben)",
+      "titel": "as-mobile.de: MRT 50 SM (Low Seat -6 cm, Farbliste)",
+      "url": "https://www.as-mobile.de/shop/Rieju-MRT-50-SM-Supermoto-50ccm-45-km-h-Schaltmoped-Neufahrzeug-Auch-Low-Seat-6-cm-m%C3%B6glich-p847360303",
+      "abruf": "2026-12-27"
+    },
+    {
+      "id": "Q28",
+      "typ": "Drittquelle (widerspruechlich, nur als Warnbeispiel)",
+      "titel": "Motochecker: MRT 50 SM Low (nennt 850 mm, 91 kg, Radstand 1395 mm - nicht mit Rieju-Daten vereinbar)",
+      "url": "https://www.motochecker.de/motorrad/rieju-mrt-50-sm-low",
+      "abruf": "2026-12-27"
+    }
+  ]
+}

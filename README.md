@@ -177,3 +177,7 @@ Der Lauf legt temporäre Prüfdaten an und löscht sie über die API wieder; tem
 - Der Eröffnungsfilm ist ein Storyboard-Platzhalter; Assets werden später über das Manifest eingesetzt.
 - SQLite ist für eine Einzelinstanz ausgelegt; für Mehrbenutzer-Produktion empfiehlt sich ein Wechsel auf PostgreSQL mit den vorhandenen Schnittstellen.
 - Sicherheitsrelevante Teile (Bremsen, Fahrwerk, Antrieb) sind reine Demo-/Optikdaten ohne technische Freigabe.
+
+## Recherche-Archive
+
+Alle Motorrad-Recherchearchive (Bilder, technische Daten, Quellen, 3D-Hinweise) liegen gebündelt unter [`Motorradteile/`](Motorradteile/README.md). Die `manifest.json`-Dateien sind die maschinenlesbare Leitfassung für andere Agents.
