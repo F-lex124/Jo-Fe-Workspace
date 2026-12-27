@@ -1005,7 +1005,7 @@ Vollständiger Index aller **149 Referenzbilder** (alphabetisch nach Dateiname i
 - **Quellen:** 19 HTML-Snapshots, 8 Factsheets (PDF + 8 TXT), 1 Handbuch (PDF + TXT), 24 JSON-Dateien; alle in `manifest.json` → `quellen` genannten lokalen Pfade existieren. 34 Quellen mit Abrufdatum 27.12.2026.
 - **Links und Struktur:** Alle lokalen Markdown-Links in `README.md` und `DOSSIER.md` existieren; Anker `#s1`–`#s9` und Inhaltsverzeichnis vollständig. `manifest.json` ist gültiges JSON (5 Modelle, 149 Bilddatensätze, 34 Quellen).
 - **Reproduzierbarkeit:** `_quellen/skripte/build_manifest.py` mit `_quellen/skripte/selection.json` erzeugt `manifest.json` byte-identisch (SHA-256-Vergleich).
-- **Projektzustand:** `git diff --stat` leer; `git status --short` zeigt nur `?? research/` (neu: `Motorradteile/yamaha-125/`; `Motorradteile/rieju-mrt-50/` unverändert). Kein Code, keine Website-Datei, keine Datenbank geändert; `server/seed.ts` enthält weiterhin die fünf Yamaha-Modellnamen.
+- **Projektzustand:** `git diff --stat` leer; `git status --short` zeigte nur `?? research/` (inzwischen nach `Motorradteile/` verschoben, u. a. `Motorradteile/yamaha-125/`; `Motorradteile/rieju-mrt-50/` unverändert). Kein Code, keine Website-Datei, keine Datenbank geändert; `server/seed.ts` enthält weiterhin die fünf Yamaha-Modellnamen.
 
 **Bekannte Lücken (keine Fehler, sondern fehlende Werksangaben):** Felgenbreiten außer YZ125, Gabelversatz, Schwingenmaße, Rahmengeometrie, R125-Sattelbauart/ABS im Factsheet, XSR125-ABS/A&S, WR125R-Servicewerte, YZ125-Leistung. Details in Abschnitt 5.8 und 6.
 
@@ -1018,7 +1018,7 @@ Der `freebuff-auditor` prüfte das fertige Archiv einmalig (Scores: Spec 8/10, D
 - **Belege:** Quellenhinweis ergänzt: HTML-Snapshots sind SPA-Hüllen, News-Snapshots ohne Artikeltext; technische Daten über Factsheets, YZ-Handbuch und API-JSONs belegt. Website-Angaben (R125-Quickshifter-Vorbereitung, 350-€-Aufschlüsselung, XSR-Update 2025) sind ausdrücklich als solche markiert.
 - **3D-Hierarchie (rig-fest):** Bremssättel lösen sich vom Rad (`CALIPER_FRONT` unter `FORK_LOWER`, `CALIPER_REAR` unter `SWINGARM`); `FRONT_WHEEL` und `FRONT_FENDER` hängen unter `FORK_LOWER`; Soziusrasten (`FOOTPEGS_PASSENGER`) und Heck/Kennzeichenhalter sind rahmenfest unter `CHASSIS`; `STEERING` dreht um die geneigte Lenkkopfachse. Pivot-Tabelle entsprechend bereinigt.
 - **Qualität/Stil:** Unfertige Formulierungen und Fragezeichen-Reste im Fließtext ersetzt; XSR-Kennzeichenhalter als zentral (Fotos) korrigiert; Hexwerte in 5.6 klar in Website-Swatch vs. PBR-Startwert/Fotoreferenz getrennt; Getriebebezeichnung auf Close-Ratio korrigiert.
-- **Abschlussprüfung nach dem Korrekturpass:** Manifest aus dem Build-Skript neu erzeugt, alle Bilder/Pfade/Links/Anker erneut geprüft, `git diff` leer, `git status` nur `?? research/`.
+- **Abschlussprüfung nach dem Korrekturpass:** Manifest aus dem Build-Skript neu erzeugt, alle Bilder/Pfade/Links/Anker erneut geprüft, `git diff` leer, `git status` nur `?? research/` (später nach `Motorradteile/` verschoben).
 
 **Änderungshistorie:**
 
