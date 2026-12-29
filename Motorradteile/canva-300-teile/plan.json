@@ -1,0 +1,93 @@
+{
+  "quelle": "Canva-Projekt „Motorräder und deren Teile in 3D – 300 Teile“",
+  "canva": {
+    "designId": "DAHfJfSrdJ4",
+    "titel": "Motorräder und deren Teile in 3D – 300 Teile",
+    "typ": "whiteboard",
+    "geprueftAm": "2026-12-29",
+    "exportDateien": ["plan.pdf", "plan.png", "plan-9600.png", "crop-table.png"],
+    "verwandteTafeln": [
+      { "designId": "DAHfJYCKYs0", "titel": "Motorräder und deren Teile in 3D – 300 Teile (Übersichtstafel)", "inhalt": "gleiche Übersichtstafel, etwas größer exportiert" },
+      { "designId": "DAHfJQLinA4", "titel": "Motorräder und deren Teile in 3D – Übersichtstafel", "inhalt": "Übersichtstafel für 400 Katalogteile; nennt wie die 300er-Tafel nur die 25 Stufe-A-Teile (Export: board-uebersicht.png)" },
+      { "designId": "DAHfJX6ckZM", "titel": "(ohne Titel)", "inhalt": "leere Tafel, Export vollständig weiß (board-x6ckzm-9600.png)" },
+      { "designId": "DAHfJFXBew8", "titel": "Motorräder und deren Teile in 3D", "inhalt": "leere Tafel, Export vollständig weiß (board-xbew8-9600.png)" }
+    ]
+  },
+  "tafelTitel": "Motorräder und deren Teile in 3D",
+  "untertitel": "Rieju MRT 50 SM Euro 5 · 300 wichtigste Teile (Rang 1–300 von 400 Katalogteilen) · 10 Ansichtsplätze je Teil · 2D-Bildreferenz, keine 3D-Modelle",
+  "stand": "29.11.2026",
+  "bezugsmodell": "Rieju MRT 50 SM Euro 5",
+  "umfang": 300,
+  "katalogTeileGesamt": 400,
+  "bildstatus": {
+    "teile": 300,
+    "baugruppen": 10,
+    "echteProduktfotos": 113,
+    "katalogkarten": 182,
+    "oemBaugruppenZeichnungen": 9,
+    "zeichnungsumrisse": 280,
+    "teileMitZehnAnsichten": 0,
+    "ansichtsplaetze": 3000,
+    "hinweis": "Tafelwortlaut: 3.000 Ansichtsplätze sind angelegt; 1.715 Nachweise belegt (davon 113 echte Bauteilfotos, 182 Katalogkarten, 280 Zeichnungsumrisse) und 1.425 leer markiert. Es gibt keine 10 Ansichten je Teil, maximal 1 Produktfoto pro Teil."
+  },
+  "baugruppen": [
+    { "name": "Rahmen / Chassis", "teile": 19, "rangVon": 1, "rangBis": 258, "fotos": 11, "katalogkarten": 7, "zeichnungTeile": 19, "notiz": "laut Tafel: 1 Foto fehlt direkt (Rang 258)" },
+    { "name": "Motor", "teile": 140, "rangVon": 5, "rangBis": 300, "fotos": 49, "katalogkarten": 91, "zeichnungTeile": 140, "notiz": "" },
+    { "name": "Auspuff / Kühlung / Luftfilter", "teile": 30, "rangVon": 45, "rangBis": 242, "fotos": 12, "katalogkarten": 18, "zeichnungTeile": 30, "notiz": "" },
+    { "name": "Bremsen", "teile": 17, "rangVon": 50, "rangBis": 264, "fotos": 10, "katalogkarten": 7, "zeichnungTeile": 17, "notiz": "" },
+    { "name": "Vorderradgabel / Federbein", "teile": 19, "rangVon": 63, "rangBis": 214, "fotos": 5, "katalogkarten": 14, "zeichnungTeile": 19, "notiz": "" },
+    { "name": "Räder / Reifen / Antrieb", "teile": 14, "rangVon": 13, "rangBis": 222, "fotos": 5, "katalogkarten": 5, "zeichnungTeile": 10, "notiz": "laut Tafel: 4 Serienteile ohne Bild" },
+    { "name": "Elektrik", "teile": 20, "rangVon": 162, "rangBis": 181, "fotos": 6, "katalogkarten": 14, "zeichnungTeile": 20, "notiz": "" },
+    { "name": "Kraftstofftank / Aktivkohlefilter", "teile": 11, "rangVon": 183, "rangBis": 262, "fotos": 2, "katalogkarten": 9, "zeichnungTeile": 11, "notiz": "" },
+    { "name": "Lenkung", "teile": 14, "rangVon": 78, "rangBis": 245, "fotos": 10, "katalogkarten": 4, "zeichnungTeile": 14, "notiz": "" },
+    { "name": "Verkleidung / Sitz", "teile": 16, "rangVon": 226, "rangBis": 299, "fotos": 3, "katalogkarten": 13, "zeichnungTeile": 0, "notiz": "keine Zeichnung (HTTP 404)" }
+  ],
+  "stufeA": [
+    { "rang": 1, "name": "Rahmen, komplett lackiert", "slug": "rahmen-komplett", "block": 1 },
+    { "rang": 2, "name": "Heckrahmen MRT Euro 5, mit Nieten", "slug": "heckrahmen", "block": 1 },
+    { "rang": 3, "name": "Schwinge, komplett, schwarz (MRT 2018)", "slug": "schwinge", "block": 1 },
+    { "rang": 4, "name": "Schwingenschoner", "slug": "schwingenschoner", "block": 1 },
+    { "rang": 5, "name": "Kurbelgehäuse, Paar (AM6, Kickstarter)", "slug": "kurbelgehaeuse-paar", "block": 1 },
+    { "rang": 6, "name": "Kurbelwelle, komplett", "slug": "kurbelwelle", "block": 1 },
+    { "rang": 7, "name": "Pleuel, komplett (Durchmesser 16 mm)", "slug": "pleuel", "block": 1 },
+    { "rang": 8, "name": "Zylinder/Kolben Ø 40,3 mm, grau (T1)", "slug": "zylinder-kolben-set", "block": 1 },
+    { "rang": 9, "name": "Kolben, komplett, Ø 40,3 mm", "slug": "kolben", "block": 1 },
+    { "rang": 10, "name": "Zylinderkopf, komplett", "slug": "zylinderkopf", "block": 2 },
+    { "rang": 11, "name": "Kolbenring-Set Ø 40,3 × 1,2 mm", "slug": "kolbenring-set", "block": 2 },
+    { "rang": 12, "name": "Kupplungsdruckplatte, komplett", "slug": "kupplungsdruckplatte", "block": 2 },
+    { "rang": 13, "name": "Kupplungskorb, Aluminium", "slug": "kupplungskorb", "block": 2 },
+    { "rang": 14, "name": "Kupplungskorb mit Primärrad Z = 20/71", "slug": "kupplungskorb-primaerrad", "block": 2 },
+    { "rang": 15, "name": "Kupplungsscheibe, Stahl, 1,2 mm dick", "slug": "kupplungsscheibe-stahl", "block": 2 },
+    { "rang": 16, "name": "Kupplungsscheibe, belegt", "slug": "kupplungsscheibe-belegt", "block": 2 },
+    { "rang": 17, "name": "Kupplungsdruckstange Ø 1,5 × 116,6 mm", "slug": "kupplungsdruckstange", "block": 2 },
+    { "rang": 18, "name": "Kupplungsnadel Ø 1,5 mm", "slug": "kupplungsnadel", "block": 3 },
+    { "rang": 19, "name": "Schaltmechanik, komplett (AM6, Kick-/E-Starter)", "slug": "schaltmechanik", "block": 3 },
+    { "rang": 20, "name": "Primärwelle", "slug": "primaerwelle", "block": 3 },
+    { "rang": 21, "name": "Sekundärwelle", "slug": "sekundaerwelle", "block": 3 },
+    { "rang": 22, "name": "Schaltwelle", "slug": "schaltwelle", "block": 3 },
+    { "rang": 23, "name": "Schaltwalze (Drum)", "slug": "schaltwalze", "block": 3 },
+    { "rang": 24, "name": "Zahnrad 2. Gang auf Primärwelle", "slug": "zahnrad-2-gang", "block": 3 },
+    { "rang": 25, "name": "Zahnrad 3./4. Gang auf Primärwelle", "slug": "zahnrad-3-4-gang", "block": 3 }
+  ],
+  "nachtrag": "29.12.2026 erneut geprüft: Canva-Liste (alle Designtypen) und Seiten abgefragt, die 2 noch nicht geprüften Tafeln exportiert (beide leer). Auch die 400er-Übersichtstafel nennt nur die 25 Stufe-A-Teile. Keine weitere Teileliste auffindbar; im Arbeitsordner gibt es keinen Ordner teile-400/galerie.",
+  "umsetzung": {
+    "stand": "2026-12-29",
+    "runde": 2,
+    "ansichtspruefung": "hinten (Runde 2) erledigt; zusätzlich vorne, schraeg, oben, unten. Gefunden und behoben: #03 Schwinge, #10 Zylinderkopf; danach ohne offene Fehler",
+    "gebaut": 25,
+    "vonTeilen": 300,
+    "ordner": "Motorradteile/3d-modelle/teile-300",
+    "index": "Motorradteile/3d-modelle/teile-300/index.json",
+    "vorschau": "Motorradteile/3d-modelle/teile-300/vorschau/uebersicht.png",
+    "generator": "scripts/build-mrt50-teile.mjs",
+    "pruefung": "Build, Schlüssel-Knoten, Maßbereiche, Koordinaten und GLTFLoader-Neuladen bestanden; Sichtprüfung aller 25 Teile in three.js (Übersicht hero; 14 Teile zusätzlich hero/side/top) mit Korrekturen an #01, #05, #06, #07, #24, #25; Gesamtprüfung Runde 1 (Ansicht seite) ohne offene Fehler. Runde 2: alle 25 Teile in hinten, vorne, schraeg, oben und unten geprüft; gefunden und behoben: #03 Schwinge (Querbrücke 7 mm neben den Armen, Umlenkungslaschen 1 mm unter der Brücke) und #10 Zylinderkopf (Brennraum-Scheibe flackerte mit der Dichtung).",
+    "offen": "Rang 26–300: Daten fehlen weiterhin (siehe fehlendeDaten); Runde 2 wartet auf Teileliste/Zeichnungen"
+  },
+  "oemHinweis": "Die OEM-Nummern auf der Canva-Tafel sind im Export nur unscharf lesbar und wurden deshalb nicht übernommen. Vor einer Bestellung bitte am Original abgleichen.",
+  "fehlendeDaten": [
+    "Die Tafel nennt nur die 25 Teile der Stufe A namentlich. Die Namen, Nummern und Bilder der Ränge 26–300 stehen nicht auf der Tafel.",
+    "Die Tafel verweist für die übrigen 100 Katalogteile auf „teile-400/galerie/index.html“; dieser Ordner ist im Arbeitsordner nicht vorhanden.",
+    "Die 9 OEM-Baugruppen-Zeichnungen (280 Teile), der Katalog und die Fotos sind auf der Tafel nur als kleine Vorschaubilder sichtbar (im Export nicht lesbar) und liegen nicht im Arbeitsordner.",
+    "Für die meisten Teile fehlen Einzelmaße. Ohne Zeichnung sind Modelle nur angenähert (siehe index.json der 3D-Teile)."
+  ]
+}

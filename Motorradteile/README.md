@@ -15,6 +15,10 @@ Hier liegen **alle Recherche-Archive** des Projekts JO-FE Motorradwerk an einem 
 | [`yamaha-125/`](yamaha-125/) | Yamaha WR125R, R125, MT-125, XSR125, YZ125 (+ Sonderausführungen, Ausblick 2027) | 149 | 34 | 46 MB | [manifest.json](yamaha-125/manifest.json) · [DOSSIER.md](yamaha-125/DOSSIER.md) · [README.md](yamaha-125/README.md) |
 | **Gesamt** | **14 Modelle** | **364** | **128** | **ca. 291 MB** | — |
 
+## 3D-Modelle
+
+Unter [`3d-modelle/`](3d-modelle/README.md) liegen 14 Motorräder und 28 Einzelteile als GLB-Dateien (für den Import in Spline). Erzeugt mit `node scripts/build-3d-kit.mjs`; die Leitdatei ist [`3d-modelle/index.json`](3d-modelle/index.json).
+
 ## Aufbau jedes Archivs
 
 ```text
