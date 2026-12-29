@@ -1,0 +1,88 @@
+V-Strom 250SX (DS250) – Owner's Manual, Suzuki Philippines (EN)
+================================================================
+Quelle: https://mc.suzuki.com.ph/wp-content/uploads/2023/11/DS250-V-Strom-250SX.pdf
+Lokal:  _quellen/handbuecher/VStrom250SX_Owner_Manual_EN.pdf (209 Seiten, ca. 30 MB)
+Abruf:  27.12.2026
+
+Hinweis: Das PDF ist überwiegend ein Scan. Als Text (OCR) liegen nur
+Seite 1 (Vorwort), Seite 2 (Einfahrhinweis) und die Seiten 202–206
+(Garantie und Serviceheft) vor; die übrigen Werte unten wurden aus den
+gescannten Seiten gelesen und sind hier als Auszug zusammengefasst.
+Das Handbuch gilt für alle Zielmärkte; einzelne Ausstattungen (z. B. USB)
+können je nach Marktversion abweichen.
+
+1) Textseiten des PDFs (wörtlich sinngemäß)
+-------------------------------------------
+S. 2  Einfahrzeit: Die ersten 1.600 km (1.000 Meilen) sind die
+      wichtigste Phase im Leben des Motorrads; übermäßige Hitze und
+      hohe Drehzahlen vermeiden.
+S. 202 Garantie (alle Modelle): 24 Monate oder 20.000 km (je nachdem,
+      was zuerst eintritt). Verschleißteile (u. a. Zündkerzen, Lampen,
+      Sicherungen, Reifen, Kette, Kettenräder) sind ausgenommen.
+S. 203–205 Serviceheft: 1.000 km (1. Monat), 4.000 km (4. Monat),
+      8.000 km (8. Monat), 12.000 km (12. Monat), 16.000 km (16. Monat),
+      20.000 km (24. Monat) – jeweils mit Öl-/Ölfilterwechsel-Abfrage.
+      (Das Serviceheft im Garantieanhang nennt dieses Export-Raster;
+      die Wartungstabelle im Handbuch selbst nennt 1.000 / 5.000 /
+      10.000 / 15.000 km, danach alle 5.000 km.)
+
+2) Aus den gescannten Seiten gelesene Werte
+-------------------------------------------
+Fahrwerk
+- Teleskopgabel vorn, nicht einstellbar: Federweg 120 mm.
+- Federbein hinten (Zweiarmschwinge): Federweg 143 mm, Federvorspannung
+  7-stufig einstellbar.
+- Lenkkopfwinkel 27°00′, Nachlauf 97 mm, Radstand 1440 mm.
+- Reifen vorn 100/90-19 M/C 57S, hinten 140/70-17 M/C 66S, schlauchlos.
+- Reifendruck kalt (Export/Philippinen): vorn 150 kPa (1,50 bar),
+  hinten 200 kPa (2,00 bar) – solo und zu zweit gleich.
+  (Japanische Typdaten nennen abweichend 175 / 225 kPa – Drittanbieter.)
+- Mindestprofiltiefe: vorn 1,6 mm, hinten 2,0 mm.
+
+Antrieb und Elektrik
+- Kette: 520er, 114 Glieder, DAIDO DID520VF3, endlos; Durchhang 20–30 mm;
+  Übersetzung Sekundär 40/13 (Primär 71/23).
+- Zündkerze: NGK MR8E-9, Elektrodenabstand 0,8–0,9 mm.
+- Batterie: 12 V 6 Ah (10 HR), Typ YTX7L-BS.
+- Sicherungen: 20 A, 15 A, 10 A, 10 A; ABS-Sicherung 15 A und 10 A.
+- USB-Anschluss: 5 V / 2 A (links neben dem Display).
+- Öl-Erinnerungsanzeige: 500 bis 5.000 km einstellbar (Standard 3.000 km).
+
+Motor und Schmierstoffe
+- Öl: SAE 10W-40, API SG–SN, JASO MA/MA1/MA2.
+- Ölkühlung (SOCS), kein Wasserkühlmittel; Kraftstoffeinspritzung.
+- Leerlaufdrehzahl siehe Handbuch-Aufkleber (marktabhängig).
+
+Wartung (Handbuch-Wartungstabelle)
+- 1.000 / 5.000 / 10.000 / 15.000 km, danach im 5.000-km-Raster.
+- Einfahrzeit 1.600 km.
+- Zündkerze alle 10.000 km prüfen/wechseln.
+- Kette alle 1.000 km reinigen und schmieren, Durchhang 20–30 mm.
+- Bremsflüssigkeit alle 2 Jahre; Kraftstoffschlauch und Bremsschlauch
+  alle 4 Jahre.
+- Luftfilter, Ölfilter, Ventilspiel usw. nach Tabelle (Intervallanzeige
+  und Einschränkungen im Handbuch beachten).
+
+Anzugsmomente (Auswahl)
+- Ölablassschraube 21 N·m, Ölfilter 10 N·m.
+- Vorderachse 65 N·m, Achsklemmschrauben 23 N·m.
+- Vorderer Bremssattel 26 N·m, Hinterachsmutter 65 N·m.
+- Sensoren 10 N·m.
+
+Gewicht / Zuladung
+- Zulässiges Gesamtgewicht (GVWR): 345 kg.
+- Fahrzeuggewicht (PH-Modell): 167 kg fahrfertig
+  (Japan-Katalog 2026: 164 kg; die Differenz ist marktbedingt).
+
+3) Nicht im Handbuch enthalten
+------------------------------
+- Windschildmaße (nicht veröffentlicht).
+- Felgenbreiten (im Handbuch nicht genannt; Drittanbieter: 19×2.50 /
+  17×4.00).
+- Sattelhersteller (Drittanbieter: ByBre) und Federbein-Hersteller.
+- Ventilspiel als konkrete Zahl (nur als Plattformwert der Gixxer-250-
+  Reihe bekannt: Einlass 0,10–0,16 mm / Auslass 0,20–0,26 mm).
+
+Zitierhinweis: Werte aus diesem Auszug im Dossier/Manifest mit "Handbuch"
+kennzeichnen; Drittanbieter-Angaben (JP-Reifendruck, Felgenbreiten,
+ByBre, Maxxis) bleiben ausdrücklich als solche markiert.

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -20,13 +20,13 @@ import { PERSPECTIVES } from '../../shared/types';
 import { apiGet, errorMessage, isAbortError } from '../lib/api';
 import { useAuth } from '../context/AuthContext';
 import { BikeCard } from '../components/BikeCard';
+import { BikePhoto3D } from '../components/BikePhoto3D';
 import { OpeningFilm } from '../components/OpeningFilm';
 import { OpeningStage } from '../components/OpeningStage';
 import { Reveal } from '../components/Reveal';
 import { ErrorBlock } from '../components/ui';
 import { STORYBOARD } from '../data/storyboard';
-import { BikeViewer } from '../three/BikeViewer';
-import { ORIGINAL_VISUALS } from '../three/originalVisuals';
+import { modelPhotoPath } from '../three/bikes';
 
 interface CatalogSummary {
   categories: Category[];
@@ -42,7 +42,7 @@ const FEATURE_CARDS = [
     status: 'Aktiv',
     tone: 'badge--ok',
     title: 'Modularer 3D-Konfigurator',
-    text: 'Zwölf sichtbare Bauteile im Testträger, einzeln anklickbar, austauschbar und entnehmbar. Jede Änderung erscheint sofort im Modell.',
+    text: 'Zwölf sichtbare Bauteile im 3D-Modell, einzeln anklickbar, austauschbar und entnehmbar. Jede Änderung erscheint sofort im Modell.',
     to: '/konfigurator',
   },
   {
@@ -58,7 +58,7 @@ const FEATURE_CARDS = [
     status: 'Demo-Dekore',
     tone: 'badge--warn',
     title: 'Dekor-Konfigurator',
-    text: 'Farbvarianten und Muster wechseln direkt auf Tank und Verkleidung des 3D-Testträgers. Weitere Dekore lassen sich im Adminbereich pflegen.',
+    text: 'Farbvarianten und Muster wechseln direkt auf Tank und Verkleidung des 3D-Modells. Weitere Dekore lassen sich im Adminbereich pflegen.',
     to: '/konfigurator',
   },
   {
@@ -88,50 +88,24 @@ const FEATURE_CARDS = [
 ];
 
 function Preview3D() {
-  const ref = useRef<HTMLDivElement | null>(null);
-  const [inView, setInView] = useState(false);
-
-  useEffect(() => {
-    const node = ref.current;
-    if (!node) return;
-    if (typeof IntersectionObserver === 'undefined') {
-      setInView(true);
-      return;
-    }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          setInView(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin: '240px 0px' },
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <div className="home-scene scene-frame" ref={ref}>
-      <div className="home-scene__viewport">
-        {inView ? (
-          <BikeViewer visuals={ORIGINAL_VISUALS} preview autoRotate />
-        ) : (
-          <div className="scene-loading" aria-hidden="true">
-            <span className="spinner" />
-            <span>3D-Vorschau wird vorbereitet …</span>
-          </div>
-        )}
+    <div className="home-scene scene-frame">
+      <div className="home-scene__viewport home-scene__viewport--photo">
+        <BikePhoto3D
+          src={modelPhotoPath('rieju-mrt-50-sm-trophy-mirage')}
+          alt="Rieju MRT 50 SM Trophy Mirage – 3D-Foto"
+          intensity={16}
+        />
       </div>
       <div className="scene-overlay scene-overlay--top">
         <span className="badge badge--accent">
-          <span className="status-dot" /> Live-Szene · Testträger TM-01
+          <span className="status-dot" /> 3D-Foto · Rieju MRT 50 SM Trophy Mirage
         </span>
-        <span className="badge">Auto-Rotation</span>
+        <span className="badge">Freigestellt</span>
       </div>
       <div className="scene-overlay scene-overlay--bottom">
-        <span className="scene-hint">Ziehen: drehen · Mausrad / Pinch: zoomen</span>
-        <Link to="/konfigurator" className="btn btn--primary btn--sm scene-cta">
+        <span className="scene-hint">Mauszeiger neigt das Motorrad · im Konfigurator drehen &amp; Bauteile tauschen</span>
+        <Link to="/konfigurator?motorrad=rieju-mrt-50-sm-trophy-mirage" className="btn btn--primary btn--sm scene-cta">
           Im Konfigurator öffnen <ArrowUpRight size={15} />
         </Link>
       </div>
@@ -226,11 +200,11 @@ export function HomePage() {
 
           <div className="hero__visual">
             <div className="hero__frame">
-              <OpeningStage scene={STORYBOARD[0]} compact />
+              <OpeningStage scene={STORYBOARD[0]} compact bikePhoto />
             </div>
             <div className="hero__frame-caption">
-              <span className="mono">Platzhalter für die Eröffnungsanimation</span>
-              <span className="mono">Kamera &amp; Assets vorbereitet</span>
+              <span className="mono">3D-Darstellung · Rieju MRT 50 SM Trophy Mirage</span>
+              <span className="mono">Freigestellt · schwebend in 3D</span>
             </div>
           </div>
         </div>
@@ -244,7 +218,7 @@ export function HomePage() {
             </div>
             <div className="hero__rail-item">
               <span className="mono">02 / Konfigurator</span>
-              <strong>Modularer 3D-Testträger</strong>
+              <strong>Detaillierte 3D-Modelle</strong>
               <span>Bauteile tauschen, entfernen, zurücksetzen</span>
             </div>
             <div className="hero__rail-item">
@@ -398,8 +372,8 @@ export function HomePage() {
                 </h2>
               </div>
               <div className="section-head__aside">
-                <Link to="/konfigurator" className="text-link">
-                  Testträger konfigurieren <ArrowRight size={15} />
+                <Link to="/konfigurator?motorrad=rieju-mrt-50-sm-trophy-mirage" className="text-link">
+                  3D-Modell konfigurieren <ArrowRight size={15} />
                 </Link>
               </div>
             </div>
@@ -417,7 +391,7 @@ export function HomePage() {
                     <h3>Bauteil im 3D-Modell wählen</h3>
                     <p>
                       Klicke Reifen, Auspuff, Sitzbank oder Tank direkt im Modell an – oder nutze die Kategorien links. Das gewählte
-                      Bauteil leuchtet pastell-azurblau auf.
+                      Bauteil wird hervorgehoben und die Kamera lässt sich darauf fokussieren.
                     </p>
                   </div>
                 </div>
@@ -442,11 +416,11 @@ export function HomePage() {
                   </div>
                 </div>
                 <div className="config-step__cta">
-                  <Link to="/konfigurator" className="btn btn--primary">
-                    <Box size={16} /> Testträger TM-01 öffnen
+                  <Link to="/konfigurator?motorrad=rieju-mrt-50-sm-trophy-mirage" className="btn btn--primary">
+                    <Box size={16} /> 3D-Modell konfigurieren
                   </Link>
-                  <Link to="/konfigurator?motorrad=rieju-mrt-50-sm-trophy-mirage" className="btn btn--ghost">
-                    Rieju-Demo öffnen <ArrowUpRight size={15} />
+                  <Link to="/konfigurator" className="btn btn--ghost">
+                    Testträger TM-01 öffnen <ArrowUpRight size={15} />
                   </Link>
                 </div>
               </div>
@@ -582,7 +556,7 @@ export function HomePage() {
                   Bereit für <span className="accent-text">deine Variante?</span>
                 </h2>
                 <p className="lead">
-                  Öffne den Testträger, tausche das erste Bauteil und speichere deine Konfiguration. Oder starte mit deinem eigenen
+                  Öffne ein 3D-Modell, tausche das erste Bauteil und speichere deine Konfiguration. Oder starte mit deinem eigenen
                   Motorradprojekt.
                 </p>
               </div>
@@ -595,7 +569,7 @@ export function HomePage() {
                 </Link>
               </div>
               <div className="cta-band__mark" aria-hidden="true">
-                TM-01
+                3D
               </div>
             </div>
           </Reveal>

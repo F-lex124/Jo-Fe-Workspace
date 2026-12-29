@@ -1,0 +1,1007 @@
+--- Seite 1 ---
+GSX250RL/RLX
+OWNER’S MANUAL 
+
+
+--- Seite 2 ---
+This manual should be considered a permanent part of the 
+motorcycle and should remain with the motorcycle when resold 
+or otherwise transferred to a new owner or operator. The 
+manual contains important safety information and instructions 
+which should be read carefully before operating the motorcycle. 
+
+
+--- Seite 3 ---
+IMPORTANT 
+BREAK-IN (RUNNING-IN) INFORMATION 
+FOR YOUR MOTORCYCLE 
+The first 1600 km are the most important in 
+the life of your motorcycle. Proper break-in 
+operation during this time will help ensure 
+maximum life and performance from your 
+new motorcycle. Suzuki parts are manufac­
+tured 
+of 
+high 
+quality 
+materials, 
+and 
+machined parts are finished to close toler­
+ances. Proper break-in operation allows the 
+machined surfaces to polish each other and 
+mate smoothly. 
+Motorcycle 
+reliability 
+and 
+performance 
+depend on special care and restraint exer­
+cised during the break-in period. It is espe­
+cially important that you avoid operating the 
+engine in a manner which could expose the 
+engine parts to excessive heat. 
+Please refer to the BREAK-IN (RUNNING­
+IN) section for specific break-in recommen­
+dations. 
+For further inquiries & concerns, feel free to 
+contact us at:
+SUZUKI PHILIPPINES, INCORPORATED
+CUSTOMER CARE DEPARTMENT
+126 Progress Avenue, Carmelray Industrial 
+Park 1, Carmeltown, Canlubang, Calamba City 
+4028, Laguna
+
+
+--- Seite 4 ---
+
+
+--- Seite 5 ---
+FOREWORD 
+Motorcycling is one of the most exhilarating 
+sports and to ensure your riding enjoyment, 
+you should become thoroughly familiar with 
+the information presented in this Owner's 
+Manual before riding the motorcycle. 
+The proper care and maintenance that your 
+motorcycle requires is outlined in this man­
+ual. By following these instructions explicitly 
+-ou will ensure a long trouble-free operating 
+life for your motorcycle. Your authorized 
+Suzuki dealer has experienced technicians 
+that are trained to provide your machine with
+the best possible service with the right tools 
+and equipment. 
+All information, illustrations and specifica­
+tions contained in this manual are based on 
+the latest product information available at 
+the time of publication. Due to improve­
+ments or other changes, there may be some 
+discrepancies in this manual and your 
+motorcycle. Suzuki reserves the right to 
+make changes at any time. 
+Please note that this manual applies to all 
+specifications or all respective destinations 
+and explains all equipment. Therefore, your 
+model may have different standard features 
+than shown in this manual. 
+SUZUKI PHILIPPINES, INCORPORATED
+
+
+--- Seite 6 ---
+
+
+--- Seite 7 ---
+
+
+--- Seite 8 ---
+
+
+--- Seite 9 ---
+
+
+--- Seite 10 ---
+
+
+--- Seite 11 ---
+
+
+--- Seite 12 ---
+
+
+--- Seite 13 ---
+
+
+--- Seite 14 ---
+
+
+--- Seite 15 ---
+
+
+--- Seite 16 ---
+
+
+--- Seite 17 ---
+
+
+--- Seite 18 ---
+
+
+--- Seite 19 ---
+
+
+--- Seite 20 ---
+
+
+--- Seite 21 ---
+
+
+--- Seite 22 ---
+
+
+--- Seite 23 ---
+
+
+--- Seite 24 ---
+
+
+--- Seite 25 ---
+
+
+--- Seite 26 ---
+
+
+--- Seite 27 ---
+
+
+--- Seite 28 ---
+
+
+--- Seite 29 ---
+
+
+--- Seite 30 ---
+
+
+--- Seite 31 ---
+
+
+--- Seite 32 ---
+
+
+--- Seite 33 ---
+
+
+--- Seite 34 ---
+
+
+--- Seite 35 ---
+
+
+--- Seite 36 ---
+
+
+--- Seite 37 ---
+
+
+--- Seite 38 ---
+
+
+--- Seite 39 ---
+
+
+--- Seite 40 ---
+
+
+--- Seite 41 ---
+
+
+--- Seite 42 ---
+
+
+--- Seite 43 ---
+
+
+--- Seite 44 ---
+
+
+--- Seite 45 ---
+
+
+--- Seite 46 ---
+
+
+--- Seite 47 ---
+
+
+--- Seite 48 ---
+
+
+--- Seite 49 ---
+
+
+--- Seite 50 ---
+
+
+--- Seite 51 ---
+
+
+--- Seite 52 ---
+
+
+--- Seite 53 ---
+
+
+--- Seite 54 ---
+
+
+--- Seite 55 ---
+
+
+--- Seite 56 ---
+
+
+--- Seite 57 ---
+
+
+--- Seite 58 ---
+
+
+--- Seite 59 ---
+
+
+--- Seite 60 ---
+
+
+--- Seite 61 ---
+
+
+--- Seite 62 ---
+
+
+--- Seite 63 ---
+
+
+--- Seite 64 ---
+
+
+--- Seite 65 ---
+
+
+--- Seite 66 ---
+
+
+--- Seite 67 ---
+
+
+--- Seite 68 ---
+
+
+--- Seite 69 ---
+
+
+--- Seite 70 ---
+
+
+--- Seite 71 ---
+
+
+--- Seite 72 ---
+
+
+--- Seite 73 ---
+
+
+--- Seite 74 ---
+
+
+--- Seite 75 ---
+
+
+--- Seite 76 ---
+
+
+--- Seite 77 ---
+
+
+--- Seite 78 ---
+
+
+--- Seite 79 ---
+
+
+--- Seite 80 ---
+
+
+--- Seite 81 ---
+
+
+--- Seite 82 ---
+MAINTENANCE CHART 
+Interval: This interval should be judged by number of months or odometer reading, whichever 
+comes first. 
+6-4
+ km
+1000
+4000
+8000
+12000
+16000
+20000
+ Months
+1
+4
+8
+12
+16
+24
+-
+I
+I
+R
+I
+I
+T
+T
+T
+T
+T
+T
+I
+I
+I
+I
+I
+I
+-
+I
+I
+R
+I
+I
+-
+I
+I
+I
+I
+I
+-
+-
+I
+I
+-
+I
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+R
+I
+I
+I
+I
+I
+R
+I
+I
+I
+I
+I
+I
+ Air cleaner element    (             6-20)
+*Evaporative emission control system
+ Clutch cable play (             6-38)
+ Throttle cable play (             6-36)
+Interval
+Item
+*Replace every 15000 km
+*Cylinder head nuts, cylinder nuts, exhaust pipe and muffler 
+bolts and nut
+*Valve clearance
+ Sparkplug (             6-25)
+*Replace every 10000 km
+ Fuel Hose (             6-29)
+*Replace every 4 years
+ Engine oil (             6-30)
+ Engine oil filter (             6-31)
+Clean and lubricate every 1000km
+ Drive chain (             6-39)
+*Brakes (             6-44)
+ Brake hose (             6-45)
+*Replace every 2 years
+ Brake fluid (             6-44)
+*Replace every 2 years
+ Tires (             6-52)
+
+
+--- Seite 83 ---
+NOTE: I= Inspect and clean, adjust, replace or lubricate as necessary; 
+R= Replace; T = Tighten 
+6-5
+ km
+1000
+4000
+8000
+12000
+16000
+20000
+ Months
+1
+4
+8
+12
+16
+24
+I
+-
+I
+I
+I
+I
+-
+I
+-
+I
+-
+I
+-
+-
+I
+-
+-
+I
+T
+T
+T
+T
+T
+T
+Interval
+Item
+Lubricate every 1000km
+*Steering
+*Front fork
+*Rear suspension    (             2-36)
+*Chassis nuts and bolts
+ Lubrication (             6-13)
+
+
+--- Seite 84 ---
+
+
+--- Seite 85 ---
+
+
+--- Seite 86 ---
+
+
+--- Seite 87 ---
+
+
+--- Seite 88 ---
+
+
+--- Seite 89 ---
+
+
+--- Seite 90 ---
+
+
+--- Seite 91 ---
+
+
+--- Seite 92 ---
+
+
+--- Seite 93 ---
+
+
+--- Seite 94 ---
+
+
+--- Seite 95 ---
+
+
+--- Seite 96 ---
+
+
+--- Seite 97 ---
+
+
+--- Seite 98 ---
+
+
+--- Seite 99 ---
+
+
+--- Seite 100 ---
+
+
+--- Seite 101 ---
+
+
+--- Seite 102 ---
+
+
+--- Seite 103 ---
+
+
+--- Seite 104 ---
+
+
+--- Seite 105 ---
+
+
+--- Seite 106 ---
+
+
+--- Seite 107 ---
+
+
+--- Seite 108 ---
+
+
+--- Seite 109 ---
+
+
+--- Seite 110 ---
+
+
+--- Seite 111 ---
+
+
+--- Seite 112 ---
+
+
+--- Seite 113 ---
+
+
+--- Seite 114 ---
+
+
+--- Seite 115 ---
+
+
+--- Seite 116 ---
+
+
+--- Seite 117 ---
+
+
+--- Seite 118 ---
+
+
+--- Seite 119 ---
+
+
+--- Seite 120 ---
+
+
+--- Seite 121 ---
+
+
+--- Seite 122 ---
+
+
+--- Seite 123 ---
+
+
+--- Seite 124 ---
+
+
+--- Seite 125 ---
+
+
+--- Seite 126 ---
+
+
+--- Seite 127 ---
+
+
+--- Seite 128 ---
+
+
+--- Seite 129 ---
+
+
+--- Seite 130 ---
+
+
+--- Seite 131 ---
+
+
+--- Seite 132 ---
+
+
+--- Seite 133 ---
+
+
+--- Seite 134 ---
+
+
+--- Seite 135 ---
+
+
+--- Seite 136 ---
+
+
+--- Seite 137 ---
+
+
+--- Seite 138 ---
+
+
+--- Seite 139 ---
+
+
+--- Seite 140 ---
+
+
+--- Seite 141 ---
+
+
+--- Seite 142 ---
+
+
+--- Seite 143 ---
+
+
+--- Seite 144 ---
+
+
+--- Seite 145 ---
+
+
+--- Seite 146 ---
+
+
+--- Seite 147 ---
+
+
+--- Seite 148 ---
+
+
+--- Seite 149 ---
+
+
+--- Seite 150 ---
+
+
+--- Seite 151 ---
+
+
+--- Seite 152 ---
+
+
+--- Seite 153 ---
+
+
+--- Seite 154 ---
+
+
+--- Seite 155 ---
+
+
+--- Seite 156 ---
+
+
+--- Seite 157 ---
+
+
+--- Seite 158 ---
+
+
+--- Seite 159 ---
+
+
+--- Seite 160 ---
+
+
+--- Seite 161 ---
+
+
+--- Seite 162 ---
+
+
+--- Seite 163 ---
+
+
+--- Seite 164 ---
+
+
+--- Seite 165 ---
+
+
+--- Seite 166 ---
+
+
+--- Seite 167 ---
+
+
+--- Seite 168 ---
+
+
+--- Seite 169 ---
+
+
+--- Seite 170 ---
+
+
+--- Seite 171 ---
+
+
+--- Seite 172 ---
+
+
+--- Seite 173 ---
+
+
+--- Seite 174 ---
+EXPENDABLE PARTS NOT 
+COVERED BY WARRANTY
+•
+Spark plugs
+•
+Lamp bulbs
+•
+Fuses
+•
+Rubber parts except engine oil seals
+•
+Bolts, nuts, washers
+•
+Brake / clutch linings
+•
+Cables
+•
+Gaskets
+•
+Tires and inner tubes
+•
+Mags
+•
+Spokes
+•
+Sprockets (Engine and wheel)
+•
+Drive chain / V-belt
+•
+Battery
+CONDITIONS NOT COVERED BY 
+WARRANTY
+•
+Units that have not undergone required
+periodic inspection.
+•
+Units serviced by mechanics not autho-
+rized by Suzuki.
+•
+Units damaged by use of parts other
+than Suzuki Genuine Parts.
+•
+Damages caused by users negligence
+or abuse.
+•
+Delivery or transport problems.
+•
+Changes or alterations in the unit not
+recommended by Suzuki.
+•
+Accidents, collisions, over-revolution of
+engine, racing...
+•
+Use of fuel and oil not recommended by
+Suzuki.
+•
+Trouble caused by breaking a seal or
+disassembling any unremovable parts
+such as ECM, CDI unit, switches, speed-
+ometer, oil pump, fuel pump, etc.
+•
+Trouble caused by inappropriate care
+(Rusting, fading of color, natural deterio-
+ration, etc.)
+Warranty System 
+WARRANTY COVERAGE
+FOR ALL MODELS
+24 months or      20,000km
+whichever comes first
+
+
+--- Seite 175 ---
+SERVICE RECORD
+Reliability and performance depend on the special care and maintenance of your motorcycle.
+Visit your dealers for Periodic Maintenance Service when your motorcycle has reached the
+specified number of month/s or kilometer reading (whichever comes first) as shown below.
+Owner’s 
+Name
+Dealer 
+Name
+Address
+Address
+Model
+Color
+Date Purchased
+Eng No.
+Frame No.
+1st Month (1,000 km) Service
+Service Date
+Km Reading
+JO No.
+Servicing
+Dealer / Address
+Mechanic Name / 
+Signature
+Customer 
+Name / 
+Signature
+Replaced Oil?
+  YES
+  NO
+Replaced  
+Oil filter?
+  YES
+  NO
+If YES what 
+oil brand?
+
+
+--- Seite 176 ---
+4th Month (4,000 km) Service
+Service Date
+Km Reading
+JO No.
+Servicing
+Dealer / Address
+Mechanic Name / 
+Signature
+Customer 
+Name / 
+Signature
+Replaced Oil?
+  YES
+  NO
+Replaced  
+Oil filter?
+  YES
+  NO
+If YES what 
+oil brand?
+8th Month (8,000 km) Service
+Service Date
+Km Reading
+JO No.
+Servicing
+Dealer / Address
+Mechanic Name / 
+Signature
+Customer 
+Name / 
+Signature
+Replaced Oil?
+  YES
+  NO
+Replaced  
+Oil filter?
+  YES
+  NO
+If YES what 
+oil brand?
+12th Month (12,000 km) Service
+Service Date
+Km Reading
+JO No.
+Servicing
+Dealer / Address
+Mechanic Name / 
+Signature
+Customer 
+Name / 
+Signature
+Replaced Oil?
+  YES
+  NO
+Replaced  
+Oil filter?
+  YES
+  NO
+If YES what 
+oil brand?
+
+
+--- Seite 177 ---
+16th Month (16,000 km) Service
+Service Date
+Km Reading
+JO No.
+Servicing
+Dealer / Address
+Mechanic Name / 
+Signature
+Customer 
+Name / 
+Signature
+Replaced Oil?
+  YES
+  NO
+Replaced  
+Oil filter?
+  YES
+  NO
+If YES what 
+oil brand?
+24th Month (20,000 km) Service
+Service Date
+Km Reading
+JO No.
+Servicing
+Dealer / Address
+Mechanic Name / 
+Signature
+Customer 
+Name / 
+Signature
+Replaced Oil?
+  YES
+  NO
+Replaced  
+Oil filter?
+  YES
+  NO
+If YES what 
+oil brand?
+
+
+--- Seite 178 ---
+REPAIR AND INSPECTION RECORD
+ (To be filled up by Suzuki dealer’s mechanic.)
+Repair 
+Order No.
+Repair Description
+Servicing Dealer
+Mechanic Name
+Repair Date
+dd/mo/yr
+Km 
+Reading
+
+
+--- Seite 179 ---
+
+
+--- Seite 180 ---

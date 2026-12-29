@@ -1,6 +1,6 @@
 # JO-FE Motorradwerk – Phase 1
 
-Fundament einer modernen Motorrad-Konfigurationsplattform: Katalog, Motorrad-Detailseiten, modularer 3D-Konfigurator mit Testträger, Teilebibliothek, Kompatibilitätssystem, Dekore, Upload-Assistent für eigene Motorräder, Konto- und Projektbereich, KI-Schnittstelle, Administrationsbereich und vorbereiteter Eröffnungsfilm.
+Fundament einer modernen Motorrad-Konfigurationsplattform: Katalog, Motorrad-Detailseiten, 3D-Konfigurator mit detaillierten Modellen aller 14 Katalogmotorräder und Testträger, Teilebibliothek, Kompatibilitätssystem, Dekore, Upload-Assistent für eigene Motorräder, Konto- und Projektbereich, KI-Schnittstelle, Administrationsbereich und vorbereiteter Eröffnungsfilm.
 
 Alle fachlichen Daten kommen aus einer zentralen SQLite-Datenbank. Es werden keine Leistungsdaten, Preise, Kompatibilitäten oder KI-Ergebnisse erfunden: Unbekanntes bleibt sichtbar „unbekannt“, fehlende Anbieter werden als nicht verbunden gemeldet.
 
@@ -67,15 +67,37 @@ shared/types.ts   Gemeinsame Datenverträge, Slots, Perspektiven, Limits, Format
 src/
   pages/          Startseite, Katalog/Klassen, Detail, Konfigurator, Teile, Projekte,
                   Assistent, Konto, Auth, Admin, 404
-  components/     Header/Footer, BikeArt/BikeCard, 3D-Viewer, GLB-Viewer, OpeningStage/Film,
+  components/     Header/Footer, BikeArt/BikeCard/BikePhoto3D, 3D-Viewer, GLB-Viewer, OpeningStage/Film,
                   Modal, Badges, ProtectedRoute, Reveal
-  three/          Prozeduraler Testträger: MotorcycleModel, BikeScene, Kamera-Presets, Visuals
+  three/          Prozedurale 3D-Modelle: bikes/ (14 Katalog-Kits + gemeinsame Basis), KitModel,
+                  BikeScene, Kamera-Presets, Visuals; MotorcycleModel = Testträger-Fallback
   context/        Auth- und Toast-Kontext
-  styles/         base.css (Designsystem), home.css, pages.css, configurator.css
+  styles/         base.css (Tokens), home.css, pages.css, configurator.css, theme.css (Designsystem „Nordlicht“)
   lib/api.ts      Fetch-Wrapper mit Cookie-Auth, Fehlernormalisierung, Abort-Support
 scripts/api-check.ts  Automatisierter API-Prüflauf (208 Prüfungen)
 data/             SQLite-DB (app.db), Uploads (uploads/projects, uploads/models), Logs
 ```
+
+### 3D-Modelle der Katalogmotorräder
+
+Alle 14 Katalogmotorräder besitzen ein eigenes prozedurales Three.js-Modell in `src/three/bikes/` (Maßstab 1:1 in Metern, +X vorn, +Y hoch, Boden y = 0):
+
+| Familie | Datei | Modelle (Slug) |
+|---|---|---|
+| Rieju | `riejuMrt.tsx` | `rieju-mrt-50-sm-trophy-mirage`, `rieju-mrt-50-sm-trophy`, `rieju-mrt-50-sm-pro`, `rieju-mrt-50-sm-low`, `rieju-mrt-50-sm-matt-grey` |
+| Yamaha | `yamahaR125.tsx` | `yamaha-r125` |
+| Yamaha | `yamahaRoadsters.tsx` | `yamaha-mt-125`, `yamaha-xsr125` |
+| Yamaha | `yamahaOffroad.tsx` | `yamaha-wr125r`, `yamaha-yz125` |
+| Suzuki | `suzukiGixxer.tsx` | `suzuki-gixxer-250`, `suzuki-gixxer-sf-250` |
+| Suzuki | `suzukiGsx250r.tsx` | `suzuki-gsx250r` |
+| Suzuki | `suzukiVstrom.tsx` | `suzuki-v-strom-250sx` |
+
+- Detailumfang je Modell: Motor mit Kühlrippen und Gehäuseschrauben, Kühler mit Netz und Schläuchen, Bremsleitungen, Bowdenzüge, Kabelbaum, Instrumente, Schalter, Hebel, Federbein-Umlenkung, Kettenführung/-schutz, Rad- und Rahmenschrauben, Embleme, Dekore und Schrauben an Verkleidung und Anbauteilen. Große Werksgrafiken (Schriftzüge, Streifen, Farbfelder auf Tank, Shrouds und Verkleidungen) werden als Canvas-Textur-Decals über `src/three/bikes/graphics.tsx` (`GraphicDecal`, `drawSkewText`, `useCanvasTexture`) aufgebracht.
+- Registry: `src/three/bikes/index.ts` (`MODEL_KITS`, `hasModelKit`, `modelRenderPath`). Die Rieju-Kits reagieren auf die globalen Bauteil-Visuals des Konfigurators (`stock`/`alt`/`removed`, Auspuff, Antrieb); Lackierung und Dekore kommen aus der Livery des Motorrads.
+- Viewer: `KitModel` + `BikeScene` mit eigenen Real-Kameras (`camera.ts`, Modus `real`), Detailansichten und Teil-Fokus. `MotorcycleModel` bleibt als Testträger-Fallback für Modelle ohne Kit.
+- Einbindung: Katalogkarten, Hero, die Konfigurator-Vorschau der Startseite, die Detailseite und der Konfigurator zeigen die freigestellten Studiofotos aus den Referenzarchiven (`public/models/photos/<slug>.webp`, transparenter Hintergrund, Bodenschatten, weiße Füllflächen und Radzwischenräume entfernt; erzeugt mit `scripts/cutout_photos.py`) als schwebende 3D-Objekte mit perspektivischer Zeiger-Neigung und Schatten (`src/components/BikePhoto3D.tsx`). Detailseite und Konfigurator starten mit dem „3D-Foto“ und lassen sich per Umschalter auf das interaktive „3D-Modell“ stellen (prozedurale Näherung; im Konfigurator mit Bauteil-Picking, Dekoren und Kameraperspektiven; Rieju mit Demo-Regeln, übrige Modelle „Nur Ansicht“). Sobald im Konfigurator ein Dekor oder Bauteil geändert wird, wechselt die Vorschau automatisch auf das 3D-Modell, damit die Änderung sichtbar ist. Die gerenderten Studioaufnahmen der 3D-Modelle (`public/models/renders/<slug>.jpg`, 1280×800) bleiben für die 3D-Bühne und als Rendering-Referenz erhalten.
+- Referenzarchive: `Motorradteile/` (aus dem GitHub-Repo, Stand `main`; 14 Modelle, 364 Referenzfotos, Dossiers und Manifeste). Alle Kits wurden anhand dieser Vorlagen in mehreren Runden neu aufgebaut (Maße, Silhouette, Verkleidungen, Farben, Details); zuletzt wurden alle 14 Modelle in einer weiteren Runde anhand der Fotos nachgeschärft (Rieju: schmale Maske, langer Kotflügel, schlanker Auspuff, Heck; R125: größere Seitenverkleidung, kürzere Nase, dickeres Heck; MT-125: größerer Tank und Shroud, Rahmenabdeckung, kürzerer Auspuff; XSR125: kleineres Seitenteil; YZ125: dünne Startnummerntafel, Heckplatten, höhere Gabel, Auspuff; WR125R: schmale Maske, Shrouds, kompakterer Motor; Gixxer 250/SF 250: höherer Tank, kürzeres Heck, kleinere Grafiken; GSX250R: langes Heck, Windschild, größerer Auspuff; V-Strom 250 SX: flacherer Tank, höheres Heck, Windschild, Gepäckträger). In der abschließenden Politurrunde wurden die letzten sichtbaren Abweichungen gezielt nachgebessert (R125: durchgehender Übergang Tank/Seitenverkleidung, volleres Heck, spitzere Nase; MT-125: runder Auspuff mit Hitzeschild, eckigere Maske mit LED-Pods, Shroud-Grafik; Gixxer SF 250: Livery, Heckflanke und Verkleidungsschnitt nach Fotomessung; V-Strom 250 SX: höherer Tank, kräftigerer Schnabel, höheres Windschild, Gepäckträger; WR125R: dunklere Motorgehäuse, tiefersitzender Auspuff, größere Maske, Heck). Die Fotos dienen als Modellierungsreferenz und werden nach Klärung der Bildrechte als freigestellte WebP-Cutouts veröffentlicht.
+- Renderings neu erzeugen: `/modell-buehne/:slug` öffnen, nach dem Laden des Canvas einen Screenshot (1280×800, JPEG) als `public/models/renders/<slug>.jpg` speichern und `npm run build` ausführen (kopiert `public/` nach `dist/`). Die Bühne rendert mit 2-facher Supersampling-Auflösung und einer 3/4-Home-Kamera mit Tele-Brennweite (9° statt 30°, `REAL_PRESETS.home`/`getCameraFov`), damit die Modelle formatfüllend erscheinen und das Vorderrad nur wenig größer wirkt als das Hinterrad (wie auf den Fotos). Andere Kameraperspektiven und Detailansichten bleiben bei 30°. Vertrag, Aufbau und Bildnachweise: `docs/3d-modelle.md`, frühere Recherche: `docs/motorradteile/`. Die Bildrechte an den Originalfotos sind nach Angabe des Betreibers geklärt.
 
 ### Datenmodell (SQLite)
 
@@ -93,7 +115,7 @@ data/             SQLite-DB (app.db), Uploads (uploads/projects, uploads/models)
 
 **Vollständig umgesetzt**
 
-- Designsystem mit verbindlicher Farbpalette, Archivo/Manrope/JetBrains Mono, Responsive-Layout für Desktop, Laptop, Tablet und Smartphone.
+- Designsystem „Nordlicht Hell“ (`src/styles/theme.css`): helle Palette im bisherigen Blau-/Petrol-Spektrum (Stahlblau `#24394a`, Tiefes Stahlblau `#2b4558`, Werftblau `#335267`, Stahl `#8fb0c2`, Pastell-Azur `#b9e3f0`, Eisweiß `#e8f6fb`, Frostweiß `#f8fbfd`), Archivo/Manrope/JetBrains Mono, helle Glasflächen mit runden Kanten, leuchtende Azur-Akzente, helle CTA-Bühne, Responsive-Layout für Desktop, Laptop, Tablet und Smartphone.
 - Startseite mit Hero, Klassen, Modellauswahl, Konfigurator-Vorschau, Ablauf, Funktionen, Projektbereich, CTA und Eröffnungsbereich (Storyboard-Platzhalter, kein vorgetäuschter Film).
 - Katalog (`/motorraeder`) und Klassenübersichten (`/klassen/:slug`) mit funktionierenden Filtern (Suche, Hersteller, Hubraum, Baujahr, Typ), Sortierung, URL-Sync und ehrlichen Leerzuständen (z. B. 300 cm³).
 - Detailseiten mit Grunddaten, technischen Zeilen inkl. Datenqualität, Kompatibilitätsübersicht, einbaubaren Teilen, Dekoren und Konfigurator-Start.
@@ -110,7 +132,6 @@ data/             SQLite-DB (app.db), Uploads (uploads/projects, uploads/models)
 
 **Bewusst nur vorbereitet**
 
-- Modellspezifische 3D-Modelle für Katalogmotorräder (aktuell zeigt der Konfigurator den neutralen Testträger).
 - Konfigurator und Umbauvarianten für hochgeladene eigene Motorräder: Projekte speichern Fahrzeugdaten, Fotos, GLB und Prüfstatus, sind aber noch nicht mit dem 3D-Konfigurator bzw. `configurations` verknüpft.
 - Dekor-Bildvorlagen: Dekore bestehen derzeit aus drei Farben und einem Muster; ein Upload eigener Dekorbilder ist noch nicht angebunden.
 - KI-Antworten und 3D-Rekonstruktion ohne konfigurierten Anbieter.
@@ -170,10 +191,10 @@ Der Lauf legt temporäre Prüfdaten an und löscht sie über die API wieder; tem
 ## Bekannte Einschränkungen
 
 - Kein E-Mail-Versand; im Demo-Modus wird der Reset-Link direkt ausgegeben, sonst meldet die API ehrlich, dass kein Versand eingerichtet ist.
-- Kein Upload echter Katalog-3D-Modelle oder Dekorbilder; der Konfigurator nutzt den prozeduralen Testträger.
+- Die 14 Katalog-3D-Modelle sind prozedurale, an den Referenzarchiven (`Motorradteile/`) ausgerichtete Nachbauten (kein CAD- oder Herstellerdaten-Upload, keine fotogleiche 1:1-Replik). Katalogkarten, Hero und Detailansicht zeigen dagegen die Originalfotos aus den Archiven (Rechte nach Angabe des Betreibers geklärt). Kompatibilitätsregeln und damit Teileaustausch gibt es weiterhin nur für den Testträger und die Rieju-Demo, die übrigen Modelle sind im Konfigurator reine Ansicht.
 - Eigene hochgeladene Motorräder können noch nicht im 3D-Konfigurator geöffnet oder als Konfigurationsvarianten gespeichert werden; dafür fehlt eine Verknüpfung zwischen Projekten, 3D-Asset und Konfigurationsmodell.
 - Kein Zahlungs-/Checkout-Modul, keine Preisberechnung (Preise werden nur angezeigt, falls gepflegt).
 - Keine echte KI- oder Rekonstruktionsantwort ohne konfigurierten Anbieter; der Rekonstruktions-Webhook liefert nur einen Job-Status, keine fertige Modellintegration.
-- Der Eröffnungsfilm ist ein Storyboard-Platzhalter; Assets werden später über das Manifest eingesetzt.
+- Der Eröffnungsfilm ist ein Storyboard-Platzhalter; im Hero zeigt Kapitel 01 ein Herstellerfoto, die übrigen Kapitel bleiben Platzhalter, bis Assets über das Manifest eingesetzt werden.
 - SQLite ist für eine Einzelinstanz ausgelegt; für Mehrbenutzer-Produktion empfiehlt sich ein Wechsel auf PostgreSQL mit den vorhandenen Schnittstellen.
 - Sicherheitsrelevante Teile (Bremsen, Fahrwerk, Antrieb) sind reine Demo-/Optikdaten ohne technische Freigabe.

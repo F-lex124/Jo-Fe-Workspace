@@ -1,0 +1,904 @@
+
+===== PAGE 1 =====
+MRT 50
+EURO 5
+MANUEL DE PROPRIÉTAIRE
+OWNER’S MANUAL
+MANUAL DEL PROPIETARIO
+
+===== PAGE 2 =====
+
+
+===== PAGE 3 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 33
+RIEJU S.A. vous remercie de la confiance que vous lui témoignez et vous félicite de votre bon choix.
+Une longue expérience SUR le terrain de la compétition a permis à RIEJU de développer un véhicule
+avec des hautes prestations. Le résultat: les nouveaux modèles MRT 50 EURO 5.
+Ce manuel du Propriétaire a pour but de vous informer sur l’usage et l’entretien du véhicule. Nous
+vous prions de lire attentivement les instructions ainsi l’information que nous vous détaillons ci-
+après.
+Nous vous rappelons que la durée de vie du véhicule dépend de son usage et de l’entretien qu’il
+reçoit, réduit fortement le coût des réparations.
+Ce manuel doit être considéré comme partie intégrante du véhicule et il doit être conservé dans
+l’équipement de base, même s’il y a un changement de propriétaire.
+En cas d’incident, consultez le concessionnaire RIEJU, qui vous conseillera à tout moment.
+N’oubliez pas que pour un fonctionnement correct de votre véhicule, vous devez exiger la pièce de
+rechange d’origine.
+
+===== PAGE 4 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 44
+TABLE DES MATIÈRES
+Description du véhicule 6
+Livraison du véhicule 7
+Numéro d’identification du cadre 9
+Numéro d’identification du moteur  9
+Principaux éléments de la moto  10 
+Clefs 10
+Commutateurs du guidon 10
+Commutateur des Clignotants 10
+Commutateur du Klaxon 11
+Commutateur du feux 11
+Commande du starter 11
+Levier d’embrayage 12
+Levier de frein avant 12
+Pédale de frein arrière 12
+Selecteur de changement de vitesse 13
+Réservoir d’essence 13
+Robinet d’essence 14
+Reservoir d’huile 15
+Vérifications importantes 16
+Frein avant 16
+Frein arrière 17
+Liquide et plaquettes de frein 17
+Poignée de gaz 18   
+Pneumatiques 19
+Tableau de bord 20
+Compteur de vitesse (Km/h ou Mph) 20
+Témoin “Neutral” des vitesses 20
+Témoin de température moteur 20
+Témoin de feux de route 21
+Témoin des clignotants 21
+Schéma du compteur 22
+Bouton de réglage 23
+
+===== PAGE 5 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 55
+Selection km / miles 23
+Usage du bouton ‘’TRIP’’ 23
+Temps total 24
+Temps intermédiaires 24
+Selection 12 ou 24 heures 25
+Utilisation du chrono 25
+Enregistrement de vitesse 26
+Configuration du compteur 27
+Circonférence de la roue et nº de pulsations 27
+Valeurs de diamètre de roue et nº de puls. 28
+Réglage de l’horloge 29
+Fonctionnement et mise en marche du moteur 30
+Mise en marche du moteur 30
+Rodage 31
+Accélération 31
+Pour freiner 32
+Arrêt 32
+Pédale de changement de vitesse 32
+Carburateur 33
+Suspension avant 34
+Suspension arrière 34
+Système de refroidissement 35
+Vérification de la bougie 36
+Contrôl et niveau d’huile du carter 37
+Chaîne de Trasmission ____________________ 38
+Filtre à air 39
+Nettoyage et stockage____________________ 41
+Contrôles à effectuer avant la mise en route 43
+Caractéristiques techniques 44
+Plan d’entretetien 46
+
+===== PAGE 6 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 6
+DESCRIPTION DU VÉHICULE
+Ce véhicule est équipé d’un moteur monocylindre à deux temps à refroidissement liquide, et admission par clapets.
+La cylindrée de son moteur est de 49,7 centimètre cube.
+Le moteur est monté sur un châssis périmétrique à haute résistance, avec des roulements de direction de type
+conique. La suspension avant sur les modèles MRT et MRT SM 50 la suspension arrière se compose d’une fourche
+inversée hydraulique avec des barres de 37 mm. de diamètre. Dans les modèles PRO, il se compose d’une fourche
+inversée hydraulique avec une barre de 40 ou 41 mm. sur les modèles MRT et MRT SM 50, la suspension arrière est
+constituée d’un amortisseur hydraulique d’une grande résistance et grand confort.
+La suspension arrière, sur les modèles PRO, se compose d’un amortisseur fixé à un système progressif de biellettes
+qu’offre une grande douceur de fonctionnement. Dans les modèles PRO, ils intègrent un amortisseur à gaz avec
+régulation de la précharge du ressort. Le frein à disque avant a un diamètre de 220 mm en acier inoxydable et 180
+mm avec étrier de frein radial sur les modèles MRT 50 et MRT SM 50. Sur les modèles PRO, le disque de frein avant
+est de 300 mm. Avec un étrier de frein radial à double piston.
+6
+
+===== PAGE 7 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 77
+LIVRAISON DU VÉHICULE (EFFECTUER LA PREMIÈRE LIVRAISON)
+MANUEL DU PROPIETAIRE – Expliquer l’importance de lire et comprendre toute l’information. Accentuer la
+compréhension sur les pratiques de sécurité et d’entretien.
+CARTE DE REGISTRE DE GARANTIE – Remplir l’information necessaire, avec copie au client.
+UTILISATION – Expliquer l’utilisation correcte du véhicule.
+AVERTISSEMENTS – Expliquer l’importance des avertissements pour garantir une longue ‘’vie’’ au véhicule.
+CLÉFS – Livraison d’un jeu complet. (Conseiller de faire un jeu de rechange).
+PREMIERE REVISION – Expliquer l’importance de la révision des 500 km.
+ENTRETIEN PÉRIODIQUE – expliquer le besoin de l’entretien périodique et indiquer que le non-respect des
+procédures de vérifications et d’entretiens en atelier agrée Rieju, engendre la ‘’perte de la garantie du véhicule’’
+ATTENTION: Toute modification de pièce non d’origine, et donc Non autorisé par Rieju pendant la période de
+garantie, libère le constructeur de toute responsabilité et annule la garantie.
+
+
+===== PAGE 8 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 88
+LIVRAISON DU VÉHICULE (INSPECTION PRÉCÉDENT LA LIVRAISON)
+PARAMÈTRES:
+RÉTROVISEURS – Paramètre en position correcte pour le pilote.
+LEVIER D’EMBRAYAGE – Régler le jeu et la tension
+PÉDALE DU FREIN – Régler à la hauteur du pilote
+LEVIER DE CHANGEMENT DE VITESSE – Régler la position et le parcours pour le pilote
+ATTENTION: RIEJU met en garde toutes modifications ou élimination d’éléments du véhicule pouvant se
+convertir et provoquer de l’insécurité ainsi qu’une faute aux normes légales.
+Nous rappelons que toute manipulation ou changement de pièces NON D’ORIGINE, provoque
+automatiquement l’exclusion de la période de Garantie
+
+
+===== PAGE 9 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 99
+NUMERO D’IDENTIFICATION DU VÉHICULE
+Le numéro d’identification de votre véhicule est gravé sur le châssis.
+Le numéro qui est gravé sur la partie droite du tube de direction,
+vous sera utile à tout effet (Certificat de caractéristiques, assurances,
+etc...), et devrait être cité en cas de suggestion ou de réclamation,
+ainsi que pour toutes demandes de pièces de rechange.
+NUMERO D’IDENTIFICATION DU MOTEUR
+Le numéro du moteur est marqué sur la partie supérieur du demi-
+carter gauche.
+
+
+===== PAGE 10 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 10
+1 32
+4
+ELEMENTS PRINCIPAUX DE LA MOTO
+CLEFS
+Avec ce modele est livré un jeu de clefs, celles-ci servent pour la
+serrure de contact.
+COMMANDES DU GUIDON
+1.-Commande des clignotants
+Il y a 3 positions: Lorsque la position est au milieu les clignotants
+sont desactivés. Actionez le bouton vers la droite lorsque vous
+signalez une deplacement vers la droite, actionez le bouton vers la
+gauche lorsque vous effectué un deplacement vers la gauche.
+Sacher que le bouton reviens toujours a sa position initiale.
+OBSERVATION: N’oubliez pas de déconnecter un fois le
+déplacement effectué, en appuyant sur le bouton en
+position initiale.
+
+
+===== PAGE 11 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 11
+2-.Commutateur de klaxon
+Actionner le bouton pour klaxonner.
+3-.Commutateur de feux
+Il dispose de deux positions: La position inférieure correspond aux feux de position et la position supérieure
+aux feux de route.
+Ce modèle à une ampoule de 12V 35/35W H4 pour le feux de croisement et route et de 12V 5W pour le feux
+de position.
+ATTENTION: Veillez à utiliser uniquement des ampoules d’origines avec les mêmes valeurs constructeurs pour
+ne pas provoquer des incidents et divers pannes (afin aussi de maintenir la garantie) .
+4-.Commande du starter
+Quand le moteur est à froid il est nécessaire d’actionner le starter pour démarrer.
+ATTENTION: Une fois que le moteur est à sa température normale de fonctionnement, il faut remettre le
+dispositif du starter à sa position de repos, car cela peut provoquer un mauvais fonctionnement du moteur.
+11
+
+
+===== PAGE 12 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 1212
+LEVIER D’EMBRAYAGE
+Le levier d’embrayage est situé sur la partie gauche du guidon. Pour
+l’actionner, appuyez sur le levier vers le guidon.
+LEVIER DE FREIN AVANT
+Le levier du frein avant est situé sur la partie droite du guidon. Pour
+actionner le frein, appuyez sur le levier vers le guidon.
+PÉDALE DE FREIN ARRIÈRE
+La pédale de frein arrière est située sur la partie droite de la moto.
+Pour l’actionner, faites pression avec le pied vers le bas.
+
+
+===== PAGE 13 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 1313
+SELECTEUR DE CHANGEMENT DE VITESSE
+Le selecteur de changement de vitesse est situé sous la partie gauche
+du moteur. Il est actionné avec le pied. Pour mettre la première vous
+devez appuyer vers le bas. Pour passer les autres vitesses, levez vers
+le haut le selecteur de changement de vitesse avec le pied.
+RÉSERVOIR D’ESSENCE
+Pour accéder au réservoir d’essence, ouvrir le bouchon du réservoir,
+en le faisant tourner dans le sens contraire des aiguilles d’une
+montre.
+N’oubliez pas d’utiliser toujours de l’essence sans huile.
+La capacité du réservoir d’essence est de 6 litres.
+ATTENTION: Utiliser de l’essence sans plomb E5, l’usage d’un
+autre type de combustible peut endommager le moteur et les
+reparations alors ne seront pas compris dans la garantie.
+
+
+===== PAGE 14 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 1414
+ROBINET D’ESSENCE
+Le robinet d’essence est situé dans la partie gauche du véhicule, au-
+dessous du réservoir d’essence. Il dispose de trois positions:
+OFF: Avec la manette dans cette position, l’essence ne passera pas.
+Placez la manette dans cette position lorsque le moteur ne
+fonctionne pas.
+ON: Avec la manette dans cette position, l’essence arrive au
+carburateur. La conduite normale se réalise avec la manette dans
+cette position.
+RES: Cette position est celle de la RÉSERVE. Si vous restez sans
+essence lorsque vous conduisez avec la manette positionnée sur ON,
+tournez la manette sur la position RES. Remplissez le réservoir
+d’essence au plus vite, et après, n’oubliez pas de remettre la manette
+sur la position ON.
+CONSEIL: Ne pas conduire de forme habituelle en position de
+réserve puisque vous pourriez rester sans essence.
+
+
+===== PAGE 15 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 1515
+RESERVOIR D’HUILE
+Situé sur la partie avant gauche du véhicule, devant le reservoir
+d’essence, à la même hauteur que le radiateur. Pour ajouter de l’huile,
+dévissez le bouchon supérieur. La capacité d’huile est de 1,2 litres.
+ATTENTION: Ne jamais laisser le réservoir d’huile vide, au
+contraire il est nécessaire de purger la pompe pour éliminer l’air
+du circuit. Si le véhicule reste sans huile, cela peut provoquer de
+serieux dommages au moteur. Ceci ne sera pas pris en garantie.
+CONSEIL: Le moteur est prévu pour l’utilisation d’huile
+semisynthétique 2T. RIEJU recommande l’utilisation de l’huile
+GRO MIX 3
+
+
+===== PAGE 16 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 16
+VÉRIFICATIONS IMPORTANTES
+Frein avant
+Lorsque vous appuyez sur le levier de frein avant, cela action le frein
+avant en poussant le liquide de frein du maitre cylindre jusqu’a
+l’etrier de frein avant. Les plaquettes de frein sont poussés par le
+piston de l’etrier de frein contre le disque de frein avant, pour
+freiner le véhicule.
+La superficie de freinage du disque doit être propre et sans saletées
+pour garantir l’efficacité maximale du freinage. Si pour quelques
+raisons, le maitre cylindre avant est vide de líquide de frein il faut le
+remplir selon la quantité nécessaire. Si il y a de l’air dans le système,
+les freins doivent être purgés.
+ATTENTION: La purge des freins doit-être effectué par un
+professionnel. Rieju recommends d’effectuer cette operation
+auprès d’un distributeur officiel RIEJU.
+
+
+===== PAGE 17 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 17
+17
+FREIN ARRIÈRE
+Contrôler périodiquement le niveau de liquide de frein du réservoir
+placé au dessus du maître-cylindre du frein arrière et pour remplir ce
+dernier, ce placer au dessus .
+ATTENTION: Si le réservoir est vide, veuillez consulter
+votre concessionnaire RIEJU.
+NIVEAU DU LIQUIDE ET USURE DES PLAQUETTES DE
+FREIN
+Assurez-vous que le niveau de liquide de frein soit correct; le cas
+contraire, veuillez contrôler l’usure des plaquettes de frein. Si les
+plaquettes de freins présentent moins de 2 mm d’épaisseur, elles
+doivent être remplacés.
+L’épaisseur minimum des plaquettes de frein doit être de 2 mm.
+ATTENTION: N’oubliez pas que toutes ces opérations doivent
+être effectuées par votre concessionnaire RIEJU.
+
+
+===== PAGE 18 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 18
+Poignée de gaz(1)
+Assurer son bon fonctionnement, en vérifiant si le mouvement est
+correct. La poignée doit retourner a sa position initial lorsqu’on la
+lache.
+Lumières, indicateurs et témoins.
+Vérifier le fonctionnement de toutes les lumières, clignotants,
+témoin d’huile et témoin du reservoir d’essence.
+Remplacer les ampoules si nécessaire.
+1
+
+===== PAGE 19 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 1919
+PNEUMATIQUES
+La pression des pneumatiques influe directement sur la stabilité et le
+confort de la machine, sur la distance de freinage, et surtout sur la
+sécurité de l’utilisateur, c’est pourquoi il est important de vérifier la
+pression des pneumatiques.
+Vérifier que la jante ne soit pas décentrée et que le pneu ne soit pas
+trop usé
+Ne pas surcharger le véhicule car, en plus de risquer de perdre
+l’équilibre, cela augmente l’usure des pneumatiques.
+ATTENTION: Quand la pression est trop important, les pneus
+n’amortissent pas, et transmettent directement les coups et les
+secousses au châssis et au guidon, affectant négativement la
+sécurité et le confort.
+PNEUS AVANT ARRIERE
+Enduro 1,7 Kg/Cm2 1,8 Kg/Cm2
+Super 
+Motard 2,2 Kg/Cm2 2,4 Kg/Cm2
+PRESSION
+
+===== PAGE 20 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO
+température peut être dû à un problème du moteur ou à un niveau bas de liquide réfrigérant du radiateur.
+ATTENTION: On ne doit jamais circuler avec ce témoin allumé puisqu’il peut produire de graves problèmes
+de moteur, allez le plus rapidement possible chez votre concessionnaire RIEJU.
+4.- Témoin de erreur moteur ( )
+Ce témoin fait des flash qaund on trouve un erreur sur le systeme de carburation
+ATTENTION: consulter vôtres concessionnaire Rieju le plus tôt possible.
+2020
+TABLEAU DE BORD
+1.- Compteur (Km/h ou Mph)
+2.- Témoin “Neutre” des vitesses ( )
+Ce témoin s’allume quand le levier de changement de vitesse est en
+position neutre (N).
+3.- Témoin de température moteur ( )
+Ce témoin est très important puisqu’il nous indique une
+augmentation excessive de la température du moteur, cet excès de
+12
+3
+4
+
+===== PAGE 21 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 2121
+5.- Témoin de feu de route ( )
+Ce témoin s’allume lorsqu’on conduit avec le feu de route.
+6.- Témoin des clignotants ( )
+Ce témoin s’allume quand les clignotants sont actionnés(droit ou
+gauche).
+7.- Témoin d’huile ( )
+Le témoin rouge s’allume lorsque le niveau d’huile de mélange est
+bas, c’est à dire quand le niveau arrive en reserve. Quand le témoin
+s’allume, il faut remplir le reservoir le plus rapidement possible.
+65
+7
+ATTENTION: Si le reservoir est vide, le moteur peut-être endommagé serieusement. La garantie ne prends 
+pas en charge les dommage causés par le fonctionnement du véhicule sans huile de melange. 
+
+
+===== PAGE 22 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO
+ 2222
+Compteur de vitesse
+o Unités Km/h ou Mph 
+Témoins
+o Feu de route (      ) 
+o Clignotants (        )
+o Neutral (      )
+o Panne moteur (     )
+o Température (      )
+o Horloge :  Format 12/24 
+o temporisateur
+o Enregistrement de vitesse : 
+Vitesse moyenne et vitesse 
+maximale.
+Bouton de Sélection
+Appuyer le bouton de selection dans 
+l’écran principal pour changer entre le 
+mode 12/24 heures, enregistrer le 
+compteur, chrono et vitesse maximale.
+Bouton de Réglage
+Appuyer le bouton de régalge dans l’écran 
+principal pour modifier entre ODO, Trip 
+A/B, Temps total, Temps intermédiaires 
+A/B.
+Appuyer et maintenir le Bouton de 
+réglage 3 secondes dans l’écran Trip A/B 
+pour initialiser.
+Appuyer et maintenir le Bouton de 
+réglage 3 secondes dans l’écran pour 
+initialiser temps intermédiaires A/B.
+Compteur de vitesse
+o écran: 0-99999 km (miles), se remet a 0 
+automatiquement après de 99999 km 
+(miles)
+o Unité de visualisation: 1 km (mile)
+Compteur de vitesse partiel
+o Écran: 0-999.9 km (millas), se remet 0 
+automatiquiment après de  999.9 km 
+(miles)
+o Unité de visualisation: 0.1 km (miles)
+o Voltmètre: écran : 4 
+niveaux
+SCHÉMA TABLEAU DE BORD
+
+===== PAGE 23 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 23
+23
+BOUTON DE RÉGLAGE
+SELECTION DE KM/MILES: Dans l’écran principal (menu “ODO”
+sélectionné) appuyez et maintenez le Bouton de réglage 3 secondes
+pour modifier l’unité de vitesse de km à miles.
+UTILISATION DU TRIP (PARCOURS INTERMÉDIAIRE): Dans l’écran
+principal, appuyer le bouton de réglage une fois pour modifier le
+menu “ODO” (compteur de vitesse) à “TRIP A” (parcours).
+Appuyer et maintenir 3 secondes le Bouton de réglage pour
+initialiser le “TRIP A”.
+Appuyer le bouton de réglage pour changer de “TRIP A” a “TRIP B”.
+Appuyer et maintenir 3 secondes le Bouton de réglage pour initiliser
+le “TRIP B”.
+
+
+===== PAGE 24 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 24
+24
+TEMPS TOTAL: Appuyer le bouton de réglage pour modifier de ‘’TRIP
+B’’ au temps total d’usage ‘’HOUR’’ (cette valeur ne se remet pas à
+zero)
+TEMPS INTERMÉDIAIRES: Appuyer le Bouton de réglage pour
+modifier du temps total d’usage “HOUR” à temps intermédiaire A
+“HOUR A”.
+Appuyer et maintenir 3 secondes le Bouton de réglage pour
+initialiser le Temps intermédiaire A.
+Appuyer le Bouton de réglage pour modifier de Temps intermédiaire
+A à Temps intermédiaire B
+Appuyer et mantenir 3 secondes le Bouton de réglage pour initialiser
+le Temps intermédiaire B.
+Appuyer le Bouton de Réglage pour retourner au Temps
+intermédiaire B de l’ecran principal.
+
+
+===== PAGE 25 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 25
+25
+BOUTON DE SELECTION
+SELECTION 12 a 24 HEURES: Dans l’écran principal appuyer et
+maintenir 3 secondes le Bouton de Selection pour modifier le mode
+de 12 à 24 heures et à l’inverse. Ne pas oublier que si vous
+sélectionnez le mode à 24 heures, alors le symbole AM / PM ne
+s’affichent plus.
+UTILISATION DU CHRONO: Appuyer le Bouton de Sélection dans
+l’écran principal pour modifier de l’horloge à chrono.
+Appuyer et maintenir 1 second le Bouton de Sélection pour initialiser
+le chrono.
+
+
+===== PAGE 26 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 26
+26
+REGISTRE DE VITESSE: Le registre de vitesse nous indique la vitesse
+maximale et moyenne obtenu. Appuyer le Bouton de Sélection pour
+changer du chronomètre à registre de vitesse.
+Appuyer et maintenir 3 secondes le Bouton de Sélection pour
+initialiser le Registre de Vitesse. La vitesse moyenne et la vitesse
+maximale, sindique en rotation de 3 secondes.
+Appuyer le Bouton de Selection pour retourner au Registre de
+vitesse sur l’ecran principal.
+
+
+===== PAGE 27 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 27
+27
+CONFIGURATION DU COMPTEUR
+Pour accéder au menu de configuration sur l’écran principal, appuyer
+le Bouton de réglage et le Bouton de sélection simultanément
+pendant 3 secondes.
+CIRCONFÉRENCE DE LA ROUE ET DU NOMBRE D’IMPULSION: Sur le
+menu “SPEED” Appuyer le bouton de réglage pour entrer au sous-
+menu de la circonférence du pneu.
+Appuyer le Bouton de réglage pour pour modifier le chiffre et le
+Bouton de sélection pour changer les valeurs .
+Une fois introduit la valeur de la circonférence du pneu, appuyer le
+Bouton de Réglage pour entrer dans le sous-menu du nombre
+d’impulsion .
+Appuyer le Bouton de Réglage pour modifier le chiffre et le Bouton
+de Selection pour changer les valeurs.
+
+
+===== PAGE 28 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 28
+VALEURS DE CIRCONFÉRENCE DE ROUE ET NOMBRE D’IMPULSION
+Les valeurs de la circonférence de la roue et le nombre d’impulsion doivent être les suivants:
+ATENTION: Introduire des valeurs différentes du tableau ci-dissus, entrènera des vitesses eronées du
+compteur. En cas de non-respect des valeurs indiquées ci dessus pour la programation du compteur, RIEJU est
+couvert de toute responsabilité.
+28
+PNEUMATIQUE CIRCONFÉRENCE IMPULSIONS
+Enduro 2100 6
+Super Motard 2030 6
+
+===== PAGE 29 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 29
+29
+RÉGLAGE DE L’HORLOGE: Accéder au menu de configuration de
+l’écran principal, en appuyant sur le Bouton de réglage et le Bouton
+de Selection simultanément pendant 3 secondes.
+Appuyer le Bouton de Réglage 2 fois et s’affiche le menu “CLOCK”.
+Appuyer le Bouton de réglage pour selectioner le chiffre de l’heure
+et le Bouton de Selection pour modifier les valeurs.
+Une fois l’heure programmé appuyez le Bouton de Réglage pour
+entrer au menu de parametrage des minutes et le Bouton de
+Selection pour modifier les valeurs.
+ATTENTION: Ne pas modifier les réglages usine.
+
+
+===== PAGE 30 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 30
+FONCTIONNEMENT ET MISE EN MARCHE DU MOTEUR
+Il est très important de bien connaître son véhicule, ainsi que son fonctionnement.
+ATTENTION: Vous ne devez pas laisser le moteur allumé dans un habitacle fermé, car les gaz toxiques
+d’échappement peuvent provoquer de graves conséquences en cas d’inhalation.
+MISE EN MARCHE DU MOTEUR
+Ouvrir le robinet d’essence. Si le moteur est froid, actionnez le dispositif du starter. Tournez la clé de contact selon le
+sens des aiguilles d’une montre, vérifiez que le moteur est au point mort, fermez complètement la poignée de
+l’accélérateur et actionnez le bouton de mise en marche. N’oubliez pas que le moteur de démarrage électrique ne
+doit pas tourner pendant plus de cinq secondes par essai. Quelques secondes après la mise en marche, arrêter le
+starter en désactivant le dispositif. Ensuite appuyez sur la manette de l’embrayage et mettez la première vitesse,
+laissez aller progressivement la manette de l’embrayage et, en même temps, accélérez doucement. Ne pas accélérer
+à fond ni faire tourner le moteur à haut régime tant que le moteur n’est pas suffisamment chaud.
+ATTENTION: Avant de partir, il est important de toujours chauffer le moteur et ne jamais accélérer fort avec le
+moteur à froid. Ainsi vous assurez à votre moteur une plus grande longévité.
+30
+
+
+===== PAGE 31 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 31
+RODAGE
+La période la plus importante de la vie de votre motocyclette est comprise qui est comprise entre 0 et 500 kms. C’est
+pourquoi nous vous prions de lire attentivement les instructions suivantes. Pendant les premiers 500 kms, vous ne
+devez pas surcharger la motocyclette car le moteur est neuf et les différentes parties du moteur s’usent et se
+polissent entre elles, jusqu’au parfait fonctionnement. Durant cette période, vous devez éviter l’usage prolongé du
+moteur à haut régime, ou dans des conditions qui peuvent provoquer un échauffement excessif du moteur.
+ATTENTION: Comme indique le manuel de Service vous devez allez à l’atelier officiel de Rieju pour la première
+révision des 500Km, impérativement. Il est primordial de faire les visites d’atelier indiqués sur les coupons de
+révision et d’exiger la signature et le tampon du concessionnaire au moment de récupérer le véhicule. Le
+“Non” respect des indications peut entraîner la perte de la Garantie de son véhicule.
+ACCELÉRATION
+La vitesse peut être ajustée en ouvrant ou en fermant l’accélérateur. En tournant vers l’arrière vous augmentez la
+vitesse et en tournant vers l’avant, vous réduisez la vitesse.
+31
+
+
+===== PAGE 32 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 32
+POUR FREINER
+Fermez la poignée de gaz, actionnez les freins avant et arrière à la fois, en augmentant progressivement la
+pression.
+ATTENTION: Si vous freinez brusquement vous pouvez dérraper
+ARRÊT
+Fermez la poignée de gaz, actionnez les freins simultanément et lorsque le véhicule a réduit sa vitesse, appuyez à
+fond sur le levier de l’embrayage. Pour arrêter le moteur, arrêter le contact en enlevant la clé, ou appuyez sur le
+coupe circuit. Une fois que le moteur est arrêté, fermez toujours le robinet d’essence.
+PÉDALE DE CHANGEMENT DE VITESSE
+Elle est située sous la partie gauche du moteur, elle s’actionne avec le pied, qui l’accompagne tout au long du son
+parcours, et en la relâchant pour qu’elle puisse revenir à sa position de repos avant de charger à nouveau de vitesse.
+Pour passer la première vitesse, vous devez appuyez sur la pédale vers le bas; pour les autres vitesses, vous devez
+pousser la pédale vers le haut avec la pointe du pied.
+32
+
+
+===== PAGE 33 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 33
+CARBURATEUR
+C’est une des parties qui a une grande influence sur le rendement du moteur; c’est dans le carburateur que se réalise
+le mélange d’essence-air. C’est pourquoi, une mauvaise carburation signifie un mauvais rendement du moteur, qui
+peut alors endommager la partie thermique. Il est important de vérifier le réglage du carburateur chez un
+concessionnaire RIEJU.
+33
+
+===== PAGE 34 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 3434
+SUSPENSION AVANT
+La suspension avant se compose d’une fourche hydraulique au design
+moderne et d’une technologie très avancée.
+• Sur modeles basiques: Fourche hydraulique de Ø 37 mm.
+•Sur modeles PRO: Fourche inversée de Ø40 ou Ø41 mm.
+SUSPENSION ARRIÈRE
+La suspension arrière est composée d’un mono amortisseur
+hydraulique à gaz avec bouteille séparée, et d’un régulateur de pré-
+charge du ressort au réglage manuel, ainsi que du système progressif
+de biellette PRS (Progresive Racing System).
+
+
+===== PAGE 35 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 3535
+SYSTÈME DE REFROIDISSEMENT
+Dans la partie frontale droite de la motocyclette se trouve, derrière la
+grille de protection, le radiateur de refroidissement.
+Il faut prendre soin de vérifier qu’il soit complètement plein,
+pour s’assurer que le liquide réfrigérant réalise bien l’ensemble
+du circuit.
+Pour vérifier le niveau de liquide, levez le bouchon du
+radiateur et remplir si besoin.
+ATTENTION: Ne jamais ouvrir le bouchon du radiateur si le
+moteur est chaud, car le liquide bouillant peut sortir par la
+pression (très dangereux!!). Il est recommandé d’utiliser un
+liquide antigel. Ainsi on évite la congélation de l’eau, car
+dangereux (grippages et cassures). Si vous ne disposez pas de
+liquide antigel, vous pouvez utiliser temporairement de l’eau
+distillée (l’eau courante peut endommager le radiateur).
+
+
+===== PAGE 36 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 3636
+CONTROLE DE LA BOUGIE
+La bougie est un composant très important du moteur et très facile à
+contrôler. Il faut démonter et vérifier périodiquement la bougie parce
+que l’échauffement et les dépôts la détériore lentement. Si
+l’électrode est excessivement usée où si la suie ou d’autres dépôts
+sont excessifs, vous devez changer la bougie contre une du type et
+degré thermique recommandé:
+NGK BR9 ES
+Avant de monter une bougie, mesurez l’espace entre les électrodes
+avec une cale et verifiez que l’ecartement soit bien compris entre 0,6
+et 0,7 mm.
+ATTENTION: Lorsque vous installez la bougie, nettoyez
+toujours la superficie de la rondelle, pour éviter que des restes
+de saleté ne puisse entrer dans la chambre de combustion.
+Vissez la bougie doucement et finir de serrer entre 1/8 et 1/4
+tour avec une clé spéciale.
+
+
+===== PAGE 37 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 3737
+CONTROLE ET NIVEAU D’HUILE DU CARTER
+Vérifier le niveau d’huile du véhicule de la forme suivante:
+Avec le moteur froid, mettez le véhicule en position horizontale.
+Retirer le bouchon de remplissage d’huile situé sur le couvercle
+d’embrayage, du côté droit du moteur.
+Le niveau optimal d’huile est correcte quand on rétire cette vis (1),
+l’huile coule sans problème, dans le cas contraire, remplir l’huile en
+rétirant le bouchon situé dans la partie supérieur due couvercle
+d’embrayage.
+L’huile recommandé est GRO GEAR TRANS 10W40, avec la capacitée
+totale de 820 c.c.
+ATTENTION: Utiliser toujours le véhicule avec un niveau
+minimum d’huile dans le carter (a) peut ocasionné un grave
+problème dans le moteur. Les pannes de ce type ne sont pas
+inclus dans la garantie.
+1
+
+
+===== PAGE 38 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 38
+38
+TENSION ET LUBRIFICATION DE LA CHAÎNE DE
+TRANSMISSION
+Positionner la moto droite.
+La chaîne doit être ajustée pour avoir une tolérance de 30 a 40mm (voir
+image). Du point moyen entre l’engrenage de sortie et le pignon arrière
+(voir image).
+ATTENTION: La chaîne doit être maintenue en parfait état de
+propreté et être lubrifiée normalement chaque semaine. Pour
+régler la tension correcte, il faut suivre ces démarches de chaque
+côté de la roue:
+1- Mettre la boîte de vitesses au point mort et desserrer les écrous(A) et
+(B).
+2 - En utilisant les boulons (C) régler la tension de la chaîne, en assurant
+qu’elle sait toujours à la même distance des deux côtés de l’axe. Pour cela,
+utiliser les marques de réglage du bras oscillant.
+5 - Ajuster la position avec les 2 écrous (B) et serrer l’écrou (A) qui assure
+l’axe de roue arrière.
+ A
+B
+C
+
+===== PAGE 39 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 3939
+FILTRE À AIR
+Le bon fonctionnement et la durée des pièces du moteur, bielle,
+piston, segments, roulements et même du cylindre, dépendent en
+bonne mesure du bon nettoyage et graissage du filtre à air.
+Pour accéder au filtre à air, il faut démonter la selle, pour laisser libre
+l’accès de la boite à air. Enlever le capot de la boite, fixé d’une vis (A),
+et enlever le corps du filtre.
+
+
+===== PAGE 40 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 4040
+Pour procéder au nettoyage de la mousse filtrante, séparez-la du
+support plastique et nettoyez-la avec un dissolvant spécifique
+pour le nettoyage de mousses de filtre. Lorsque le filtre est
+entièrement sec, procédez au montage de la façon inverse (par
+rapport au démontage), en essayant de graisser le filtre avec une
+huile spéciale. Pour cela, versez quelques gouttes d’huile
+spécifique (en retirer si il y a un surplus), de façon que l’huile reste
+totalement et uniformément répartie. Replacer le filtre de façon à
+ce qu’il s’emboîte parfaitement dans son habitacle (sinon de l’air
+non filtré peut entrer dans le moteur, ce qui aurait des
+conséquences grâve pour votre machine). Le filtre à air doit être
+nettoyé lors des périodes indiquées. Il doit être nettoyé d’autant
+plus fréquemment si le véhicule est utilisé dans des zones
+poussiéreuses ou humides.
+ATTENTION: Ne pas réaliser le control périodique de ce
+composant et son nettoyage, peut engendrer le mauvais
+fonctionnement du moteur ainsi que provoquer des dépannages
+importants qui ne seront pas considerés comme défaut de
+fabrication pour la garantie constructeur.
+
+
+===== PAGE 41 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 41
+NETTOYAGE ET STOCKAGE
+NETTOYAGE.
+Un nettoyage fréquent et complet du véhicule, en plus d’améliorer son aspect, améliorera aussi son rendement et
+prolongera, en même temps, la vie utile de ses composants.
+1- Avant de nettoyer:
+Bouchez l’entrée du pot d’échappement pour empêcher l’eau d’entrer à l’intérieur
+Assurez-vous que la bougie et les différents bouchons sont bien installés.
+2- Si le moteur est très sale, graisseux, appliquez un dégraissant. Ne pas appliquer de dégraissants sur
+les axes de la roue ni sur la chaîne, ce qui enlèverait la couche protectrice
+3- Enlever le dégraissant et la saleté, en utilisant un tuyau d’arrosage mais uniquement avec la pression
+indispensable
+ATTENTION: Rieju n’est pas responsable de l’utilisation d’éléments dégraissants qui tachent ou détériorent des
+éléments du véhicule. Rieju n’est pas responsable des dommages ou imperfections dûes à l’utilisation d’eau
+sous pression pour le nettoyage du véhicule.
+41
+
+
+===== PAGE 42 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 42
+4 - Lorsque la saleté a été enlevée, nettoyez toutes les superficies avec de l’eau tiède et du savon détergent
+doux. Vous pouvez accéder aux zones difficiles avec une brosse.
+5 - Rincez immédiatement avec de l’eau froide et séchez toutes les superficies
+6 - Nettoyez la selle avec un produit pour nettoyer les tapisseries en vinyle, pour conserver son brillant et sa
+texture.
+7 - Une fois le nettoyage terminé, mettre le moteur en marche et laissez-le fonctionner au ralenti pendant
+quelques minutes. De cette façon, vous finirez de sécher complètement toutes les pièces et, en même
+temps, vous enlèverez l’humidité des différentes connexions.
+STOCKAGE
+Le stockage de la machine pendant une longue période de temps, exige certains soins. Lorsque vous aurez
+nettoyé le véhicule préparez-le pour le stocker de la façon suivante:
+1- Vidanger le réservoir d’essence, durites et la cuve du carburateur.
+2- Lubrifier tous les câbles des commandes
+3- Enlevez la bougie et versez par le trou de la culasse une cuillere d’huile SAE 10W 30 et remettez la bougie.
+4- Couvrir avec un sac plastique la sortie du pot d’échappement pour éviter l’entrée d’humidité.
+
+===== PAGE 43 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 43
+VÉRIFICATIONS AVANT LA CONDUITE
+Vérifier les points suivants avant l’utilisation de votre véhicule.
+ATTENTION: Les vérifications avant la conduite doivent se réaliser à chaque fois avant l’utilisitation. Si on
+observe une anomalie, il faut la réparer.
+43
+COMPOSANT VÉRIFIER SI BESOIN…
+Poignée de gaz Le jeu Régler
+Pneumatiques La pression, l’état, l’usage Gonfler ou remplacer
+Batterie La charge Charger
+Direction Le fonctionnement de la direction, la flexibilité du 
+mouvement, qu’elle ne presente pas aucun jeu.
+Phare avant
+Lumière de frein
+Indicateurs de position
+Paneau d’instruments
+Son fonctionnement
+Son fonctionnement
+Son fonctionnement
+Son fonctionnement
+Remplacer
+Remplacer
+Remplacer
+Remplacer
+Disques de frein Qu’ils ne soients pas abimés et complètement propres Remplacer
+Freins Le jeu des leviers
+Niveau de liquide de freins
+Ajuster
+Remplir
+
+
+===== PAGE 44 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 44
+SPÉCIFICATIONS DU MOTEUR
+44
+COMPOSANT SPÉCIFICATION
+MOTEUR
+Type de Moteur Refrigéré par eau de 2 temps.
+Marque Minarelli
+Modèle AM6 (EU 5)
+Relation Course-diamètre 40,3 x 39 mm 
+Cylindrée 49,7 cm3
+Numero des vitesses 6 vitesses
+Disposition du cylindre Cylindre unique
+Système de démarrage Démarrage à kick
+COMBUSTIBLE
+Combustible Essence sans plomb
+HUILE DE TRANSMISSION
+Type / Quantité 820 cc / GRO GEAR TRANS 10W40
+
+===== PAGE 45 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 45
+COMPOSANT SPÉCIFICATION
+Filtre à air Mousse humide
+Bougie NGK BR9 ES
+Type D’Embrayage Multidisque en bain d’huile
+TRASMISSION PRIMAIRE
+Couronne D’embrayage Z=71
+Pignon d’entrainement Z=20
+TRASMISIÓN SECUNDARIA
+Pignon de sortie boite Z=11
+Couronne Z=52
+Chaine 420 x 132 dents
+45
+
+===== PAGE 46 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 46
+ENTRETIEN
+V:VÉRIFIER; C: CHANGER;  G:GRAISSAGE; N=NETTOYAGE
+ENTRETIEN ET PROCÉDURES 500 Km 3500 km 6500 Km 9500 Km 12500 Km
+Verifications du systeme de freins V V V V V
+Control de niveau d’huile de transmission 
+Changer le filtre d’huile C C C C C
+Tension et usure de la chaîne de 
+transmission V & G V & G V & G C V & N
+Contrôle de la suspension V V V V V
+Reglages, graissage, tendre les cables et les 
+controles V V&G V&G V&G V&G
+Nettoyage et graissage du filtre à air V N&G C L&G L&G
+Inspection et régler le carburateur V V N V V
+Verifier et régler la bougie V C V&N C V&N
+Contrôl visserie, le chassis et  les plastiques V V V V V
+46
+
+===== PAGE 47 =====
+…for everyday adventure
+MRT 50 / MRT 50 PRO 47
+V:VÉRIFIER; C: CHANGER;  G:GRAISSAGE; N=NETTOYAGE
+ATTENTION: Le programme d’entretien peut changer en fonciton de l’usage du véhicule, la conduite,
+les conditions climatiques, etc ...
+47
+ENTRETIEN ET PROCÉDURES 500 Km 3500 km 6500 Km 9500 Km 12500 Km
+Vérifier le système électrique V V V V V
+Réglage des soupapes V V V V V
+Système de refroidissement V V V V V
+Échappement V V V V V
+Vérifier la charge et tension de la batterie V V V V V
+Contrôl de la pompe à huile V V V V V
+Pneumatiques, pression et état V V V V V
+
+===== PAGE 48 =====

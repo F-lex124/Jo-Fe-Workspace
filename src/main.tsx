@@ -8,6 +8,7 @@ import './styles/base.css';
 import './styles/home.css';
 import './styles/pages.css';
 import './styles/configurator.css';
+import './styles/theme.css';
 import { App } from './App';
 import { AuthProvider } from './context/AuthContext';
 import { ToastProvider } from './context/ToastContext';

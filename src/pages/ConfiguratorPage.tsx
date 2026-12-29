@@ -33,6 +33,8 @@ import { apiGet, apiPost, apiPut, errorMessage, isAbortError } from '../lib/api'
 import { Logo } from '../components/Logo';
 import { CompatBadge, LoadingBlock, Modal } from '../components/ui';
 import { BikeViewer } from '../three/BikeViewer';
+import { BikePhoto3D } from '../components/BikePhoto3D';
+import { hasModelKit, modelPhotoPath } from '../three/bikes';
 import type { CameraPresetName, CameraRequest, DecorStyle, VisualsMap } from '../three/types';
 
 const PENDING_KEY = 'jofe_pending_config';
@@ -148,6 +150,7 @@ export function ConfiguratorPage() {
   const [onlyCompatible, setOnlyCompatible] = useState(false);
   const [cameraRequest, setCameraRequest] = useState<CameraRequest | null>(null);
   const [mobileTab, setMobileTab] = useState<'parts' | 'details'>('parts');
+  const [viewMode, setViewMode] = useState<'photo' | '3d'>('photo');
 
   const [savedConfigId, setSavedConfigId] = useState<string | null>(null);
   const [configName, setConfigName] = useState('');
@@ -170,6 +173,25 @@ export function ConfiguratorPage() {
     nonceRef.current += 1;
     return nonceRef.current;
   };
+
+  useEffect(() => {
+    setViewMode('photo');
+  }, [bootstrap?.motorcycle.slug]);
+
+  /* Sobald Bauteile oder Dekor geändert werden, zeigt die Vorschau das 3D-Modell:
+     das freigestellte Foto kann Dekor- und Anbauänderungen nicht darstellen. */
+  const lastVisualKey = useRef<string | null>(null);
+  const visualKey = bootstrap
+    ? `${bootstrap.motorcycle.slug}|${JSON.stringify(parts)}|${decorId ?? ''}`
+    : null;
+  useEffect(() => {
+    if (!bootstrap || !visualKey) return;
+    const slug = bootstrap.motorcycle.slug;
+    const previous = lastVisualKey.current;
+    lastVisualKey.current = visualKey;
+    if (previous === null || !previous.startsWith(`${slug}|`)) return;
+    if (previous !== visualKey && hasModelKit(slug)) setViewMode('3d');
+  }, [bootstrap, visualKey]);
 
   /* ------------------------- Initial loading ------------------------- */
 
@@ -570,7 +592,7 @@ export function ConfiguratorPage() {
     if (loadState === 'loading') {
       return (
         <div className="configurator configurator--center">
-          <LoadingBlock label="Konfigurator und 3D-Testträger werden geladen …" />
+          <LoadingBlock label="Konfigurator und 3D-Modell werden geladen …" />
         </div>
       );
     }
@@ -609,6 +631,7 @@ export function ConfiguratorPage() {
   }
 
   const motorcycle = bootstrap.motorcycle;
+  const modelKit = hasModelKit(motorcycle.slug);
   const decorMismatch = activeTab === 'decor' && !decorId;
 
   /* ------------------------------ Render ----------------------------- */
@@ -692,7 +715,11 @@ export function ConfiguratorPage() {
               </button>
             </div>
             <p className="cfg-left__hint">
-              {activeTab === 'parts' ? 'Bauteil im 3D-Modell anklicken oder Kategorie wählen.' : 'Dekor wird nur auf dem passenden Motorrad angezeigt.'}
+              {activeTab === 'parts'
+                ? modelKit && viewMode === 'photo'
+                  ? 'Kategorie wählen und Bauteil einbauen – sichtbar im 3D-Modell.'
+                  : 'Bauteil im 3D-Modell anklicken oder Kategorie wählen.'
+                : 'Dekor wird im 3D-Modell angezeigt – die Vorschau wechselt beim Auswählen automatisch.'}
             </p>
           </div>
 
@@ -739,7 +766,7 @@ export function ConfiguratorPage() {
 
                 {activeSlotDef && !activeSlotDef.selectableIn3d && (
                   <p className="cfg-inline-note">
-                    <Info size={14} /> Dieser Bereich ist im 3D-Testträger nicht als eigenes Bauteil verbaut. Die Teile dienen der
+                    <Info size={14} /> Dieser Bereich ist im 3D-Modell nicht als eigenes Bauteil verbaut. Die Teile dienen der
                     Information und Kompatibilitätsprüfung.
                   </p>
                 )}
@@ -912,64 +939,111 @@ export function ConfiguratorPage() {
         {/* ---------------------------- Center --------------------------- */}
         <section className="cfg-center" aria-label="3D-Ansicht">
           <div className="cfg-viewport scene-frame">
-            <BikeViewer
-              visuals={visuals}
-              decor={decorStyle}
-              selectedSlot={selectionSlot}
-              onSelectSlot={handleSelectFrom3d}
-              cameraRequest={cameraRequest}
-            />
+            {modelKit && viewMode === 'photo' ? (
+              <BikePhoto3D
+                className="cfg-photo"
+                src={modelPhotoPath(motorcycle.slug)}
+                alt={`${motorcycle.name} – 3D-Foto`}
+                intensity={16}
+              />
+            ) : (
+              <BikeViewer
+                modelSlug={motorcycle.slug}
+                visuals={visuals}
+                decor={decorStyle}
+                selectedSlot={selectionSlot}
+                onSelectSlot={handleSelectFrom3d}
+                cameraRequest={cameraRequest}
+              />
+            )}
 
             <div className="cfg-viewport__top">
               <div className="cfg-viewport__ident">
-                <span className="badge badge--accent">
-                  <span className="status-dot" /> 3D-Testträger TM-01
+                <span className="badge badge--accent" title={modelKit ? motorcycle.name : 'Neutraler Testträger TM-101'}>
+                  <span className="status-dot" />{' '}
+                  {modelKit ? (viewMode === 'photo' ? '3D-Foto' : '3D-Modell') : '3D-Testträger TM-01'}
                 </span>
                 <span className="badge">
                   {bootstrap.slots.filter((slot) => slot.selectableIn3d && (parts[slot.key] ?? null) !== null).length} / 12 Bauteile
                   verbaut
                 </span>
               </div>
-              <span className={`badge ${compatReady ? 'badge--warn' : ''}`}>
-                {compatReady ? 'Testregeln aktiv · nicht geprüft' : 'Nur Ansicht · Kompatibilität unbekannt'}
-              </span>
+              <div className="cfg-viewport__topright">
+                <span className={`badge ${compatReady ? 'badge--warn' : ''}`}>
+                  {compatReady ? 'Testregeln aktiv · nicht geprüft' : 'Nur Ansicht · Kompatibilität unbekannt'}
+                </span>
+                {modelKit && (
+                  <div className="cfg-view-toggle" role="group" aria-label="Ansicht wählen">
+                    <button
+                      type="button"
+                      className={viewMode === 'photo' ? 'is-active' : ''}
+                      aria-pressed={viewMode === 'photo'}
+                      onClick={() => setViewMode('photo')}
+                    >
+                      3D-Foto
+                    </button>
+                    <button
+                      type="button"
+                      className={viewMode === '3d' ? 'is-active' : ''}
+                      aria-pressed={viewMode === '3d'}
+                      onClick={() => setViewMode('3d')}
+                    >
+                      3D-Modell
+                    </button>
+                  </div>
+                )}
+              </div>
             </div>
 
-            <div className="cfg-camera" role="group" aria-label="Kameraperspektiven">
-              {VIEW_BUTTONS.map((view) => (
+            {(!modelKit || viewMode === '3d') && (
+              <div className="cfg-camera" role="group" aria-label="Kameraperspektiven">
+                {VIEW_BUTTONS.map((view) => (
+                  <button
+                    key={view.preset}
+                    type="button"
+                    className={`cfg-camera__btn ${view.preset === 'home' ? 'cfg-camera__btn--home' : ''}`}
+                    onClick={() => doCamera(view.preset)}
+                  >
+                    {view.label}
+                  </button>
+                ))}
+                <span className="cfg-camera__sep" aria-hidden="true" />
                 <button
-                  key={view.preset}
                   type="button"
-                  className={`cfg-camera__btn ${view.preset === 'home' ? 'cfg-camera__btn--home' : ''}`}
-                  onClick={() => doCamera(view.preset)}
+                  className="cfg-camera__btn cfg-camera__btn--detail"
+                  onClick={() => doCamera('detail', detailSlot ?? activeSlot)}
+                  disabled={!detailSlot && (!activeSlot || activeSlot === 'engine')}
+                  title="Nahansicht des ausgewählten Bauteils"
                 >
-                  {view.label}
+                  <Focus size={14} /> Bauteil
                 </button>
-              ))}
-              <span className="cfg-camera__sep" aria-hidden="true" />
-              <button
-                type="button"
-                className="cfg-camera__btn cfg-camera__btn--detail"
-                onClick={() => doCamera('detail', detailSlot ?? activeSlot)}
-                disabled={!detailSlot && (!activeSlot || activeSlot === 'engine')}
-                title="Nahansicht des ausgewählten Bauteils"
-              >
-                <Focus size={14} /> Bauteil
-              </button>
-            </div>
+              </div>
+            )}
 
             <div className="cfg-viewport__hint">
-              <span>Bauteil anklicken · ziehen zum Drehen · Mausrad / Pinch zum Zoomen</span>
+              <span>
+                {modelKit && viewMode === 'photo'
+                  ? changes.length > 0
+                    ? `${changes.length} Änderung${changes.length === 1 ? '' : 'en'} aktiv – auf „3D-Modell“ wechseln, um sie zu sehen · Mauszeiger neigt das Foto`
+                    : 'Foto-Ansicht · Mauszeiger neigt das Motorrad · 3D-Modell für Bauteile, Dekore & Perspektiven'
+                  : 'Bauteil anklicken · ziehen zum Drehen · Mausrad / Pinch zum Zoomen'}
+              </span>
             </div>
           </div>
 
           <div className="cfg-centerbar">
             <div className="cfg-centerbar__notice">
               <Info size={14} />
-              <span>{bootstrap.notes.modelNotice}</span>
+              <span>
+                {modelKit
+                  ? viewMode === 'photo'
+                    ? `Freigestelltes Foto des ${motorcycle.name} in 3D-Ansicht. Für Bauteil-Picking, Dekore und Kameraperspektiven auf „3D-Modell“ wechseln – das Modell ist eine prozedurale Näherung. ${compatReady ? 'Demo-Regeln: nicht technisch geprüft.' : 'Nur Ansicht – Kompatibilitätsdaten fehlen.'}`
+                    : `Detailliertes 3D-Modell des ${motorcycle.name}. ${compatReady ? 'Gezeigt werden die Demo-Regeln – nicht technisch geprüft.' : 'Nur Ansicht – für dieses Modell fehlen Kompatibilitätsdaten.'}`
+                  : bootstrap.notes.modelNotice}
+              </span>
             </div>
             <div className="cfg-centerbar__meta">
-              <span className="mono">{visualsIdentity(parts)}</span>
+              <span className="mono">{visualsIdentity(parts, modelKit)}</span>
             </div>
           </div>
         </section>
@@ -1015,7 +1089,9 @@ export function ConfiguratorPage() {
                 <p className="cfg-partinfo__desc">
                   {currentDecor
                     ? currentDecor.description
-                    : 'Der Testträger bleibt in der neutralen grau-blauen Werkslackierung. Wähle links ein Dekor, um Tank und Verkleidung zu verändern.'}
+                    : modelKit
+                      ? 'Das Modell bleibt in der werkseitigen Lackierung. Wähle links ein Dekor, um Tank und Verkleidung zu verändern.'
+                      : 'Der Testträger bleibt in der neutralen grau-blauen Werkslackierung. Wähle links ein Dekor, um Tank und Verkleidung zu verändern.'}
                 </p>
                 {currentDecor && (
                   <>
@@ -1052,7 +1128,7 @@ export function ConfiguratorPage() {
                 <div className="cfg-compatbox cfg-compatbox--demo">
                   <strong>Modellspezifisches Dekor</strong>
                   <p>
-                    Dieses Dekor ist {motorcycle.name} zugeordnet und wird auf dem 3D-Testträger als Farb- und Musterwechsel dargestellt.
+                    Dieses Dekor ist {motorcycle.name} zugeordnet und wird auf dem 3D-Modell als Farb- und Musterwechsel dargestellt.
                     Es ist kein finales Design-Asset.
                   </p>
                 </div>
@@ -1165,8 +1241,8 @@ export function ConfiguratorPage() {
               <div className="cfg-inline-note cfg-inline-note--warn cfg-right__notice">
                 <Lock size={14} />
                 <span>
-                  Speichern ist deaktiviert: Für {motorcycle.name} fehlen Kompatibilitätsregeln. Die 3D-Ansicht zeigt den Testträger zur
-                  Orientierung, nicht das reale Fahrzeug.
+                  Speichern ist deaktiviert: Für {motorcycle.name} fehlen Kompatibilitätsregeln. Die 3D-Ansicht zeigt{' '}
+                  {modelKit ? 'das detaillierte Modell im Serienzustand ohne Teileaustausch' : 'den Testträger zur Orientierung, nicht das reale Fahrzeug'}.
                 </span>
               </div>
             )}
@@ -1179,7 +1255,7 @@ export function ConfiguratorPage() {
               </div>
               {changes.length === 0 ? (
                 <p className="cfg-block__empty">
-                  Noch keine Änderungen. Das Modell entspricht dem Ausgangszustand des Testträgers.
+                  Noch keine Änderungen. Das Modell entspricht dem Ausgangszustand.
                   {configName ? ` Gespeicherte Variante: „${configName}“.` : ''}
                 </p>
               ) : (
@@ -1357,7 +1433,7 @@ export function ConfiguratorPage() {
   );
 }
 
-function visualsIdentity(parts: Record<string, string | null>): string {
+function visualsIdentity(parts: Record<string, string | null>, modelKit: boolean): string {
   const count = Object.keys(parts).filter((key) => key !== 'engine' && parts[key]).length;
-  return `${count} Bauteile im Träger · TM-01`;
+  return modelKit ? `${count} Bauteile im 3D-Modell` : `${count} Bauteile im Träger · TM-01`;
 }

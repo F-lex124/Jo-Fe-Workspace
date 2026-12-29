@@ -1,6 +1,8 @@
 import { ArrowDown, Camera } from 'lucide-react';
 import { animationAssets, type AnimationAssetManifest, type StoryboardScene } from '../data/storyboard';
 import { BikeArt } from './BikeArt';
+import { BikePhoto3D } from './BikePhoto3D';
+import { modelPhotoPath } from '../three/bikes';
 
 /**
  * Placeholder frame for one storyboard chapter. If a final poster is registered in the asset
@@ -10,10 +12,12 @@ export function OpeningStage({
   scene,
   compact = false,
   manifest = animationAssets,
+  bikePhoto = false,
 }: {
   scene: StoryboardScene;
   compact?: boolean;
   manifest?: AnimationAssetManifest;
+  bikePhoto?: boolean;
 }) {
   const slot = manifest.scenes[scene.id];
   const poster = slot?.poster;
@@ -46,6 +50,14 @@ export function OpeningStage({
           </div>
           <div className="film-stage__bike" aria-hidden="true">
             <BikeArt bikeType="Supermoto" label="50" plain />
+            {bikePhoto && (
+              <BikePhoto3D
+                className="film-stage__bike-photo"
+                src={modelPhotoPath('rieju-mrt-50-sm-trophy-mirage')}
+                alt="Rieju MRT 50 SM Trophy Mirage – 3D-Darstellung"
+                intensity={16}
+              />
+            )}
           </div>
           <div className="film-stage__spray" aria-hidden="true" />
         </>
@@ -59,7 +71,7 @@ export function OpeningStage({
           <i aria-hidden="true" />
           Eröffnungsfilm · Kapitel {String(scene.chapter).padStart(2, '0')}/15
         </span>
-        <span className="film-stage__tag">{hasVideo ? `Video · ${slot?.video?.split('/').pop()}` : 'Asset-Platzhalter'}</span>
+        <span className="film-stage__tag">{hasVideo ? `Video · ${slot?.video?.split('/').pop()}` : bikePhoto ? '3D-Ansicht' : 'Asset-Platzhalter'}</span>
       </div>
 
       {compact ? (

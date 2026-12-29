@@ -59,7 +59,7 @@ function Selectable({ slot, selected, onSelect, children, position, rotation }: 
           mesh.userData.__baseEmissiveIntensity = mat.emissiveIntensity ?? 0;
         }
         if (selected) {
-          mat.emissive.set('#a9d6e5');
+          mat.emissive.set('#b9e3f0');
           mat.emissiveIntensity = 0.26 + pulse * 0.44;
         } else {
           mat.emissive.setHex(mesh.userData.__baseEmissive);
@@ -258,7 +258,7 @@ function TirePiece({
         <>
           <mesh scale={[1, 1, zScale + 0.03]}>
             <torusGeometry args={[WHEEL_R - 0.045, 0.008, 8, 56]} />
-            <meshStandardMaterial color="#a9d6e5" roughness={0.55} metalness={0.15} />
+            <meshStandardMaterial color="#b9e3f0" roughness={0.55} metalness={0.15} />
           </mesh>
           <mesh scale={[1, 1, zScale + 0.02]} position={[0, 0, 0]}>
             <torusGeometry args={[WHEEL_R - 0.17, 0.004, 6, 48]} />
@@ -313,7 +313,7 @@ function RimPiece({
       {[1, -1].map((side) => (
         <mesh key={side} position={[0, 0, side * 0.078]} rotation={[Math.PI / 2, 0, 0]}>
           <cylinderGeometry args={[0.038, 0.038, 0.022, 16]} />
-          <meshStandardMaterial color="#a9d6e5" metalness={0.55} roughness={0.35} />
+          <meshStandardMaterial color="#b9e3f0" metalness={0.55} roughness={0.35} />
         </mesh>
       ))}
     </Selectable>
@@ -370,7 +370,7 @@ function BrakePiece({
         </mesh>
         <mesh position={[0.02, 0.02, 0.036]}>
           <boxGeometry args={[0.022, 0.09, 0.012]} />
-          <meshStandardMaterial color="#a9d6e5" metalness={0.5} roughness={0.4} />
+          <meshStandardMaterial color="#b9e3f0" metalness={0.5} roughness={0.4} />
         </mesh>
       </group>
     </Selectable>
@@ -472,7 +472,7 @@ function SuspensionPart({
           </mesh>
           <mesh position={[0, 0.06, side * 0.19]} rotation={[Math.PI / 2, 0, 0]}>
             <cylinderGeometry args={[0.028, 0.028, 0.035, 12]} />
-            <meshStandardMaterial color="#a9d6e5" metalness={0.6} roughness={0.36} />
+            <meshStandardMaterial color="#b9e3f0" metalness={0.6} roughness={0.36} />
           </mesh>
         </group>
       ))}
@@ -544,11 +544,11 @@ function LightingPart({
           </mesh>
           <mesh position={[0.02, 0, 0.165]} rotation={[Math.PI / 2, 0, 0]}>
             <torusGeometry args={[0.113, 0.012, 8, 32]} />
-            <meshStandardMaterial color="#a9d6e5" metalness={0.5} roughness={0.3} />
+            <meshStandardMaterial color="#b9e3f0" metalness={0.5} roughness={0.3} />
           </mesh>
           <mesh position={[0.02, 0, 0.145]} rotation={[Math.PI / 2, 0, 0]}>
             <cylinderGeometry args={[0.125, 0.125, 0.03, 28]} />
-            <meshStandardMaterial color="#e5f2f8" emissive="#d5edf5" emissiveIntensity={1.5} roughness={0.15} metalness={0.1} />
+            <meshStandardMaterial color="#e5f2f8" emissive="#e8f6fb" emissiveIntensity={1.5} roughness={0.15} metalness={0.1} />
           </mesh>
           <mesh position={[0.162, 0, 0]} rotation={[0, 0, Math.PI / 2]}>
             <cylinderGeometry args={[0.145, 0.16, 0.1, 24]} />
@@ -560,7 +560,7 @@ function LightingPart({
           </mesh>
           <mesh position={[-0.035, 0.03, 0.008]} rotation={[Math.PI / 2, 0, 0]}>
             <cylinderGeometry args={[0.105, 0.105, 0.012, 24]} />
-            <meshStandardMaterial color="#e5f2f8" emissive="#d5edf5" emissiveIntensity={1.2} roughness={0.2} />
+            <meshStandardMaterial color="#e5f2f8" emissive="#e8f6fb" emissiveIntensity={1.2} roughness={0.2} />
           </mesh>
           {/* flyscreen */}
           <mesh position={[-0.025, 0.245, 0]} rotation={[0, 0, -0.36]}>
@@ -569,7 +569,7 @@ function LightingPart({
           </mesh>
           <mesh position={[-0.015, 0.355, 0]} rotation={[0, 0, -0.36]}>
             <boxGeometry args={[0.024, 0.022, 0.28]} />
-            <meshStandardMaterial color="#a9d6e5" metalness={0.5} roughness={0.4} />
+            <meshStandardMaterial color="#b9e3f0" metalness={0.5} roughness={0.4} />
           </mesh>
         </>
       ) : (
@@ -585,12 +585,12 @@ function LightingPart({
           {[1, -1].map((side) => (
             <mesh key={side} position={[0.105, -0.015, side * 0.088]} rotation={[0, 0, -0.22]}>
               <boxGeometry args={[0.03, 0.185, 0.07]} />
-              <meshStandardMaterial color="#e8f5fb" emissive="#d5edf5" emissiveIntensity={1.9} roughness={0.14} metalness={0.1} />
+              <meshStandardMaterial color="#e8f5fb" emissive="#e8f6fb" emissiveIntensity={1.9} roughness={0.14} metalness={0.1} />
             </mesh>
           ))}
           <mesh position={[0.095, 0.092, 0]} rotation={[0, 0, -0.22]}>
             <boxGeometry args={[0.028, 0.022, 0.24]} />
-            <meshStandardMaterial color="#e8f5fb" emissive="#a9d6e5" emissiveIntensity={1.7} roughness={0.15} />
+            <meshStandardMaterial color="#e8f5fb" emissive="#b9e3f0" emissiveIntensity={1.7} roughness={0.15} />
           </mesh>
           <mesh position={[0.108, -0.01, 0]} rotation={[0, 0, -0.22]}>
             <boxGeometry args={[0.02, 0.025, 0.07]} />
@@ -598,7 +598,7 @@ function LightingPart({
           </mesh>
         </>
       )}
-      <pointLight position={[0.45, 0.03, 0]} intensity={2.4} distance={2.4} decay={2} color="#d5edf5" />
+      <pointLight position={[0.45, 0.03, 0]} intensity={2.4} distance={2.4} decay={2} color="#e8f6fb" />
     </Selectable>
   );
 }
@@ -627,7 +627,7 @@ function HandlebarPart({
             </mesh>
             <mesh position={[0.885, 1.635, side * 0.458]} rotation={[Math.PI / 2, 0, 0]}>
               <cylinderGeometry args={[0.031, 0.031, 0.018, 16]} />
-              <meshStandardMaterial color="#a9d6e5" metalness={0.55} roughness={0.36} />
+              <meshStandardMaterial color="#b9e3f0" metalness={0.55} roughness={0.36} />
             </mesh>
             <mesh position={[0.915, 1.655, side * 0.17]} rotation={[Math.PI / 2, 0, 0]}>
               <cylinderGeometry args={[0.055, 0.055, 0.055, 18]} />
@@ -656,7 +656,7 @@ function HandlebarPart({
       </mesh>
       <mesh position={[0.04, 0.19, 0]} rotation={[Math.PI / 2, 0, 0]}>
         <cylinderGeometry args={[0.014, 0.014, 0.56, 12]} />
-        <meshStandardMaterial color="#a9d6e5" metalness={0.7} roughness={0.34} />
+        <meshStandardMaterial color="#b9e3f0" metalness={0.7} roughness={0.34} />
       </mesh>
       {[1, -1].map((side) => (
         <mesh key={`pad-${side}`} position={[0.014, 0.15, side * 0.205]} rotation={[Math.PI / 2, 0, 0]}>
@@ -672,7 +672,7 @@ function HandlebarPart({
           </mesh>
           <mesh position={[0, 0.11, side * 0.437]} rotation={[Math.PI / 2, 0, 0]}>
             <cylinderGeometry args={[0.031, 0.031, 0.02, 16]} />
-            <meshStandardMaterial color="#a9d6e5" metalness={0.55} roughness={0.36} />
+            <meshStandardMaterial color="#b9e3f0" metalness={0.55} roughness={0.36} />
           </mesh>
           <mesh position={[0.07, 0.075, side * 0.265]} rotation={[0, 0, 0.1]}>
             <boxGeometry args={[0.15, 0.012, 0.018]} />
@@ -737,7 +737,7 @@ function MirrorsPart({
           </mesh>
           <mesh position={[barX - 0.098, barY + 0.365, side * 0.365]} scale={[0.018, 0.076, 0.062]}>
             <sphereGeometry args={[1, 16, 12]} />
-            <meshStandardMaterial color="#a9d6e5" metalness={0.92} roughness={0.14} />
+            <meshStandardMaterial color="#b9e3f0" metalness={0.92} roughness={0.14} />
           </mesh>
         </group>
       ))}
@@ -1075,7 +1075,7 @@ function ExhaustPart({
       ];
       const start = new THREE.Vector3(-0.45, 0.66, 0.245);
       const end = new THREE.Vector3(-1.04, 0.86, 0.3);
-      return { header, start, end, radius: 0.115, bodyColor: '#7f909c', bandColor: '#a9d6e5', long: false };
+      return { header, start, end, radius: 0.115, bodyColor: '#7f909c', bandColor: '#b9e3f0', long: false };
     }
     const header: Vec3[] = [
       [0.24, 0.77, 0.08],
@@ -1131,7 +1131,7 @@ function ExhaustPart({
         </mesh>
         <mesh position={[config.radius * 0.98, 0, 0]}>
           <boxGeometry args={[0.012, length * 0.46, 0.035]} />
-          <meshStandardMaterial color={config.long ? '#a9d6e5' : '#344956'} metalness={0.6} roughness={0.38} />
+          <meshStandardMaterial color={config.long ? '#b9e3f0' : '#344956'} metalness={0.6} roughness={0.38} />
         </mesh>
       </group>
       <Segment
@@ -1216,7 +1216,7 @@ const StaticAssembly = memo(function StaticAssembly() {
       </mesh>
       <mesh position={[-0.07, 0.63, 0.224]}>
         <torusGeometry args={[0.097, 0.012, 8, 28]} />
-        <meshStandardMaterial color="#a9d6e5" metalness={0.55} roughness={0.36} />
+        <meshStandardMaterial color="#b9e3f0" metalness={0.55} roughness={0.36} />
       </mesh>
       <mesh position={[0.14, 0.6, 0.196]} rotation={[Math.PI / 2, 0, 0]}>
         <cylinderGeometry args={[0.055, 0.055, 0.04, 20]} />
@@ -1280,7 +1280,7 @@ export interface MotorcycleModelProps {
 const BASE_DECOR: DecorStyle = {
   primaryColor: '#7f97a6',
   secondaryColor: '#182631',
-  accentColor: '#a9d6e5',
+  accentColor: '#b9e3f0',
   pattern: 'solid',
 };
 
