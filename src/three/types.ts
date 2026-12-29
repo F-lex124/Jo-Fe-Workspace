@@ -18,6 +18,8 @@ export interface CameraRequest {
 }
 
 export interface BikeSceneProps {
+  /** motorcycle slug; selects the detailed catalogue model kit when one exists */
+  modelSlug?: string | null;
   visuals: VisualsMap;
   decor?: DecorStyle | null;
   selectedSlot?: string | null;

@@ -26,6 +26,10 @@ import {
 } from '../../shared/types';
 import { apiGet, errorMessage, isAbortError } from '../lib/api';
 import { BikeArt } from '../components/BikeArt';
+import { BikePhoto3D } from '../components/BikePhoto3D';
+import { BikeViewer } from '../three/BikeViewer';
+import { ORIGINAL_VISUALS } from '../three/originalVisuals';
+import { hasModelKit, modelPhotoPath } from '../three/bikes';
 import { Breadcrumbs, CompatBadge, ErrorBlock, LoadingBlock } from '../components/ui';
 
 interface RawDecor {
@@ -84,6 +88,11 @@ export function MotorcycleDetailPage() {
   const [error, setError] = useState<string | null>(null);
   const [errorStatus, setErrorStatus] = useState(0);
   const [reloadKey, setReloadKey] = useState(0);
+  const [mediaMode, setMediaMode] = useState<'photo' | '3d'>('photo');
+
+  useEffect(() => {
+    setMediaMode('photo');
+  }, [slug]);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -140,6 +149,7 @@ export function MotorcycleDetailPage() {
   }
 
   const { motorcycle: bike, compatibleParts, decors, technicalRows } = data;
+  const hasKit = hasModelKit(bike.slug);
   const configHref = `/konfigurator?motorrad=${encodeURIComponent(bike.slug)}`;
   const hasSpecs = technicalRows.some((row) => row.key !== 'configReference' && row.current !== null);
 
@@ -154,6 +164,19 @@ export function MotorcycleDetailPage() {
         <div className="detail-hero__media scene-frame">
           {bike.imageUrl ? (
             <img src={bike.imageUrl} alt={bike.name} />
+          ) : hasKit ? (
+            mediaMode === '3d' ? (
+              <div className="detail-hero__viewer">
+                <BikeViewer modelSlug={bike.slug} visuals={ORIGINAL_VISUALS} preview autoRotate />
+              </div>
+            ) : (
+              <BikePhoto3D
+                className="detail-hero__photo"
+                src={modelPhotoPath(bike.slug)}
+                alt={`${bike.name} – 3D-Darstellung`}
+                intensity={16}
+              />
+            )
           ) : (
             <BikeArt bikeType={bike.bikeType} label={bike.categorySlug ?? '3D'} />
           )}
@@ -166,7 +189,35 @@ export function MotorcycleDetailPage() {
               </span>
             )}
           </div>
-          {!bike.imageUrl && <span className="detail-hero__media-note">Bildplatzhalter · finales Motorradbild folgt</span>}
+          {!bike.imageUrl && (
+            <span className="detail-hero__media-note">
+              {hasKit
+                ? mediaMode === 'photo'
+                  ? 'Herstellerfoto · freigestellt in 3D'
+                  : 'Interaktives 3D-Modell · prozedurale Näherung'
+                : 'Bildplatzhalter · finales Motorradbild folgt'}
+            </span>
+          )}
+          {!bike.imageUrl && hasKit && (
+            <div className="detail-hero__media-toggle" role="group" aria-label="Ansicht wählen">
+              <button
+                type="button"
+                className={mediaMode === 'photo' ? 'is-active' : ''}
+                aria-pressed={mediaMode === 'photo'}
+                onClick={() => setMediaMode('photo')}
+              >
+                3D-Foto
+              </button>
+              <button
+                type="button"
+                className={mediaMode === '3d' ? 'is-active' : ''}
+                aria-pressed={mediaMode === '3d'}
+                onClick={() => setMediaMode('3d')}
+              >
+                3D-Modell
+              </button>
+            </div>
+          )}
         </div>
 
         <div className="detail-hero__copy">
@@ -204,8 +255,12 @@ export function MotorcycleDetailPage() {
             {bike.compatibilityReady ? <Info size={17} /> : <Lock size={17} />}
             <span>
               {bike.compatibilityReady
-                ? 'Für dieses Modell sind Demo-Kompatibilitätsregeln hinterlegt. Sie sind nicht technisch, rechtlich oder für den Straßenverkehr geprüft. Im 3D-Konfigurator wird weiterhin der neutrale Testträger TM-01 gezeigt.'
-                : 'Für dieses Modell fehlen Kompatibilitätsdaten. Du kannst die 3D-Vorschau mit dem Testträger öffnen, aber keine Teile einbauen und keine Konfiguration speichern.'}
+                ? hasKit
+                  ? 'Für dieses Modell sind Demo-Kompatibilitätsregeln hinterlegt. Sie sind nicht technisch, rechtlich oder für den Straßenverkehr geprüft. Der 3D-Konfigurator zeigt das detaillierte 3D-Modell mit austauschbaren Bauteilen.'
+                  : 'Für dieses Modell sind Demo-Kompatibilitätsregeln hinterlegt. Sie sind nicht technisch, rechtlich oder für den Straßenverkehr geprüft. Im 3D-Konfigurator wird weiterhin der neutrale Testträger TM-01 gezeigt.'
+                : hasKit
+                  ? 'Für dieses Modell fehlen Kompatibilitätsdaten. Du kannst das interaktive 3D-Modell ansehen, aber derzeit keine Teile einbauen und keine Konfiguration speichern.'
+                  : 'Für dieses Modell fehlen Kompatibilitätsdaten. Du kannst die 3D-Vorschau mit dem Testträger öffnen, aber keine Teile einbauen und keine Konfiguration speichern.'}
             </span>
           </div>
         </div>

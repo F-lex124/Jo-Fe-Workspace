@@ -3,6 +3,8 @@ import { ArrowUpRight, FlaskConical } from 'lucide-react';
 import type { Motorcycle } from '../../shared/types';
 import { classLabel, yearLabel } from '../../shared/types';
 import { BikeArt } from './BikeArt';
+import { BikePhoto3D } from './BikePhoto3D';
+import { hasModelKit, modelPhotoPath } from '../three/bikes';
 
 function shortTech(bike: Motorcycle): string {
   const pieces: string[] = [];
@@ -14,12 +16,20 @@ function shortTech(bike: Motorcycle): string {
 }
 
 export function BikeCard({ bike }: { bike: Motorcycle }) {
+  const hasKit = hasModelKit(bike.slug);
   return (
     <article className="bike-card">
       <div className="bike-card__media">
         <Link to={`/motorraeder/${bike.slug}`} aria-label={`${bike.name} – Details ansehen`} className="bike-card__media-link">
           {bike.imageUrl ? (
             <img src={bike.imageUrl} alt={bike.name} loading="lazy" />
+          ) : hasKit ? (
+            <BikePhoto3D
+              className="bike-card__photo"
+              src={modelPhotoPath(bike.slug)}
+              alt={`${bike.name} – 3D-Darstellung`}
+              intensity={13}
+            />
           ) : (
             <BikeArt bikeType={bike.bikeType} label={bike.categorySlug ?? '3D'} />
           )}
@@ -34,7 +44,7 @@ export function BikeCard({ bike }: { bike: Motorcycle }) {
             <span className="badge">Daten folgen</span>
           )}
         </div>
-        {!bike.imageUrl && <span className="bike-card__placeholder-note">Bildplatzhalter</span>}
+        {!bike.imageUrl && <span className="bike-card__placeholder-note">{hasKit ? '3D-Ansicht' : 'Bildplatzhalter'}</span>}
       </div>
 
       <div className="bike-card__body">
@@ -68,9 +78,13 @@ export function BikeCard({ bike }: { bike: Motorcycle }) {
           </Link>
         </div>
         <p className="bike-card__footnote">
-          {bike.compatibilityReady
-            ? '3D-Vorschau mit Testträger · Testkompatibilität, nicht geprüft'
-            : '3D-Vorschau mit Testträger · Teileaustausch erst mit gepflegten Kompatibilitätsdaten'}
+          {hasKit
+            ? bike.compatibilityReady
+              ? 'Detailliertes 3D-Modell · Teileaustausch mit Demo-Regeln (nicht geprüft)'
+              : 'Detailliertes 3D-Modell · Teileaustausch erst mit Kompatibilitätsdaten'
+            : bike.compatibilityReady
+              ? '3D-Vorschau mit Testträger · Testkompatibilität, nicht geprüft'
+              : '3D-Vorschau mit Testträger · Teileaustausch erst mit gepflegten Kompatibilitätsdaten'}
         </p>
       </div>
     </article>

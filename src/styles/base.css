@@ -1,37 +1,46 @@
 /* ==========================================================================
    JO-FE Motorradwerk – Designsystem
-   Palette: Grau-Blau / Pastell-Azurblau, technisch-editoriale Anmutung.
+   Palette „Nordlicht Hell“: verfeinerte Fortführung des Grau-Blau/Pastell-Azur.
+   Hellere Stahlblau-Töne, freundliches Pastell-Azur, Eisweiß.
+   Die Detailgestaltung liegt in theme.css (zuletzt geladen).
    ========================================================================== */
 
 :root {
-  --bg: #101820;
-  --bg-2: #182631;
-  --panel: #223441;
-  --steel: #526b7a;
-  --accent: #a9d6e5;
-  --ice: #d5edf5;
-  --text: #f3f6f8;
-  --muted: #a9b6bf;
-  --line: #344956;
-  --line-soft: rgba(52, 73, 86, 0.62);
-  --line-faint: rgba(52, 73, 86, 0.32);
-  --danger: #e79084;
-  --warn: #e3c17e;
-  --ok: #8fceb0;
+  --bg: #24394a;
+  --bg-2: #2b4558;
+  --panel: #335267;
+  --panel-2: #3c5f76;
+  --steel: #8fb0c2;
+  --accent: #b9e3f0;
+  --accent-strong: #8fd0e6;
+  --accent-deep: #56a5c3;
+  --ice: #e8f6fb;
+  --text: #f8fbfd;
+  --muted: #c6d6e0;
+  --line: #4a6b80;
+  --line-soft: rgba(190, 226, 240, 0.24);
+  --line-faint: rgba(190, 226, 240, 0.14);
+  --ink: #0a1b26;
+  --glow: rgba(143, 208, 230, 0.26);
+  --danger: #f6a79d;
+  --warn: #efce92;
+  --ok: #9cdcbe;
 
   --font-display: 'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif;
   --font-body: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
 
-  --container: 1340px;
+  --container: 1360px;
   --gutter: clamp(20px, 4vw, 56px);
-  --header-h: 76px;
-  --radius-sm: 3px;
-  --radius: 5px;
-  --radius-lg: 8px;
+  --header-h: 74px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
-  --shadow-1: 0 18px 50px rgba(4, 9, 13, 0.32);
-  --shadow-2: 0 28px 80px rgba(4, 9, 13, 0.48);
+  --shadow-1: 0 1px 0 rgba(232, 246, 251, 0.05) inset, 0 22px 50px -26px rgba(0, 0, 0, 0.385);
+  --shadow-2: 0 1px 0 rgba(232, 246, 251, 0.07) inset, 0 36px 90px -30px rgba(0, 0, 0, 0.468), 0 0 70px -30px rgba(143, 208, 230, 0.35);
 }
 
 *,
@@ -67,8 +76,8 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 70% 50% at 82% -5%, rgba(82, 107, 122, 0.28), transparent 65%),
-    radial-gradient(ellipse 45% 36% at 5% 32%, rgba(169, 214, 229, 0.055), transparent 70%);
+    radial-gradient(ellipse 70% 50% at 82% -5%, rgba(143, 176, 194, 0.28), transparent 65%),
+    radial-gradient(ellipse 45% 36% at 5% 32%, rgba(185, 227, 240, 0.055), transparent 70%);
 }
 
 #root {
@@ -181,7 +190,7 @@ ol {
   top: -80px;
   z-index: 200;
   background: var(--accent);
-  color: #0c141b;
+  color: #0a1b26;
   padding: 10px 16px;
   font-weight: 700;
   border-radius: var(--radius-sm);
@@ -348,7 +357,7 @@ ol {
 .btn--primary {
   background: var(--accent);
   border-color: var(--accent);
-  color: #0b141b;
+  color: #0a1b26;
 }
 
 .btn--primary:hover:not(:disabled) {
@@ -358,14 +367,14 @@ ol {
 
 .btn--secondary {
   border-color: var(--line);
-  background: rgba(24, 38, 49, 0.35);
+  background: rgba(43, 69, 88, 0.35);
   color: var(--text);
 }
 
 .btn--secondary:hover:not(:disabled) {
   border-color: var(--accent);
   color: var(--accent);
-  background: rgba(169, 214, 229, 0.06);
+  background: rgba(185, 227, 240, 0.06);
 }
 
 .btn--ghost {
@@ -375,24 +384,24 @@ ol {
 
 .btn--ghost:hover:not(:disabled) {
   color: var(--text);
-  background: rgba(169, 214, 229, 0.07);
+  background: rgba(185, 227, 240, 0.07);
 }
 
 .btn--danger {
-  border-color: rgba(231, 144, 132, 0.45);
+  border-color: rgba(246, 167, 157, 0.45);
   color: var(--danger);
-  background: rgba(231, 144, 132, 0.06);
+  background: rgba(246, 167, 157, 0.06);
 }
 
 .btn--danger:hover:not(:disabled) {
-  background: rgba(231, 144, 132, 0.14);
+  background: rgba(246, 167, 157, 0.14);
   border-color: var(--danger);
 }
 
 .btn--danger-solid {
   background: var(--danger);
   border-color: var(--danger);
-  color: #1a0d0a;
+  color: #2b0f0b;
 }
 
 .btn--danger-solid:hover:not(:disabled) {
@@ -435,14 +444,14 @@ ol {
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  border: 2px solid rgba(12, 20, 27, 0.3);
-  border-top-color: #0b141b;
+  border: 2px solid rgba(38, 48, 57, 0.3);
+  border-top-color: #0a1b26;
   animation: spin 700ms linear infinite;
 }
 
 .btn--secondary.is-loading::after,
 .btn--ghost.is-loading::after {
-  border-color: rgba(169, 214, 229, 0.25);
+  border-color: rgba(185, 227, 240, 0.25);
   border-top-color: var(--accent);
 }
 
@@ -488,7 +497,7 @@ ol {
   height: 42px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--line-soft);
-  background: rgba(16, 24, 32, 0.4);
+  background: rgba(36, 57, 74, 0.4);
   color: var(--muted);
   transition: color 150ms var(--ease), border-color 150ms var(--ease), background 150ms var(--ease);
 }
@@ -496,7 +505,7 @@ ol {
 .icon-btn:hover:not(:disabled) {
   color: var(--text);
   border-color: var(--accent);
-  background: rgba(169, 214, 229, 0.08);
+  background: rgba(185, 227, 240, 0.08);
 }
 
 .icon-btn:disabled {
@@ -588,7 +597,7 @@ ol {
   padding: 0 13px;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  background: rgba(16, 24, 32, 0.72);
+  background: rgba(36, 57, 74, 0.72);
   color: var(--text);
   font-size: 15px;
   transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease), background 150ms var(--ease);
@@ -611,7 +620,7 @@ ol {
 
 .input::placeholder,
 .textarea::placeholder {
-  color: rgba(169, 182, 191, 0.58);
+  color: rgba(198, 216, 226, 0.58);
 }
 
 .input:hover,
@@ -625,7 +634,7 @@ ol {
 .textarea:focus {
   outline: none;
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(169, 214, 229, 0.14);
+  box-shadow: 0 0 0 3px rgba(185, 227, 240, 0.14);
   background: var(--bg);
 }
 
@@ -697,9 +706,9 @@ ol {
   align-items: flex-start;
   gap: 10px;
   padding: 12px 14px;
-  border: 1px solid rgba(231, 144, 132, 0.4);
+  border: 1px solid rgba(246, 167, 157, 0.4);
   border-left: 3px solid var(--danger);
-  background: rgba(231, 144, 132, 0.08);
+  background: rgba(246, 167, 157, 0.08);
   color: #f7c2ba;
   font-size: 14px;
   border-radius: var(--radius-sm);
@@ -711,9 +720,9 @@ ol {
   align-items: flex-start;
   gap: 10px;
   padding: 12px 14px;
-  border: 1px solid rgba(143, 206, 176, 0.4);
+  border: 1px solid rgba(156, 220, 190, 0.4);
   border-left: 3px solid var(--ok);
-  background: rgba(143, 206, 176, 0.08);
+  background: rgba(156, 220, 190, 0.08);
   color: #bfe6d3;
   font-size: 14px;
   border-radius: var(--radius-sm);
@@ -727,7 +736,7 @@ ol {
   padding: 12px 14px;
   border: 1px solid var(--line-soft);
   border-left: 3px solid var(--steel);
-  background: rgba(34, 52, 65, 0.45);
+  background: rgba(51, 82, 103, 0.45);
   color: var(--muted);
   font-size: 14px;
   border-radius: var(--radius-sm);
@@ -751,7 +760,7 @@ ol {
   padding: 2px 8px;
   border-radius: 2px;
   border: 1px solid var(--line);
-  background: rgba(16, 24, 32, 0.45);
+  background: rgba(36, 57, 74, 0.45);
   color: var(--muted);
   font-family: var(--font-mono);
   font-size: 11.5px;
@@ -768,33 +777,33 @@ ol {
 
 .badge--accent {
   color: var(--accent);
-  border-color: rgba(169, 214, 229, 0.42);
-  background: rgba(169, 214, 229, 0.09);
+  border-color: rgba(185, 227, 240, 0.42);
+  background: rgba(185, 227, 240, 0.09);
 }
 
 .badge--solid {
   background: var(--accent);
   border-color: var(--accent);
-  color: #0b141b;
+  color: #0a1b26;
   font-weight: 650;
 }
 
 .badge--ok {
   color: var(--ok);
-  border-color: rgba(143, 206, 176, 0.4);
-  background: rgba(143, 206, 176, 0.09);
+  border-color: rgba(156, 220, 190, 0.4);
+  background: rgba(156, 220, 190, 0.09);
 }
 
 .badge--warn {
   color: var(--warn);
-  border-color: rgba(227, 193, 126, 0.4);
-  background: rgba(227, 193, 126, 0.09);
+  border-color: rgba(239, 206, 146, 0.4);
+  background: rgba(239, 206, 146, 0.09);
 }
 
 .badge--danger {
   color: var(--danger);
-  border-color: rgba(231, 144, 132, 0.4);
-  background: rgba(231, 144, 132, 0.09);
+  border-color: rgba(246, 167, 157, 0.4);
+  background: rgba(246, 167, 157, 0.09);
 }
 
 .badge--plain {
@@ -814,7 +823,7 @@ ol {
 /* ------------------------------ Surfaces ------------------------------ */
 
 .surface {
-  background: linear-gradient(180deg, rgba(34, 52, 65, 0.72), rgba(24, 38, 49, 0.72));
+  background: linear-gradient(180deg, rgba(51, 82, 103, 0.72), rgba(43, 69, 88, 0.72));
   border: 1px solid var(--line-soft);
   border-radius: var(--radius);
 }
@@ -826,7 +835,7 @@ ol {
   padding: 14px 16px;
   border: 1px solid var(--line-soft);
   border-left: 3px solid var(--accent);
-  background: rgba(24, 38, 49, 0.65);
+  background: rgba(43, 69, 88, 0.65);
   border-radius: var(--radius-sm);
   color: var(--muted);
   font-size: 14px;
@@ -879,7 +888,7 @@ ol {
 
 .skeleton {
   display: block;
-  background: linear-gradient(90deg, rgba(52, 73, 86, 0.28), rgba(82, 107, 122, 0.36), rgba(52, 73, 86, 0.28));
+  background: linear-gradient(90deg, rgba(74, 107, 128, 0.28), rgba(143, 176, 194, 0.36), rgba(74, 107, 128, 0.28));
   background-size: 200% 100%;
   animation: skeleton 1.4s ease-in-out infinite;
   border-radius: 3px;
@@ -893,7 +902,7 @@ ol {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  border: 2px solid rgba(169, 214, 229, 0.2);
+  border: 2px solid rgba(185, 227, 240, 0.2);
   border-top-color: var(--accent);
   animation: spin 750ms linear infinite;
 }
@@ -929,7 +938,7 @@ ol {
   inset: 0 0 auto 0;
   z-index: 90;
   height: var(--header-h);
-  background: rgba(16, 24, 32, 0.86);
+  background: rgba(36, 57, 74, 0.86);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--line-soft);
@@ -955,7 +964,7 @@ ol {
   width: 38px;
   height: 38px;
   background: var(--accent);
-  color: #0b141b;
+  color: #0a1b26;
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 17px;
@@ -1019,7 +1028,7 @@ ol {
 
 .site-nav__link:hover {
   color: var(--text);
-  background: rgba(169, 214, 229, 0.055);
+  background: rgba(185, 227, 240, 0.055);
 }
 
 .site-nav__link.is-active {
@@ -1064,7 +1073,7 @@ ol {
 
 .account-menu__trigger:hover {
   border-color: var(--line);
-  background: rgba(24, 38, 49, 0.6);
+  background: rgba(43, 69, 88, 0.6);
 }
 
 .account-menu__avatar {
@@ -1141,12 +1150,12 @@ ol {
 }
 
 .account-menu__item:hover {
-  background: rgba(169, 214, 229, 0.08);
+  background: rgba(185, 227, 240, 0.08);
   color: var(--text);
 }
 
 .account-menu__item--danger:hover {
-  background: rgba(231, 144, 132, 0.1);
+  background: rgba(246, 167, 157, 0.1);
   color: var(--danger);
 }
 
@@ -1339,7 +1348,7 @@ ol {
   position: fixed;
   inset: 0;
   z-index: 150;
-  background: rgba(5, 10, 14, 0.78);
+  background: rgba(12, 24, 34, 0.78);
   backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
@@ -1486,7 +1495,7 @@ ol {
   font-size: clamp(6rem, 14vw, 12rem);
   line-height: 1;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(82, 107, 122, 0.28);
+  -webkit-text-stroke: 1px rgba(143, 176, 194, 0.28);
   pointer-events: none;
   user-select: none;
 }
@@ -1549,8 +1558,8 @@ ol {
   border: 1px dashed var(--line);
   border-radius: var(--radius);
   background:
-    linear-gradient(180deg, rgba(24, 38, 49, 0.55), rgba(16, 24, 32, 0.32)),
-    repeating-linear-gradient(135deg, transparent 0 22px, rgba(52, 73, 86, 0.12) 22px 23px);
+    linear-gradient(180deg, rgba(43, 69, 88, 0.55), rgba(36, 57, 74, 0.32)),
+    repeating-linear-gradient(135deg, transparent 0 22px, rgba(74, 107, 128, 0.12) 22px 23px);
 }
 
 .empty-state__icon {
@@ -1560,7 +1569,7 @@ ol {
   height: 62px;
   border-radius: 50%;
   border: 1px solid var(--line);
-  background: rgba(34, 52, 65, 0.6);
+  background: rgba(51, 82, 103, 0.6);
   color: var(--accent);
   margin-bottom: 4px;
 }
@@ -1637,7 +1646,7 @@ ol {
   font-size: 11px;
   padding: 1px 5px;
   border-radius: 2px;
-  background: rgba(169, 214, 229, 0.1);
+  background: rgba(185, 227, 240, 0.1);
   color: var(--accent);
 }
 
@@ -1681,7 +1690,7 @@ ol {
   text-transform: uppercase;
   border: 1px solid var(--line);
   color: var(--muted);
-  background: rgba(16, 24, 32, 0.4);
+  background: rgba(36, 57, 74, 0.4);
   white-space: nowrap;
 }
 
@@ -1691,26 +1700,26 @@ ol {
 
 .status-badge--submitted {
   color: var(--accent);
-  border-color: rgba(169, 214, 229, 0.4);
-  background: rgba(169, 214, 229, 0.08);
+  border-color: rgba(185, 227, 240, 0.4);
+  background: rgba(185, 227, 240, 0.08);
 }
 
 .status-badge--in_review {
   color: var(--warn);
-  border-color: rgba(227, 193, 126, 0.4);
-  background: rgba(227, 193, 126, 0.08);
+  border-color: rgba(239, 206, 146, 0.4);
+  background: rgba(239, 206, 146, 0.08);
 }
 
 .status-badge--approved {
   color: var(--ok);
-  border-color: rgba(143, 206, 176, 0.4);
-  background: rgba(143, 206, 176, 0.08);
+  border-color: rgba(156, 220, 190, 0.4);
+  background: rgba(156, 220, 190, 0.08);
 }
 
 .status-badge--rejected {
   color: var(--danger);
-  border-color: rgba(231, 144, 132, 0.4);
-  background: rgba(231, 144, 132, 0.08);
+  border-color: rgba(246, 167, 157, 0.4);
+  background: rgba(246, 167, 157, 0.08);
 }
 
 /* ------------------------- Reduced motion ----------------------------- */

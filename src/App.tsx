@@ -21,6 +21,7 @@ const LoginPage = lazy(() => import('./pages/AuthPages').then((module) => ({ def
 const RegisterPage = lazy(() => import('./pages/AuthPages').then((module) => ({ default: module.RegisterPage })));
 const ForgotPasswordPage = lazy(() => import('./pages/AuthPages').then((module) => ({ default: module.ForgotPasswordPage })));
 const ResetPasswordPage = lazy(() => import('./pages/AuthPages').then((module) => ({ default: module.ResetPasswordPage })));
+const ModelStagePage = lazy(() => import('./pages/ModelStagePage').then((module) => ({ default: module.ModelStagePage })));
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -132,6 +133,15 @@ export function App() {
           />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
+
+        <Route
+          path="/modell-buehne/:slug"
+          element={
+            <Suspense fallback={null}>
+              <ModelStagePage />
+            </Suspense>
+          }
+        />
 
         <Route
           path="/konfigurator"

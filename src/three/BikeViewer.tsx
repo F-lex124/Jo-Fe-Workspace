@@ -29,13 +29,13 @@ function SceneLoading() {
   return (
     <div className="scene-loading" role="status" aria-live="polite">
       <Rotate3d size={28} className="scene-loading__icon" />
-      <span>3D-Testträger wird geladen …</span>
+      <span>3D-Modell wird geladen …</span>
     </div>
   );
 }
 
 /**
- * Shared lazy-loaded 3D viewer used by the home preview and the configurator.
+ * Shared lazy-loaded 3D viewer used by the home preview, detail pages and the configurator.
  * The WebGL code only loads when a scene is actually rendered or scrolled into view.
  */
 export function BikeViewer(props: BikeSceneProps) {
