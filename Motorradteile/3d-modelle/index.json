@@ -1,0 +1,710 @@
+{
+  "stand": "2026-12-29",
+  "generator": "scripts/build-3d-kit.mjs",
+  "einheit": "Meter (Y oben, +X vorne)",
+  "hinweis": "Vereinfachte prozedurale 3D-Modelle auf Basis der Recherche-Archive (merkmale_fuer_3d, farben). Keine maßhaltigen Repliken; keine technische Freigabe. Import in Spline über „Import file“ (.glb).",
+  "motorraeder": [
+    {
+      "slug": "rieju-mrt-50-sm-pro",
+      "name": "Rieju MRT 50 SM Pro",
+      "archiv": "rieju-mrt-50",
+      "typ": "Supermoto",
+      "datei": "motorraeder/rieju-mrt-50-sm-pro.glb",
+      "groesseBytes": 3022104,
+      "meshes": 234,
+      "dreiecke": 40876,
+      "farben": {
+        "primary": "#0b0d10",
+        "secondary": "#3a4a57",
+        "accent": "#2f7fd1",
+        "pattern": "diagonal"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "wave",
+        "suspension": "usd",
+        "handlebar": "wide",
+        "mirrors": "standard",
+        "lighting": "led",
+        "bodywork": "shrouds",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "long",
+        "drivetrain": "gold"
+      }
+    },
+    {
+      "slug": "rieju-mrt-50-sm-trophy-mirage",
+      "name": "Rieju MRT 50 SM Trophy Mirage",
+      "archiv": "rieju-mrt-50",
+      "typ": "Supermoto",
+      "datei": "motorraeder/rieju-mrt-50-sm-trophy-mirage.glb",
+      "groesseBytes": 3064272,
+      "meshes": 256,
+      "dreiecke": 41140,
+      "farben": {
+        "primary": "#0d1018",
+        "secondary": "#6b4fd1",
+        "accent": "#35d0c0",
+        "pattern": "diagonal"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "spoke",
+        "brakes": "wave",
+        "suspension": "usd",
+        "handlebar": "wide",
+        "mirrors": "standard",
+        "lighting": "led",
+        "bodywork": "shrouds",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "long",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "rieju-mrt-50-sm-trophy",
+      "name": "Rieju MRT 50 SM Trophy",
+      "archiv": "rieju-mrt-50",
+      "typ": "Supermoto",
+      "datei": "motorraeder/rieju-mrt-50-sm-trophy.glb",
+      "groesseBytes": 3128764,
+      "meshes": 256,
+      "dreiecke": 43688,
+      "farben": {
+        "primary": "#f2f3f4",
+        "secondary": "#c9202f",
+        "accent": "#1f4fa8",
+        "pattern": "stripes"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "spoke",
+        "brakes": "wave",
+        "suspension": "usd",
+        "handlebar": "wide",
+        "mirrors": "standard",
+        "lighting": "round",
+        "bodywork": "shrouds",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "long",
+        "drivetrain": "gold"
+      }
+    },
+    {
+      "slug": "rieju-mrt-50-sm-matt-grey",
+      "name": "Rieju MRT 50 SM Matt Grey",
+      "archiv": "rieju-mrt-50",
+      "typ": "Supermoto",
+      "datei": "motorraeder/rieju-mrt-50-sm-matt-grey.glb",
+      "groesseBytes": 3068884,
+      "meshes": 236,
+      "dreiecke": 42216,
+      "farben": {
+        "primary": "#959ca1",
+        "secondary": "#2b333a",
+        "accent": "#ff5e00",
+        "pattern": "split"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "spoke",
+        "brakes": "standard",
+        "suspension": "telescopic",
+        "handlebar": "wide",
+        "mirrors": "round",
+        "lighting": "round",
+        "bodywork": "shrouds",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "long",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "rieju-mrt-50-sm-low",
+      "name": "Rieju MRT 50 SM LOW",
+      "archiv": "rieju-mrt-50",
+      "typ": "Supermoto",
+      "datei": "motorraeder/rieju-mrt-50-sm-low.glb",
+      "groesseBytes": 3027500,
+      "meshes": 214,
+      "dreiecke": 41952,
+      "farben": {
+        "primary": "#f2f3f4",
+        "secondary": "#c9202f",
+        "accent": "#1b2430",
+        "pattern": "diagonal"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "standard",
+        "suspension": "telescopic",
+        "handlebar": "wide",
+        "mirrors": "round",
+        "lighting": "round",
+        "bodywork": "shrouds",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "long",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "yamaha-r125",
+      "name": "Yamaha R125",
+      "archiv": "yamaha-125",
+      "typ": "Sport",
+      "datei": "motorraeder/yamaha-r125.glb",
+      "groesseBytes": 3268700,
+      "meshes": 219,
+      "dreiecke": 43536,
+      "farben": {
+        "primary": "#333399",
+        "secondary": "#101820",
+        "accent": "#d7e3f4",
+        "pattern": "stripes"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "standard",
+        "suspension": "usd",
+        "handlebar": "clipon",
+        "mirrors": "fairing",
+        "lighting": "led",
+        "bodywork": "fairing",
+        "seat": "comfort",
+        "exhaust": "short",
+        "fender": "short",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "yamaha-mt-125",
+      "name": "Yamaha MT-125",
+      "archiv": "yamaha-125",
+      "typ": "Naked",
+      "datei": "motorraeder/yamaha-mt-125.glb",
+      "groesseBytes": 2773772,
+      "meshes": 212,
+      "dreiecke": 38652,
+      "farben": {
+        "primary": "#c9ced2",
+        "secondary": "#101820",
+        "accent": "#2b7de0",
+        "pattern": "diagonal"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "standard",
+        "suspension": "usd",
+        "handlebar": "wide",
+        "mirrors": "round",
+        "lighting": "led",
+        "bodywork": "naked",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "short",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "yamaha-xsr125",
+      "name": "Yamaha XSR125",
+      "archiv": "yamaha-125",
+      "typ": "Retro",
+      "datei": "motorraeder/yamaha-xsr125.glb",
+      "groesseBytes": 2712052,
+      "meshes": 209,
+      "dreiecke": 39628,
+      "farben": {
+        "primary": "#f4f1ea",
+        "secondary": "#c9202f",
+        "accent": "#c9202f",
+        "pattern": "solid"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "standard",
+        "suspension": "usd",
+        "handlebar": "wide",
+        "mirrors": "round",
+        "lighting": "round",
+        "bodywork": "naked",
+        "seat": "bench",
+        "exhaust": "long",
+        "fender": "short",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "yamaha-wr125r",
+      "name": "Yamaha WR125R",
+      "archiv": "yamaha-125",
+      "typ": "Enduro",
+      "datei": "motorraeder/yamaha-wr125r.glb",
+      "groesseBytes": 3037904,
+      "meshes": 247,
+      "dreiecke": 40648,
+      "farben": {
+        "primary": "#0a2d82",
+        "secondary": "#101820",
+        "accent": "#e6edf2",
+        "pattern": "diagonal"
+      },
+      "teile": {
+        "tires": "knobby",
+        "wheels": "spoke",
+        "brakes": "standard",
+        "suspension": "telescopic",
+        "handlebar": "wide",
+        "mirrors": "standard",
+        "lighting": "led",
+        "bodywork": "shrouds",
+        "seat": "bench",
+        "exhaust": "long",
+        "fender": "long",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "yamaha-yz125",
+      "name": "Yamaha YZ125",
+      "archiv": "yamaha-125",
+      "typ": "Motocross",
+      "datei": "motorraeder/yamaha-yz125.glb",
+      "groesseBytes": 3131240,
+      "meshes": 257,
+      "dreiecke": 40660,
+      "farben": {
+        "primary": "#0a2d82",
+        "secondary": "#101820",
+        "accent": "#e6edf2",
+        "pattern": "stripes"
+      },
+      "teile": {
+        "tires": "knobby",
+        "wheels": "spoke",
+        "brakes": "wave",
+        "suspension": "usd",
+        "handlebar": "wide",
+        "mirrors": "none",
+        "lighting": "none",
+        "bodywork": "shrouds",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "long",
+        "drivetrain": "gold"
+      }
+    },
+    {
+      "slug": "suzuki-gixxer-250",
+      "name": "Suzuki Gixxer 250",
+      "archiv": "suzuki-250",
+      "typ": "Naked",
+      "datei": "motorraeder/suzuki-gixxer-250.glb",
+      "groesseBytes": 2795184,
+      "meshes": 212,
+      "dreiecke": 39884,
+      "farben": {
+        "primary": "#1764b2",
+        "secondary": "#101418",
+        "accent": "#0d1116",
+        "pattern": "split"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "standard",
+        "suspension": "telescopic",
+        "handlebar": "wide",
+        "mirrors": "standard",
+        "lighting": "led",
+        "bodywork": "naked",
+        "seat": "bench",
+        "exhaust": "short",
+        "fender": "short",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "suzuki-gixxer-sf-250",
+      "name": "Suzuki Gixxer SF 250",
+      "archiv": "suzuki-250",
+      "typ": "Sport",
+      "datei": "motorraeder/suzuki-gixxer-sf-250.glb",
+      "groesseBytes": 3269424,
+      "meshes": 219,
+      "dreiecke": 43536,
+      "farben": {
+        "primary": "#1b62ae",
+        "secondary": "#eef1f3",
+        "accent": "#0b3f7c",
+        "pattern": "diagonal"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "standard",
+        "suspension": "telescopic",
+        "handlebar": "clipon",
+        "mirrors": "fairing",
+        "lighting": "led",
+        "bodywork": "fairing",
+        "seat": "comfort",
+        "exhaust": "short",
+        "fender": "short",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "suzuki-gsx250r",
+      "name": "Suzuki GSX250R",
+      "archiv": "suzuki-250",
+      "typ": "Sport",
+      "datei": "motorraeder/suzuki-gsx250r.glb",
+      "groesseBytes": 3295884,
+      "meshes": 238,
+      "dreiecke": 43380,
+      "farben": {
+        "primary": "#1663b0",
+        "secondary": "#101418",
+        "accent": "#c7d92e",
+        "pattern": "stripes"
+      },
+      "teile": {
+        "tires": "profile",
+        "wheels": "cast",
+        "brakes": "wave",
+        "suspension": "telescopic",
+        "handlebar": "clipon",
+        "mirrors": "fairing",
+        "lighting": "led",
+        "bodywork": "fairing",
+        "seat": "comfort",
+        "exhaust": "long",
+        "fender": "short",
+        "drivetrain": "stock"
+      }
+    },
+    {
+      "slug": "suzuki-v-strom-250sx",
+      "name": "Suzuki V-Strom 250SX",
+      "archiv": "suzuki-250",
+      "typ": "Adventure",
+      "datei": "motorraeder/suzuki-v-strom-250sx.glb",
+      "groesseBytes": 3168716,
+      "meshes": 231,
+      "dreiecke": 41880,
+      "farben": {
+        "primary": "#e8c40e",
+        "secondary": "#101418",
+        "accent": "#0d1116",
+        "pattern": "split"
+      },
+      "teile": {
+        "tires": "knobby",
+        "wheels": "cast",
+        "brakes": "standard",
+        "suspension": "telescopic",
+        "handlebar": "wide",
+        "mirrors": "standard",
+        "lighting": "led",
+        "bodywork": "shrouds",
+        "seat": "comfort",
+        "exhaust": "short",
+        "fender": "beak",
+        "drivetrain": "stock"
+      }
+    }
+  ],
+  "teile": [
+    {
+      "id": "part_tire_profile",
+      "name": "Testreifen Profil",
+      "slot": "tires",
+      "visualKey": "tires.profile",
+      "datei": "teile/tires.profile.glb",
+      "groesseBytes": 85176,
+      "meshes": 27,
+      "dreiecke": 1768
+    },
+    {
+      "id": "part_tire_slick",
+      "name": "Testreifen Semi-Slick",
+      "slot": "tires",
+      "visualKey": "tires.slick",
+      "datei": "teile/tires.slick.glb",
+      "groesseBytes": 72772,
+      "meshes": 3,
+      "dreiecke": 2864
+    },
+    {
+      "id": "part_wheel_spoke",
+      "name": "Testrad Speiche",
+      "slot": "wheels",
+      "visualKey": "wheels.spoke",
+      "datei": "teile/wheels.spoke.glb",
+      "groesseBytes": 74428,
+      "meshes": 20,
+      "dreiecke": 1552
+    },
+    {
+      "id": "part_wheel_cast",
+      "name": "Testrad Guss",
+      "slot": "wheels",
+      "visualKey": "wheels.cast",
+      "datei": "teile/wheels.cast.glb",
+      "groesseBytes": 53508,
+      "meshes": 9,
+      "dreiecke": 1420
+    },
+    {
+      "id": "part_brake_standard",
+      "name": "Test-Bremsscheibe Standard",
+      "slot": "brakes",
+      "visualKey": "brakes.standard",
+      "datei": "teile/brakes.standard.glb",
+      "groesseBytes": 37028,
+      "meshes": 5,
+      "dreiecke": 904
+    },
+    {
+      "id": "part_brake_wave",
+      "name": "Test-Bremsscheibe Wave",
+      "slot": "brakes",
+      "visualKey": "brakes.wave",
+      "datei": "teile/brakes.wave.glb",
+      "groesseBytes": 56080,
+      "meshes": 15,
+      "dreiecke": 1024
+    },
+    {
+      "id": "part_suspension_standard",
+      "name": "Testgabel Standard",
+      "slot": "suspension",
+      "visualKey": "suspension.standard",
+      "datei": "teile/suspension.standard.glb",
+      "groesseBytes": 164940,
+      "meshes": 13,
+      "dreiecke": 1848
+    },
+    {
+      "id": "part_suspension_gold",
+      "name": "Testgabel Gold",
+      "slot": "suspension",
+      "visualKey": "suspension.gold",
+      "datei": "teile/suspension.gold.glb",
+      "groesseBytes": 164928,
+      "meshes": 13,
+      "dreiecke": 1848
+    },
+    {
+      "id": "part_handlebar_wide",
+      "name": "Testlenker Breit",
+      "slot": "handlebar",
+      "visualKey": "handlebar.wide",
+      "datei": "teile/handlebar.wide.glb",
+      "groesseBytes": 105324,
+      "meshes": 13,
+      "dreiecke": 1188
+    },
+    {
+      "id": "part_handlebar_clipon",
+      "name": "Test-Stummellenker",
+      "slot": "handlebar",
+      "visualKey": "handlebar.clipon",
+      "datei": "teile/handlebar.clipon.glb",
+      "groesseBytes": 41972,
+      "meshes": 10,
+      "dreiecke": 536
+    },
+    {
+      "id": "part_mirror_standard",
+      "name": "Testspiegel Serienform",
+      "slot": "mirrors",
+      "visualKey": "mirrors.standard",
+      "datei": "teile/mirrors.standard.glb",
+      "groesseBytes": 53772,
+      "meshes": 6,
+      "dreiecke": 1680
+    },
+    {
+      "id": "part_mirror_bar_end",
+      "name": "Testspiegel Lenkerende",
+      "slot": "mirrors",
+      "visualKey": "mirrors.barEnd",
+      "datei": "teile/mirrors.barEnd.glb",
+      "groesseBytes": 33964,
+      "meshes": 6,
+      "dreiecke": 480
+    },
+    {
+      "id": "part_light_round",
+      "name": "Testleuchte Rund",
+      "slot": "lighting",
+      "visualKey": "lighting.round",
+      "datei": "teile/lighting.round.glb",
+      "groesseBytes": 133332,
+      "meshes": 6,
+      "dreiecke": 3196
+    },
+    {
+      "id": "part_light_led",
+      "name": "Testleuchte LED-Keil",
+      "slot": "lighting",
+      "visualKey": "lighting.led",
+      "datei": "teile/lighting.led.glb",
+      "groesseBytes": 68532,
+      "meshes": 6,
+      "dreiecke": 648
+    },
+    {
+      "id": "part_body_shrouds",
+      "name": "Testverkleidung Tank",
+      "slot": "bodywork",
+      "visualKey": "bodywork.shrouds",
+      "datei": "teile/bodywork.shrouds.glb",
+      "groesseBytes": 1161964,
+      "meshes": 23,
+      "dreiecke": 11900
+    },
+    {
+      "id": "part_body_naked",
+      "name": "Testtank Naked",
+      "slot": "bodywork",
+      "visualKey": "bodywork.naked",
+      "datei": "teile/bodywork.naked.glb",
+      "groesseBytes": 1145348,
+      "meshes": 24,
+      "dreiecke": 12912
+    },
+    {
+      "id": "part_seat_bench",
+      "name": "Testsitzbank Durchgehend",
+      "slot": "seat",
+      "visualKey": "seat.bench",
+      "datei": "teile/seat.bench.glb",
+      "groesseBytes": 230304,
+      "meshes": 4,
+      "dreiecke": 2352
+    },
+    {
+      "id": "part_seat_comfort",
+      "name": "Testsitzbank Zweistufig",
+      "slot": "seat",
+      "visualKey": "seat.comfort",
+      "datei": "teile/seat.comfort.glb",
+      "groesseBytes": 230516,
+      "meshes": 4,
+      "dreiecke": 2352
+    },
+    {
+      "id": "part_exhaust_stock",
+      "name": "Testauspuff Lang",
+      "slot": "exhaust",
+      "visualKey": "exhaust.stock",
+      "datei": "teile/exhaust.stock.glb",
+      "groesseBytes": 56176,
+      "meshes": 8,
+      "dreiecke": 1228
+    },
+    {
+      "id": "part_exhaust_short",
+      "name": "Testauspuff Kurz",
+      "slot": "exhaust",
+      "visualKey": "exhaust.short",
+      "datei": "teile/exhaust.short.glb",
+      "groesseBytes": 67652,
+      "meshes": 9,
+      "dreiecke": 1624
+    },
+    {
+      "id": "part_exhaust_race",
+      "name": "Test-Rennauspuff Offen",
+      "slot": "exhaust",
+      "visualKey": "exhaust.race",
+      "datei": "teile/exhaust.race.glb",
+      "groesseBytes": 78904,
+      "meshes": 11,
+      "dreiecke": 1784
+    },
+    {
+      "id": "part_fender_long",
+      "name": "Testkotflügel Vorne Lang",
+      "slot": "fender",
+      "visualKey": "fender.long",
+      "datei": "teile/fender.long.glb",
+      "groesseBytes": 34264,
+      "meshes": 3,
+      "dreiecke": 1200
+    },
+    {
+      "id": "part_fender_short",
+      "name": "Testkotflügel Vorne Kurz",
+      "slot": "fender",
+      "visualKey": "fender.short",
+      "datei": "teile/fender.short.glb",
+      "groesseBytes": 34264,
+      "meshes": 3,
+      "dreiecke": 1200
+    },
+    {
+      "id": "part_drivetrain_stock",
+      "name": "Test-Kettenkit Serienoptik",
+      "slot": "drivetrain",
+      "visualKey": "drivetrain.stock",
+      "datei": "teile/drivetrain.stock.glb",
+      "groesseBytes": 47408,
+      "meshes": 7,
+      "dreiecke": 1144
+    },
+    {
+      "id": "part_drivetrain_gold",
+      "name": "Test-Kettenkit Gold",
+      "slot": "drivetrain",
+      "visualKey": "drivetrain.gold",
+      "datei": "teile/drivetrain.gold.glb",
+      "groesseBytes": 47404,
+      "meshes": 7,
+      "dreiecke": 1144
+    },
+    {
+      "id": "part_sprocket_45",
+      "name": "Test-Kettenrad 45Z",
+      "slot": "drivetrain",
+      "visualKey": "drivetrain.gear45",
+      "datei": "teile/drivetrain.gear45.glb",
+      "groesseBytes": 47404,
+      "meshes": 7,
+      "dreiecke": 1144
+    },
+    {
+      "id": "part_piston_series",
+      "name": "Testkolben Serienmaß",
+      "slot": "engine",
+      "visualKey": "engine.piston",
+      "datei": "teile/engine.piston.glb",
+      "groesseBytes": 70496,
+      "meshes": 7,
+      "dreiecke": 2120
+    },
+    {
+      "id": "part_cylinder_80",
+      "name": "Testzylinder 80 cm³",
+      "slot": "engine",
+      "visualKey": "engine.cylinder80",
+      "datei": "teile/engine.cylinder80.glb",
+      "groesseBytes": 79860,
+      "meshes": 11,
+      "dreiecke": 1228
+    }
+  ]
+}

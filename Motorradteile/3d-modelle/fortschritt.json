@@ -1,0 +1,106 @@
+{
+  "regel": "Motorradteile/3d-modelle/ARBEITSPROTOKOLL.md",
+  "status": "in_arbeit",
+  "bloeckeProRunde": 3,
+  "runde": 2,
+  "blockInRunde": 0,
+  "auftrag": "Rieju MRT 50 SM Euro 5 – 300 Teile (Canva: Motorräder und deren Teile in 3D – 300 Teile, DAHfJfSrdJ4)",
+  "teileGesamt": 300,
+  "ansichtenReihenfolge": [
+    "seite",
+    "hinten",
+    "vorne",
+    "schraeg",
+    "oben"
+  ],
+  "naechsteAnsicht": "hinten",
+  "bloecke": [
+    {
+      "nr": 1,
+      "runde": 1,
+      "teile": [
+        "rahmen-komplett",
+        "heckrahmen",
+        "schwinge",
+        "schwingenschoner",
+        "kurbelgehaeuse-paar",
+        "kurbelwelle",
+        "pleuel",
+        "zylinder-kolben-set",
+        "kolben"
+      ],
+      "pruefstatus": "geprueft",
+      "offenerFehler": null,
+      "notiz": "Build + Sichtprüfung (hero/side/top): 9 GLBs ok; Rahmen-Aufnahmen an Rohre gesetzt, Heckstrebe/Querrohr ergänzt; Pleuelschaft verlängert, Kurbelwangen abgeflacht; Kurbelgehäuse weiter auseinandergezogen; Lack dunkler.",
+      "zeit": "2026-12-29T22:55:49.775Z"
+    },
+    {
+      "nr": 2,
+      "runde": 1,
+      "teile": [
+        "zylinderkopf",
+        "kolbenring-set",
+        "kupplungsdruckplatte",
+        "kupplungskorb",
+        "kupplungskorb-primaerrad",
+        "kupplungsscheibe-stahl",
+        "kupplungsscheibe-belegt",
+        "kupplungsdruckstange"
+      ],
+      "pruefstatus": "geprueft",
+      "offenerFehler": null,
+      "notiz": "Build + Sichtprüfung (hero/side/top): 8 GLBs ok; Maße der Tafel (Ø 40,3 / 1,2 mm / 1,5 × 116,6 mm / Z 20-71) stimmen, Rest angenähert.",
+      "zeit": "2026-12-29T22:55:49.810Z"
+    },
+    {
+      "nr": 3,
+      "runde": 1,
+      "teile": [
+        "kupplungsnadel",
+        "schaltmechanik",
+        "primaerwelle",
+        "sekundaerwelle",
+        "schaltwelle",
+        "schaltwalze",
+        "zahnrad-2-gang",
+        "zahnrad-3-4-gang"
+      ],
+      "pruefstatus": "geprueft",
+      "offenerFehler": null,
+      "notiz": "Build + Sichtprüfung (hero/side/top): 8 GLBs ok; Zahnräder #24/#25 auf Modul 2 mm korrigiert (Bund Ø 38 mm kleiner als Zahnrad Ø 46 mm; 3./4. Gang Außen-Ø 50/56 mm).",
+      "zeit": "2026-12-29T22:55:49.848Z"
+    }
+  ],
+  "ansichtspruefungen": [
+    {
+      "runde": 2,
+      "ansicht": "hinten",
+      "teileAnzahl": 25,
+      "notiz": "Ansichtsprüfung Runde 2 (Ansicht hinten): alle 25 Teile gerendert (vorschau/ansicht-hinten.png) und geprüft; zusätzlich vorne, schraeg, oben und unten. Dabei gefunden und behoben: #03 Schwinge (Querbrücke schwebte 7 mm neben den Armen, Umlenkungslaschen 1 mm unter der Brücke) und #10 Zylinderkopf (Brennraum-Scheibe flackerte mit der Dichtung). Danach Build erneut bestanden und Ansichten neu geprüft, keine offenen Fehler. Canva erneut geprüft: 5 Tafeln (3 mit Inhalt, 2 leer), keine Teileliste über Stufe A hinaus.",
+      "zeit": "2026-12-29T23:22:59.636Z"
+    }
+  ],
+  "gesamtpruefungen": [
+    {
+      "runde": 1,
+      "ansicht": "seite",
+      "bloecke": [
+        1,
+        2,
+        3
+      ],
+      "teile": 25,
+      "offeneFehler": [],
+      "notiz": "Gesamtprüfung Runde 1, Ansicht seite: alle 25 Teile in der Übersicht (vorschau/uebersicht.png) und in Detailansichten geprüft; Build-Prüfung bestanden; keine offenen Fehler. Datenlücke Rang 26–300 dem Nutzer melden.",
+      "zeit": "2026-12-29T22:55:49.890Z"
+    }
+  ],
+  "notizen": [
+    {
+      "runde": 2,
+      "text": "Nutzer: 'prüfe alles nochmal und mach dann weiter' (29.12.2026). Runde 2: Daten für Rang 26–300 fehlen weiterhin; zuerst Ansichtsprüfung hinten + erneute Vollprüfung aller 25 Teile.",
+      "zeit": "2026-12-29T23:17:06.911Z"
+    }
+  ],
+  "aktualisiert": "2026-12-29T23:22:59.636Z"
+}
