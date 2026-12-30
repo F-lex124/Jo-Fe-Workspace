@@ -1,0 +1,65 @@
+Quelle: https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023
+Zeichnungen: https://www.oemmotorparts.com (oemmotorparts.com, Original-Ersatzteilzeichnungen)
+
+2nd-air.jpg	2nd air	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/2nd-air
+air-cleaner.jpg	air cleaner	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/air-cleaner
+battery-holder.jpg	battery holder	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/battery-holder
+battery.jpg	battery	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/battery
+cam-chain.jpg	cam chain	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/cam-chain
+camshaft-valve.jpg	camshaft valve	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/camshaft-valve
+clutch.jpg	clutch	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/clutch
+cowling-body-gsx250rrlz-m3-p01.jpg	cowling body gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/cowling-body-gsx250rrlz-m3-p01
+crank-balancer.jpg	crank balancer	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/crank-balancer
+crankcase-cover.jpg	crankcase cover	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/crankcase-cover
+crankcase.jpg	crankcase	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/crankcase
+crankshaft.jpg	crankshaft	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/crankshaft
+cylinder-head.jpg	cylinder head	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/cylinder-head
+cylinder.jpg	cylinder	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/cylinder
+electrical.jpg	electrical	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/electrical
+evap-system.jpg	evap system	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/evap-system
+footrest.jpg	footrest	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/footrest
+frame-cover-gsx250rrlz-m3-p01.jpg	frame cover gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/frame-cover-gsx250rrlz-m3-p01
+frame-lower-cover-gsx250rrlz-m3-p01.jpg	frame lower cover gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/frame-lower-cover-gsx250rrlz-m3-p01
+frame.jpg	frame	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/frame
+front-brake-hose.jpg	front brake hose	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/front-brake-hose
+front-caliper.jpg	front caliper	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/front-caliper
+front-fender-gsx250rrlz-m3-p01.jpg	front fender gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/front-fender-gsx250rrlz-m3-p01
+front-fork-damper.jpg	front fork damper	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/front-fork-damper
+front-master-cylinder.jpg	front master cylinder	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/front-master-cylinder
+front-wheel-gsx250rrlz-m3-p01.jpg	front wheel gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/front-wheel-gsx250rrlz-m3-p01
+fuel-pump.jpg	fuel pump	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/fuel-pump
+fuel-tank-gsx250rrlz-m3-p01.jpg	fuel tank gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/fuel-tank-gsx250rrlz-m3-p01
+gasket-set.jpg	gasket set	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/gasket-set
+gear-shifting.jpg	gear shifting	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/gear-shifting
+handle-lever.jpg	handle lever	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/handle-lever
+handle-switch.jpg	handle switch	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/handle-switch
+handlebar.jpg	handlebar	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/handlebar
+headlamp-housing.jpg	headlamp housing	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/headlamp-housing
+headlamp.jpg	headlamp	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/headlamp
+hydraulic-unit.jpg	hydraulic unit	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/hydraulic-unit
+label.jpg	label	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/label
+lock-set.jpg	lock set	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/lock-set
+magneto.jpg	magneto	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/magneto
+muffler.jpg	muffler	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/muffler
+oil-pan-oil-pump.jpg	oil pan oil pump	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/oil-pan-oil-pump
+radiator-hose.jpg	radiator hose	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/radiator-hose
+radiator.jpg	radiator	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/radiator
+rear-caliper.jpg	rear caliper	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/rear-caliper
+rear-combination-lamp.jpg	rear combination lamp	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/rear-combination-lamp
+rear-fender.jpg	rear fender	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/rear-fender
+rear-master-cylinder.jpg	rear master cylinder	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/rear-master-cylinder
+rear-shock-absorber.jpg	rear shock absorber	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/rear-shock-absorber
+rear-swingingarm.jpg	rear swingingarm	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/rear-swingingarm
+rear-wheel-gsx250rrlz-m3-p01.jpg	rear wheel gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/rear-wheel-gsx250rrlz-m3-p01
+seat.jpg	seat	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/seat
+side-cowling-gsx250rrlz-m3-p01.jpg	side cowling gsx250rrlz m3 p01	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/side-cowling-gsx250rrlz-m3-p01
+speedometer.jpg	speedometer	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/speedometer
+stand.jpg	stand	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/stand
+starter-clutch.jpg	starter clutch	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/starter-clutch
+starting-motor.jpg	starting motor	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/starting-motor
+steering-stem.jpg	steering stem	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/steering-stem
+throttle-body.jpg	throttle body	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/throttle-body
+transmission.jpg	transmission	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/transmission
+turnsignal-lamp.jpg	turnsignal lamp	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/turnsignal-lamp
+water-pump.jpg	water pump	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/water-pump
+wiring-harness.jpg	wiring harness	https://www.oemmotorparts.com/en/model/suzuki/gsx250r-p01-m3/2023/drawing/wiring-harness
